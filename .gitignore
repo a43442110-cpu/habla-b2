@@ -1,0 +1,22 @@
+# 설치 부품과 빌드 결과 (GitHub Actions가 다시 만들어요)
+node_modules
+dist
+*.tsbuildinfo
+
+# 교재 사진 등 저작권 자료 — 절대 업로드하지 않아요
+study-materials
+
+# 개인 설정 · 도구 파일
+.claude
+skills-lock.json
+.env
+.env.*
+*.log
+
+study-materials/
+
+����������-����.md
+�۾���Ȳ.md
+
+/*.md
+!/README.md

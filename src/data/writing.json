@@ -1,0 +1,406 @@
+{
+  "examInfo": {
+    "title": "Prueba 3 · Expresión e interacción escritas",
+    "facts": [
+      { "label": "시간", "value": "두 과제(Tarea)를 합쳐 80분 (Tiempo disponible para las 2 tareas: 80 min)", "source": "material" },
+      { "label": "단어 수", "value": "자료 속 모든 작문 문제: entre 150 y 180 palabras", "source": "material" },
+      { "label": "시간 관리", "value": "교재는 작문 후 걸린 시간을 적어 보라고 해요 (Anote el tiempo que ha tardado). 편집기의 타이머를 활용하세요.", "source": "material" }
+    ]
+  },
+  "materialTopics": [
+    "동네의 실업 문제와 지원 프로그램 (desempleo en el barrio)",
+    "휴대폰 안테나 설치와 건강 (antenas de telefonía móvil)",
+    "독감 예방 접종 캠페인 (campaña de vacunación)",
+    "미용 성형 수술 기사에 대한 반론 (operaciones estéticas)",
+    "동네의 환경 방치 문제 (abandono medioambiental)"
+  ],
+  "tasks": [
+    {
+      "id": "tarea1",
+      "name": "Tarea 1",
+      "subtitle": "편지·메일 쓰기 (Carta)",
+      "facts": [
+        { "label": "문제 유형", "value": "① 항의 편지(carta de reclamación) — 교재: '해마다 가장 많이 나오는 유형' ② 편집장·관공서 편지(carta al director / a un organismo oficial) — 사실상 항의 편지와 같음 ③ 지원 동기·요청 편지(carta de motivación: presentación / solicitud)", "source": "material" },
+        { "label": "작성 조건", "value": "문제에 나온 항목(presentarse, 문제 설명, 결과·장점 설명, 해결책 또는 본인의 참여 제안 등)을 빠짐없이 포함", "source": "material" },
+        { "label": "권장 단어 수", "value": "150–180 palabras", "source": "material" },
+        { "label": "듣기 자료", "value": "공식 문제 예시(Enunciado T1.B2): 관련 뉴스를 두 번 듣고 메모한 뒤 편지에 활용해요. 앱에는 오디오가 없어서 '뉴스 원고·상황 메모'를 읽기 자료로 대신 넣었어요.", "source": "material" },
+        { "label": "어조", "value": "항의 편지는 불만을 보이되 존중과 예의를 지켜야 해요 (mostrar descontento pero desde el respeto y la educación).", "source": "material" }
+      ],
+      "guides": [
+        {
+          "id": "carta-director",
+          "title": "독자 투고 편지의 구성",
+          "titleEs": "Modelo de carta al director",
+          "steps": [
+            { "title": "인사", "titleEs": "Encabezamiento", "desc": "항상 'Sr. director:'로 시작해요. 인사 뒤에는 반드시 콜론(:)을 써요.", "examples": ["Señor director:"], "source": "material" },
+            { "title": "편지의 시작", "titleEs": "Inicio de la carta", "desc": "뒤에 나올 내용을 요약하는 짧은 문장이나 예시로 시작해요.", "examples": ["Cada vez más vemos en los medios de comunicación..."], "source": "material" },
+            { "title": "자기소개와 문제 제시", "titleEs": "Presentación y exposición del problema", "desc": "어떤 독자인지 밝히고 문제를 꺼내요.", "examples": ["Soy un suscriptor y lector asiduo de su revista...", "Suelo leer con asiduidad e interés los artículos...", "Soy un lector habitual de su periódico..."], "source": "material" },
+            { "title": "편지를 쓰는 이유", "titleEs": "Motivo de la carta", "desc": "어떤 기사나 사건 때문에 쓰는지 밝혀요.", "examples": ["Tras leer el artículo... me ha llamado la atención...", "En esta ocasión quiero manifestarle mi total desacuerdo con las opiniones..."], "source": "material" },
+            { "title": "건설적인 비판", "titleEs": "Hacer críticas constructivas", "desc": "비판만 하지 말고 문제를 해결할 아이디어를 주는 것이 더 좋아요.", "examples": [], "source": "material" },
+            { "title": "감사 인사", "titleEs": "Agradecer", "desc": "관심에 미리 감사를 표해요.", "examples": ["Le doy las gracias de antemano por su atención.", "Estoy seguro/a de que una revista de la categoría de la suya sabrá seguir en su línea..."], "source": "material" },
+            { "title": "서명", "titleEs": "Identificación", "desc": "이름과 도시를 써요. (예: Lorenzo Amigo, Alcalá de Henares)", "examples": [], "source": "material" }
+          ]
+        },
+        {
+          "id": "carta-organismo",
+          "title": "관공서에 보내는 편지의 구성",
+          "titleEs": "Modelo de carta dirigida a un organismo oficial",
+          "steps": [
+            { "title": "인사", "titleEs": "Encabezamiento", "desc": "'Sr.' 뒤에 성을 써요. 이름을 모르면 'Estimado Sr.:', 'Muy Sr. mío:'. 인사 뒤에는 항상 콜론(:)을 써요.", "examples": ["Estimado Sr. García Roncal:"], "source": "material" },
+            { "title": "문제를 알리는 제목", "titleEs": "Título identificativo del problema", "desc": "어떤 문제인지 한눈에 보이는 제목을 붙여요.", "examples": ["Abandono medioambiental del distrito este de la ciudad"], "source": "material" },
+            { "title": "문제 제시", "titleEs": "Presentación y exposición del problema", "desc": "왜 편지를 쓰는지 밝혀요.", "examples": ["La razón por la que me dirijo a ustedes es la siguiente:...", "Como máximo responsable del área de medio ambiente, le escribo para comunicarle la situación del barrio..."], "source": "material" },
+            { "title": "상황 설명", "titleEs": "Desarrollo de la información", "desc": "문제 상황을 구체적으로 설명해요.", "examples": ["La zona se encuentra en un estado de total abandono...", "Las aceras no se limpian diariamente..."], "source": "material" },
+            { "title": "최대한 많은 자료 제시", "titleEs": "Mencionar el mayor número de datos posible", "desc": "증거를 제시하면 문제의 범위를 분명히 하는 데 도움이 돼요.", "examples": [], "source": "material" },
+            { "title": "조치의 필요성 설득", "titleEs": "Convencer de la necesidad de tomar medidas", "desc": "문제가 해결되지 않으면 생길 결과를 알려요.", "examples": ["De lo contrario, correremos el peligro de que..."], "source": "material" },
+            { "title": "맺음말과 서명", "titleEs": "Despedida e identificación", "desc": "격식 있는 맺음말 뒤에 이름을 써요.", "examples": ["Atentamente,"], "source": "material" }
+          ]
+        },
+        {
+          "id": "carta-reclamacion",
+          "title": "항의 편지의 구성",
+          "titleEs": "Estructura simple de carta de reclamación",
+          "steps": [
+            { "title": "인사", "titleEs": "Saludo", "desc": "인사 뒤에는 콜론(:). 직함은 소문자로 써요 (교재: los cargos se escriben con minúsculas).", "examples": ["Estimados señores:", "Señor director:"], "source": "material" },
+            { "title": "동기·의도", "titleEs": "Motivo, intención", "desc": "언제 무엇을 샀거나 신청했는지, 왜 연락하는지 밝혀요.", "examples": ["El pasado (fecha) adquirí/encargué/solicité...", "Me pongo en contacto con usted para expresarle mi descontento por/con...", "Me dirijo a usted con la intención de mostrarle mi disconformidad con..."], "source": "material" },
+            { "title": "문제 설명", "titleEs": "Explicar el problema", "desc": "짧은 이야기처럼 무슨 일이 있었는지 설명해요.", "examples": ["Desgraciadamente / Por desgracia, ...", "Por si esto fuera poco, además, ...", "Quiero pensar que se trató de un error, pero lo cierto es que..."], "source": "material" },
+            { "title": "해결 요구와 증거", "titleEs": "Pedir soluciones", "desc": "원하는 해결책을 구체적으로 말하고 증빙 서류를 첨부해요.", "examples": ["Con el fin de resolver este problema, les ruego/pido/exijo que...", "Les adjunto copias de la factura/el recibo/la garantía."], "source": "material" },
+            { "title": "보상 + 부드러운 경고", "titleEs": "Compensación + amenaza sutil", "desc": "보상을 요구하고, 해결되지 않으면 취할 조치를 예의 바르게 알려요.", "examples": ["Por todos los motivos expuestos, le solicito la devolución íntegra del importe.", "Estoy seguro/a de que una empresa de renombre como la suya...", "Si no recibo noticias suyas pasadas dos semanas, me veré obligado/a a tomar medidas legales."], "source": "material" },
+            { "title": "맺음말", "titleEs": "Despedida", "desc": "답변을 기다린다는 말과 함께 격식 있게 마무리해요.", "examples": ["Estoy a su entera disposición para ampliar esta información.", "Atentamente,"], "source": "material" }
+          ]
+        },
+        {
+          "id": "carta-motivacion",
+          "title": "지원 동기 편지의 구성",
+          "titleEs": "Carta de motivación / recomendación (esqueleto)",
+          "steps": [
+            { "title": "메일 머리", "titleEs": "Para / De / Asunto", "desc": "메일 형식이면 받는 사람·보내는 사람·제목을 써요.", "examples": ["Asunto: candidatura"], "source": "material" },
+            { "title": "인사와 지원 목적", "titleEs": "Saludo y motivo", "desc": "어떤 공고에 지원하는지 밝혀요.", "examples": ["Me dirijo a usted en respuesta a la oferta de trabajo... en...", "He escuchado su mensaje en la radio y me gustaría expresar mi interés en el puesto de..."], "source": "material" },
+            { "title": "학력과 경력", "titleEs": "Formación y experiencia", "desc": "관련 경험을 구체적으로 써요.", "examples": ["Actualmente, trabajo como... en... y he adquirido una amplia experiencia en...", "Me gradué de la carrera de..."], "source": "material" },
+            { "title": "능력과 기여", "titleEs": "Habilidades y aportación", "desc": "회사에 무엇을 줄 수 있는지 설명해요.", "examples": ["Estoy particularmente interesado/a en unirme a... porque...", "Creo que puedo contribuir significativamente al crecimiento de la empresa."], "source": "material" },
+            { "title": "감사와 맺음말", "titleEs": "Agradecer y despedirse", "desc": "면접 희망, 이력서 첨부, 감사 인사로 마무리해요.", "examples": ["Espero que mi solicitud despierte su interés...", "Adjunto mi currículum vitae para su consideración.", "Agradezco sinceramente su tiempo y consideración."], "source": "material" }
+          ]
+        },
+        {
+          "id": "carta-solicitud",
+          "title": "요청 편지의 구성",
+          "titleEs": "Carta de solicitud (esqueleto)",
+          "steps": [
+            { "title": "메일 머리와 인사", "titleEs": "Para / Asunto / Saludo", "desc": "받는 사람 이름을 알면 이름을 써요.", "examples": ["Estimado/a Sr./Sra. (nombre):"], "source": "material" },
+            { "title": "목적과 자기소개", "titleEs": "Propósito", "desc": "무엇에 관한 정보를 원하는지, 자신이 누구인지 밝혀요.", "examples": ["Me dirijo a usted con el propósito de solicitar información acerca de...", "Soy (nombre), (profesión), y me interesa obtener más detalles acerca de..."], "source": "material" },
+            { "title": "구체적인 질문", "titleEs": "Información específica", "desc": "알고 싶은 것을 하나씩 물어요.", "examples": ["En particular, me gustaría saber acerca de...", "También quería preguntarle sobre cómo se puede acceder a esta información."], "source": "material" },
+            { "title": "추가 요청", "titleEs": "Petición adicional", "desc": "자료나 마감일을 정중하게 요청해요.", "examples": ["Agradecería si pudiera proporcionarme...", "También apreciaría si pudiera indicarme cualquier plazo específico..."], "source": "material" },
+            { "title": "감사와 연락처", "titleEs": "Agradecimiento", "desc": "감사 인사와 연락 방법으로 마무리해요.", "examples": ["Agradezco de antemano su tiempo y consideración.", "Si necesita ponerse en contacto conmigo, puede hacerlo a través de..."], "source": "material" }
+          ]
+        }
+      ],
+      "checklists": [
+        {
+          "title": "독자 투고의 특징 (Carta al director)",
+          "items": ["Veracidad (사실성)", "Brevedad (간결함)", "Originalidad (독창성)", "Identificación del autor (작성자 밝히기)", "Lugar y fecha (장소와 날짜)", "Ordenar bien las ideas y argumentos (생각과 논거 정리)", "Sencillez (단순함)", "Evitar difamar o insultar (비방·모욕 피하기)", "Claridad y corrección gramatical y ortográfica (명확성·문법·철자 정확성)"],
+          "source": "material",
+          "note": "10번 항목은 사진에서 일부가 가려져 확인하지 못했어요."
+        },
+        {
+          "title": "관공서 편지(Instancia)의 특징",
+          "items": ["Objetividad (객관성)", "Exposición clara, ordenada (명확하고 정돈된 설명)", "Frases cortas (짧은 문장)", "Vocabulario conciso (간결한 어휘)", "Estilo formal (격식체)", "Evitar ataques personales o insultos (인신공격·모욕 피하기)", "Ofrecer alguna propuesta (제안하기)", "Claridad y corrección gramatical y ortográfica (명확성·문법·철자 정확성)"],
+          "source": "material",
+          "note": "교재 설명: 설명과 논증이 섞인 글이며, 자료가 확인된 것이어야 하고 논리를 뒷받침할 증거를 제시하는 것이 매우 중요해요."
+        }
+      ]
+    },
+    {
+      "id": "tarea2",
+      "name": "Tarea 2",
+      "subtitle": "리뷰·블로그·공지문 쓰기",
+      "notice": "새 자료(Reseña_blog.pdf)에서 'PRUEBA 3 · TAREA 2'가 확인됐어요. 자료의 Tarea 2 예시는 모두 'Opción 2'(리뷰·블로그 글·공지문)예요. 'Opción 1'이 어떤 형식인지는 자료에 없으니 교수님께 확인해 주세요.",
+      "facts": [
+        { "label": "문제 유형", "value": "① 리뷰·비평(reseña/crítica): 연극·영화·책·공연·전시의 정보나 시놉시스를 읽고 요약과 평가 ② 블로그·잡지·신문·포럼 글(예: 지구의 날) ③ 메모를 바탕으로 한 공지문(circular)", "source": "material" },
+        { "label": "작성 조건", "value": "주어진 정보를 그대로 요약하지 말고, 질문에 답하는 데 필요한 것만 골라 쓰기. 항상 짧고 직접적인 제목으로 시작(주어진 제목을 그대로 쓰지 않기). 구성: 서론 → 본론 → 결론", "source": "material" },
+        { "label": "글의 성격", "value": "블로그는 단골 독자가 있으니 이전 글을 언급하거나 친근하게 말을 걸어요. 포럼은 다른 참여자를 언급하거나 질문을 던져요. 신문·잡지에는 고정 독자층이 없어요.", "source": "material" },
+        { "label": "권장 단어 수", "value": "150–180 palabras", "source": "material" },
+        { "label": "시간", "value": "Recuerde que solo dispone de 80 minutos (두 과제 합계)", "source": "material" }
+      ],
+      "guides": [
+        {
+          "id": "circular",
+          "title": "공지문(Circular) 구성 제안",
+          "titleEs": "Circular informativa",
+          "steps": [
+            { "title": "인사", "titleEs": "Saludo", "desc": "읽는 사람에게 인사해요. 인사 뒤 콜론(:)은 편지와 같아요.", "examples": ["Estimados compañeros:", "Estimados vecinos:"], "source": "app" },
+            { "title": "도입", "titleEs": "Introducción", "desc": "왜 이 글을 쓰는지, 왜 중요한지 짧게 밝혀요.", "examples": ["Ayer asistí a una sesión informativa sobre... y me gustaría compartir con ustedes...", "Es fundamental que todos colaboremos para..."], "source": "app" },
+            { "title": "정보 설명", "titleEs": "Información", "desc": "메모의 정보(대상, 날짜, 장소 등)를 문장으로 풀어 써요. 메모를 그대로 나열하지 마세요.", "examples": ["La campaña está dirigida a...", "A partir del..., será obligatorio..."], "source": "app" },
+            { "title": "권고와 조언", "titleEs": "Recomendaciones", "desc": "접속법을 활용해 구체적인 행동 지침을 줘요.", "examples": ["Les recomiendo que + 접속법", "Es aconsejable + 동사원형", "Conviene que + 접속법"], "source": "app" },
+            { "title": "마무리", "titleEs": "Despedida", "desc": "문의처를 안내하고 인사로 마무리해요.", "examples": ["Si tienen cualquier duda, no duden en consultarme.", "Un saludo cordial,"], "source": "app" }
+          ]
+        },
+        {
+          "id": "resena",
+          "title": "리뷰·비평의 구성",
+          "titleEs": "La reseña / crítica",
+          "steps": [
+            { "title": "제목", "titleEs": "Título", "desc": "짧고 직접적인 제목으로 시작해요. 주어진 제목을 그대로 쓰지 말고 조금 바꿔요.", "examples": ["Una de teatro infantil"], "source": "material" },
+            { "title": "서론", "titleEs": "Introducción", "desc": "언제 무엇을 봤는지, 이 장르가 왜 중요한지 소개해요.", "examples": ["Queridos lectores del blog, el pasado... tuve la oportunidad de asistir a..."], "source": "material" },
+            { "title": "본론", "titleEs": "Desarrollo", "desc": "내용을 짧게 요약하고 연기·연출 등을 평가해요. 관객 반응도 전해요.", "examples": ["Para empezar, ... Además, ...", "A juzgar por la reacción del público, ...", "Por un lado, ... Por otro lado, ..."], "source": "material" },
+            { "title": "결론", "titleEs": "Conclusión", "desc": "작품의 의미와 문화적 기여를 말하고, 다른 작품과 연결하거나, 추천 또는 비추천해요.", "examples": ["A modo de conclusión, me gustaría recomendaros/recomendarles...", "Para mí fue una obra entrañable."], "source": "material" }
+          ]
+        },
+        {
+          "id": "blog",
+          "title": "블로그·기사 글의 구성",
+          "titleEs": "Entrada de blog / artículo",
+          "steps": [
+            { "title": "제목", "titleEs": "Título", "desc": "짧고 직접적인 제목.", "examples": ["Día Mundial de la Tierra: Nuestro planeta nos necesita"], "source": "material" },
+            { "title": "서론", "titleEs": "Introducción", "desc": "주제가 왜 지금 중요한지 소개해요. 블로그라면 이전 글을 언급해도 좋아요.", "examples": ["En un momento de crisis... sin precedentes, os quería recordar la importancia de...", "Queridos lectores, como ya os anuncié en una entrada anterior..."], "source": "material" },
+            { "title": "본론", "titleEs": "Desarrollo", "desc": "문제와 원인을 설명하고 구체적인 조언을 줘요.", "examples": ["En cuanto a..., son muchos los que podríamos mencionar: ...", "Por eso, es fundamental que todos pongamos de nuestra parte.", "Por un lado, ... Además, ... Por otro lado, ..."], "source": "material" },
+            { "title": "결론", "titleEs": "Conclusión", "desc": "요점을 정리하고 독자에게 행동을 권해요.", "examples": ["En conclusión, es necesario tomar medidas concretas para...", "¡Manos a la obra!"], "source": "material" }
+          ]
+        }
+      ],
+      "checklists": []
+    }
+  ],
+  "prompts": [
+    {
+      "id": "t1-ruido",
+      "taskId": "tarea1",
+      "textType": "carta-director",
+      "topic": "도시 · 건강",
+      "title": "Terrazas abiertas hasta la madrugada",
+      "titleKo": "새벽까지 영업하는 테라스",
+      "situation": "En su barrio, el ayuntamiento ha autorizado que varios bares con terraza abran hasta las dos de la madrugada. Desde entonces, muchos vecinos no pueden descansar. Escriba una carta al director de un periódico local en la que exponga su opinión sobre esta medida. En la carta debe:",
+      "situationKo": "시청이 동네 테라스 술집들의 새벽 2시 영업을 허가했고, 그 뒤로 많은 주민이 쉬지 못하고 있어요. 지역 신문 편집장에게 이 조치에 대한 의견을 밝히는 편지를 쓰세요.",
+      "notesTitle": "상황 메모 (오디오 대신 읽기 · 앱에서 만든 내용)",
+      "notes": [
+        "Según un estudio reciente, el ruido nocturno por encima de 55 decibelios aumenta el estrés y los problemas de sueño.",
+        "Varias ciudades españolas ya han limitado el horario de las terrazas en zonas residenciales."
+      ],
+      "bullets": [
+        { "es": "presentarse;", "ko": "자기소개하기", "keywords": ["soy", "me llamo", "vivo", "vecino", "vecina", "lector", "lectora"] },
+        { "es": "explicar cómo le afecta a usted y a sus vecinos esta situación;", "ko": "본인과 이웃이 받는 영향 설명하기", "keywords": ["ruido", "dormir", "descansar", "afecta", "molest"] },
+        { "es": "explicar las consecuencias que, en su opinión, puede tener para la salud;", "ko": "건강에 미칠 결과 설명하기", "keywords": ["salud", "estrés", "sueño", "consecuencia", "insomnio"] },
+        { "es": "proponer soluciones alternativas.", "ko": "대안 제시하기", "keywords": ["propongo", "solución", "soluciones", "debería", "podría", "sería conveniente", "sugiero"] }
+      ],
+      "minWords": 150,
+      "maxWords": 180,
+      "modelAnswer": "Señor director:\n\nSoy vecina del barrio de San Antonio y lectora habitual de su periódico. Le escribo para manifestar mi total desacuerdo con la decisión del ayuntamiento de permitir que las terrazas abran hasta las dos de la madrugada.\n\nDesde que se aprobó esta medida, ni mis vecinos ni yo podemos descansar. El ruido de las conversaciones y de la música se oye hasta muy tarde, y muchos tenemos que levantarnos temprano para ir a trabajar.\n\nEn mi opinión, esta situación puede tener graves consecuencias para la salud. Según he leído, el ruido nocturno aumenta el estrés y provoca problemas de sueño, especialmente en niños y personas mayores.\n\nNo es que esté en contra de los bares, sino que creo que es necesario encontrar un equilibrio. Por eso, propongo que las terrazas cierren a medianoche y que la policía local controle el nivel de ruido.\n\nLe doy las gracias de antemano por su atención.\n\nLucía Pérez, Valencia",
+      "modelAnswerKo": "편집장님께:\n\n저는 산안토니오 동네 주민이자 귀 신문의 애독자입니다. 테라스가 새벽 2시까지 영업하도록 허가한 시청의 결정에 전적으로 반대한다는 뜻을 밝히고자 이 글을 씁니다.\n\n이 조치가 승인된 이후로 저와 이웃들은 쉴 수가 없습니다. 대화 소리와 음악 소리가 아주 늦게까지 들리고, 우리 중 많은 사람이 출근하기 위해 일찍 일어나야 합니다.\n\n제 생각에 이 상황은 건강에 심각한 결과를 가져올 수 있습니다. 제가 읽은 바로는 야간 소음이 스트레스를 높이고 수면 문제를 일으키며, 특히 어린이와 노인에게 그렇습니다.\n\n제가 술집에 반대하는 것이 아니라, 균형을 찾는 것이 필요하다고 생각하는 것입니다. 그래서 테라스는 자정에 문을 닫고, 지역 경찰이 소음 수준을 단속할 것을 제안합니다.\n\n관심을 가져 주셔서 미리 감사드립니다.\n\n루시아 페레스, 발렌시아",
+      "templates": [
+        { "es": "Le escribo para manifestar mi total desacuerdo con...", "ko": "~에 전적으로 반대한다는 뜻을 밝히고자 글을 씁니다" },
+        { "es": "Desde que se aprobó esta medida, ...", "ko": "이 조치가 승인된 이후로 ~" },
+        { "es": "Esta situación puede tener graves consecuencias para...", "ko": "이 상황은 ~에 심각한 결과를 가져올 수 있습니다" },
+        { "es": "No es que esté en contra de..., sino que...", "ko": "~에 반대하는 것이 아니라 ~입니다" },
+        { "es": "Por eso, propongo que + 접속법", "ko": "그래서 ~할 것을 제안합니다" },
+        { "es": "Le doy las gracias de antemano por su atención.", "ko": "관심에 미리 감사드립니다 (교재 표현)" }
+      ]
+    },
+    {
+      "id": "t1-autobus",
+      "taskId": "tarea1",
+      "textType": "carta-organismo",
+      "topic": "교통 · 도시",
+      "title": "Supresión de una línea de autobús",
+      "titleKo": "버스 노선 폐지",
+      "situation": "El ayuntamiento ha suprimido la única línea de autobús que conectaba su barrio con el centro de la ciudad. Escriba una carta a la Concejalía de Movilidad de su ayuntamiento para solicitar que se resuelva este problema. En la carta debe:",
+      "situationKo": "시청이 동네와 시내를 잇는 유일한 버스 노선을 없앴어요. 시청 교통과에 이 문제의 해결을 요청하는 편지를 쓰세요.",
+      "notesTitle": "상황 메모 (오디오 대신 읽기 · 앱에서 만든 내용)",
+      "notes": [
+        "Desde la supresión de la línea 14, los vecinos del barrio Norte tardan una media de 50 minutos en llegar al centro (antes, 20 minutos).",
+        "La asociación de vecinos ha reunido 1.200 firmas."
+      ],
+      "bullets": [
+        { "es": "presentarse;", "ko": "자기소개하기", "keywords": ["soy", "me llamo", "vivo", "vecino", "vecina", "presidente", "presidenta"] },
+        { "es": "explicar la situación y a quién perjudica más;", "ko": "상황과 가장 피해를 보는 사람 설명하기", "keywords": ["perjudica", "afecta", "mayores", "estudiantes", "personas"] },
+        { "es": "aportar datos concretos sobre el problema;", "ko": "문제에 대한 구체적 자료 제시하기", "keywords": ["minutos", "firmas", "1.200", "50", "datos", "media"] },
+        { "es": "proponer medidas y advertir de las consecuencias si no se toman.", "ko": "조치를 제안하고, 조치가 없을 때의 결과 경고하기", "keywords": ["propongo", "solicito", "medidas", "si no", "consecuencia", "de lo contrario"] }
+      ],
+      "minWords": 150,
+      "maxWords": 180,
+      "modelAnswer": "Estimado Sr. Martínez:\n\nMe llamo Daniel Ruiz y soy presidente de la asociación de vecinos del barrio Norte. La razón por la que me dirijo a usted es la supresión de la línea 14 de autobús, la única que conectaba nuestro barrio con el centro.\n\nDesde el mes pasado, la situación se ha vuelto muy complicada. Las personas mayores, que no tienen coche, no pueden ir al médico sin ayuda, y muchos estudiantes llegan tarde a clase. Ahora tardamos una media de cincuenta minutos en llegar al centro, cuando antes tardábamos veinte. Además, nuestra asociación ya ha reunido 1.200 firmas.\n\nPor todo ello, le solicito que se recupere la línea o que, al menos, se ofrezca un servicio en las horas de más demanda. De lo contrario, me temo que muchos comercios del barrio cerrarán y los jóvenes se marcharán a otras zonas.\n\nQuedo a la espera de su respuesta.\n\nAtentamente,\n\nDaniel Ruiz",
+      "modelAnswerKo": "마르티네스 님께:\n\n저는 다니엘 루이스이며 북부 동네 주민회 회장입니다. 제가 연락드리는 이유는 우리 동네와 시내를 잇던 유일한 노선인 14번 버스 노선의 폐지 때문입니다.\n\n지난달부터 상황이 매우 복잡해졌습니다. 차가 없는 노인들은 도움 없이 병원에 갈 수 없고, 많은 학생들이 수업에 지각합니다. 지금은 시내까지 평균 50분이 걸리는데, 예전에는 20분이었습니다. 또한 우리 주민회는 이미 1,200명의 서명을 모았습니다.\n\n이 모든 이유로, 노선을 되살리거나 적어도 수요가 많은 시간대에는 운행해 주시기를 요청드립니다. 그렇지 않으면 동네의 많은 상점이 문을 닫고 젊은이들이 다른 지역으로 떠날까 걱정됩니다.\n\n답변을 기다리겠습니다.\n\n정중히,\n\n다니엘 루이스",
+      "templates": [
+        { "es": "La razón por la que me dirijo a usted es...", "ko": "제가 연락드리는 이유는 ~입니다 (교재 표현 응용)" },
+        { "es": "Desde el mes pasado, la situación se ha vuelto...", "ko": "지난달부터 상황이 ~해졌습니다" },
+        { "es": "Ahora tardamos..., cuando antes tardábamos...", "ko": "지금은 ~ 걸리는데, 예전에는 ~ 걸렸습니다" },
+        { "es": "Por todo ello, le solicito que + 접속법", "ko": "이 모든 이유로 ~해 주시기를 요청합니다" },
+        { "es": "De lo contrario, me temo que...", "ko": "그렇지 않으면 ~할까 걱정됩니다 (교재 표현 응용)" },
+        { "es": "Quedo a la espera de su respuesta.", "ko": "답변을 기다리겠습니다" }
+      ]
+    },
+    {
+      "id": "t1-biblioteca",
+      "taskId": "tarea1",
+      "textType": "carta-organismo",
+      "topic": "문화 · 교육",
+      "title": "Cierre de la biblioteca del barrio",
+      "titleKo": "동네 도서관 폐쇄",
+      "situation": "Por falta de presupuesto, el ayuntamiento quiere cerrar la biblioteca municipal de su barrio. Escriba una carta a la Concejalía de Cultura para pedir que no se cierre. En la carta debe:",
+      "situationKo": "예산 부족으로 시청이 동네 시립 도서관을 닫으려 해요. 시청 문화과에 폐쇄하지 말아 달라고 요청하는 편지를 쓰세요.",
+      "notesTitle": "상황 메모 (오디오 대신 읽기 · 앱에서 만든 내용)",
+      "notes": [
+        "La biblioteca recibe unas 300 visitas al día, sobre todo de estudiantes y personas mayores.",
+        "Cada semana se organizan talleres de lectura gratuitos."
+      ],
+      "bullets": [
+        { "es": "presentarse;", "ko": "자기소개하기", "keywords": ["soy", "me llamo", "vivo", "vecino", "vecina"] },
+        { "es": "explicar la importancia de la biblioteca para el barrio;", "ko": "도서관이 동네에 왜 중요한지 설명하기", "keywords": ["biblioteca", "estudiantes", "mayores", "talleres", "importante", "lugar"] },
+        { "es": "explicar las consecuencias que tendría el cierre;", "ko": "폐쇄했을 때의 결과 설명하기", "keywords": ["si se cierra", "cierre", "perderán", "consecuencia", "se quedará"] },
+        { "es": "proponer alternativas y su grado de implicación personal en esta cuestión.", "ko": "대안과 본인의 참여 정도 제안하기", "keywords": ["propongo", "en lugar de", "colaborar", "voluntari", "dispuest", "por mi parte"] }
+      ],
+      "minWords": 150,
+      "maxWords": 180,
+      "modelAnswer": "Estimada Sra. López:\n\nMe llamo Clara Gómez, soy profesora de secundaria y vivo en el barrio de La Paz desde hace quince años. Le escribo para comunicarle mi preocupación por el posible cierre de la biblioteca municipal de nuestro barrio.\n\nPara muchos vecinos, esta biblioteca es mucho más que un lugar con libros. Los estudiantes van allí porque en casa no tienen un espacio tranquilo, y las personas mayores participan en los talleres de lectura que se organizan cada semana.\n\nSi se cierra, me temo que los jóvenes perderán un lugar seguro para reunirse y que aumentará el aislamiento de los mayores. Además, el barrio se quedará sin ningún espacio cultural.\n\nEntiendo que el presupuesto es limitado, pero propongo que se reduzca el horario en lugar de cerrarla. Por mi parte, estaría dispuesta a colaborar como voluntaria dos tardes a la semana.\n\nLe agradezco de antemano su atención.\n\nAtentamente,\n\nClara Gómez",
+      "modelAnswerKo": "로페스 님께:\n\n저는 클라라 고메스이고, 중학교 교사이며 15년째 라파스 동네에 살고 있습니다. 우리 동네 시립 도서관이 문을 닫을 수도 있다는 데 대한 걱정을 전하고자 이 글을 씁니다.\n\n많은 주민에게 이 도서관은 책이 있는 장소 그 이상입니다. 학생들은 집에 조용한 공간이 없어서 그곳에 가고, 노인들은 매주 열리는 독서 모임에 참여합니다.\n\n도서관이 문을 닫으면, 젊은이들은 모일 수 있는 안전한 장소를 잃고 노인들의 고립은 더 심해질까 걱정됩니다. 게다가 동네에는 문화 공간이 하나도 남지 않게 됩니다.\n\n예산이 한정되어 있다는 것은 이해하지만, 문을 닫는 대신 운영 시간을 줄일 것을 제안합니다. 저로서는 일주일에 이틀 오후 자원봉사자로 협력할 의향이 있습니다.\n\n관심에 미리 감사드립니다.\n\n정중히,\n\n클라라 고메스",
+      "templates": [
+        { "es": "Le escribo para comunicarle mi preocupación por...", "ko": "~에 대한 걱정을 전하고자 글을 씁니다" },
+        { "es": "Para muchos vecinos, ... es mucho más que...", "ko": "많은 주민에게 ~은 ~ 그 이상입니다" },
+        { "es": "Si se cierra, me temo que...", "ko": "문을 닫으면 ~할까 걱정됩니다" },
+        { "es": "Entiendo que..., pero propongo que + 접속법", "ko": "~은 이해하지만 ~할 것을 제안합니다" },
+        { "es": "Por mi parte, estaría dispuesto/a a...", "ko": "저로서는 ~할 의향이 있습니다" },
+        { "es": "Le agradezco de antemano su atención.", "ko": "관심에 미리 감사드립니다" }
+      ]
+    },
+    {
+      "id": "t2-estres",
+      "taskId": "tarea2",
+      "textType": "circular",
+      "topic": "건강 · 직업",
+      "title": "Prevención del estrés laboral",
+      "titleKo": "직장 내 스트레스 예방",
+      "situation": "Usted asistió ayer a una charla sobre la prevención del estrés laboral organizada por su empresa. Debe escribir una circular para sus compañeros de trabajo en la que dé pautas claras y precisas para prevenirlo. Para ello cuenta con las notas que tomó durante la charla. Redacte un texto en el que deberá:",
+      "situationKo": "어제 회사가 연 직장 스트레스 예방 강연에 참석했어요. 강연 중 적은 메모를 바탕으로, 동료들에게 스트레스 예방을 위한 명확하고 구체적인 지침을 주는 공지문을 쓰세요.",
+      "notesTitle": "강연 메모 (앱에서 만든 내용)",
+      "notes": [
+        "Datos: 1 de cada 3 trabajadores sufre estrés.",
+        "Síntomas: dolor de cabeza, insomnio, irritabilidad, falta de concentración.",
+        "Causas: exceso de horas, mala organización, conflictos con compañeros.",
+        "Consejos: pausas cada dos horas, desconectar el móvil del trabajo fuera del horario, hacer deporte, pedir ayuda.",
+        "Servicio: psicóloga de la empresa, martes y jueves, con cita previa."
+      ],
+      "bullets": [
+        { "es": "hacer una pequeña introducción sobre la importancia de prevenir el estrés;", "ko": "스트레스 예방의 중요성에 대한 짧은 도입", "keywords": ["importante", "fundamental", "prevenir", "uno de cada tres", "1 de cada 3"] },
+        { "es": "explicar los síntomas y las causas más frecuentes;", "ko": "흔한 증상과 원인 설명", "keywords": ["síntomas", "dolor de cabeza", "insomnio", "causas", "se debe"] },
+        { "es": "dar consejos concretos para evitarlo;", "ko": "예방을 위한 구체적 조언", "keywords": ["recomiendo", "aconsejable", "pausa", "deporte", "conviene"] },
+        { "es": "informar sobre el servicio de ayuda de la empresa.", "ko": "회사의 지원 서비스 안내", "keywords": ["psicóloga", "cita previa", "martes", "servicio"] }
+      ],
+      "minWords": 150,
+      "maxWords": 180,
+      "modelAnswer": "Estimados compañeros:\n\nAyer asistí a una charla sobre el estrés laboral y me gustaría compartir con vosotros la información más importante. Según los expertos, uno de cada tres trabajadores sufre estrés, por lo que es fundamental que aprendamos a prevenirlo.\n\nLos síntomas más frecuentes son el dolor de cabeza, el insomnio, la irritabilidad y la falta de concentración. Normalmente, el estrés se debe al exceso de horas, a una mala organización o a los conflictos entre compañeros.\n\nPor eso, para evitarlo, os recomiendo que hagáis una pausa cada dos horas y que desconectéis el móvil del trabajo fuera del horario laboral. También es aconsejable practicar deporte y, sobre todo, no tener miedo a pedir ayuda.\n\nPor último, os informo de que la empresa cuenta con una psicóloga que atiende los martes y los jueves con cita previa. Si tenéis cualquier duda, no dudéis en consultarme.\n\nUn saludo cordial,\n\nMarta Sánchez\nDepartamento de Administración",
+      "modelAnswerKo": "동료 여러분께:\n\n어제 직장 스트레스에 관한 강연에 참석했는데, 가장 중요한 정보를 여러분과 나누고 싶습니다. 전문가들에 따르면 노동자 세 명 중 한 명이 스트레스를 겪고 있어서, 우리가 스트레스를 예방하는 법을 배우는 것이 매우 중요합니다.\n\n가장 흔한 증상은 두통, 불면증, 짜증, 집중력 저하입니다. 보통 스트레스는 과도한 근무 시간, 잘못된 업무 조직, 동료 간 갈등 때문에 생깁니다.\n\n그래서 이를 예방하기 위해 두 시간마다 휴식을 취하고, 근무 시간 외에는 업무용 휴대폰을 꺼 두기를 권합니다. 또한 운동을 하는 것이 좋고, 무엇보다 도움을 요청하는 것을 두려워하지 마세요.\n\n마지막으로, 회사에는 화요일과 목요일에 사전 예약으로 상담하는 심리상담사가 있다는 것을 알려 드립니다. 궁금한 점이 있으면 언제든지 저에게 물어보세요.\n\n진심을 담아,\n\n마르타 산체스\n총무부",
+      "templates": [
+        { "es": "Ayer asistí a... y me gustaría compartir con vosotros/ustedes...", "ko": "어제 ~에 참석했고 ~을 나누고 싶습니다" },
+        { "es": "Según los expertos, ..., por lo que es fundamental que + 접속법", "ko": "전문가들에 따르면 ~이므로 ~하는 것이 매우 중요합니다" },
+        { "es": "Normalmente, ... se debe a...", "ko": "보통 ~은 ~ 때문에 생깁니다" },
+        { "es": "Para evitarlo, os/les recomiendo que + 접속법", "ko": "이를 예방하기 위해 ~하기를 권합니다" },
+        { "es": "Os/Les informo de que...", "ko": "~을 알려 드립니다" },
+        { "es": "Si tenéis/tienen cualquier duda, no dudéis/duden en consultarme.", "ko": "궁금한 점이 있으면 언제든지 물어보세요" }
+      ]
+    },
+    {
+      "id": "t2-reciclaje",
+      "taskId": "tarea2",
+      "textType": "circular",
+      "topic": "환경",
+      "title": "Nuevo sistema de recogida de residuos",
+      "titleKo": "새 쓰레기 수거 시스템",
+      "situation": "Usted es el presidente de su comunidad de vecinos y ayer asistió a una reunión informativa del ayuntamiento sobre el nuevo sistema de recogida de residuos. Debe escribir una circular para los vecinos de su edificio en la que explique el nuevo sistema de forma clara. Para ello cuenta con las notas que tomó en la reunión. Redacte un texto en el que deberá:",
+      "situationKo": "당신은 아파트 주민회 회장이고, 어제 시청의 새 쓰레기 수거 시스템 설명회에 참석했어요. 메모를 바탕으로 건물 주민들에게 새 시스템을 명확하게 설명하는 공지문을 쓰세요.",
+      "notesTitle": "설명회 메모 (앱에서 만든 내용)",
+      "notes": [
+        "Inicio: 1 de marzo.",
+        "Marrón: restos orgánicos · Amarillo: envases de plástico y latas · Azul: papel y cartón · Verde: vidrio.",
+        "Horario: sacar la basura entre las 20:00 y las 23:00.",
+        "Multas: hasta 300 euros por no separar los residuos.",
+        "Muebles y objetos grandes: llamar al 010 (servicio gratuito)."
+      ],
+      "bullets": [
+        { "es": "explicar brevemente por qué es importante reciclar;", "ko": "재활용이 왜 중요한지 짧게 설명", "keywords": ["importante", "imprescindible", "fundamental", "contaminación", "medio ambiente"] },
+        { "es": "explicar en qué consiste el nuevo sistema;", "ko": "새 시스템의 내용 설명", "keywords": ["contenedor", "marrón", "amarillo", "azul", "verde", "separar"] },
+        { "es": "dar recomendaciones prácticas a los vecinos;", "ko": "주민들에게 실용적인 권고", "keywords": ["recomiendo", "es importante que", "aconsejable", "conviene", "bolsas", "horario"] },
+        { "es": "informar sobre las sanciones y los servicios disponibles.", "ko": "벌금과 이용 가능한 서비스 안내", "keywords": ["multa", "300", "010", "gratuito", "sanción"] }
+      ],
+      "minWords": 150,
+      "maxWords": 180,
+      "modelAnswer": "Estimados vecinos:\n\nComo presidente de la comunidad, ayer asistí a una reunión del ayuntamiento sobre el nuevo sistema de recogida de residuos, que empezará a funcionar el 1 de marzo. Reciclar es imprescindible para reducir la contaminación, así que os pido a todos vuestra colaboración.\n\nA partir de esa fecha, tendremos que separar la basura en cuatro contenedores: el marrón, para los restos orgánicos; el amarillo, para los envases de plástico y las latas; el azul, para el papel y el cartón, y el verde, para el vidrio.\n\nOs recomiendo que tengáis varias bolsas en casa para separar los residuos desde el principio. Además, es importante que saquéis la basura solo entre las ocho y las once de la noche.\n\nTened en cuenta que no separar bien los residuos puede suponer una multa de hasta 300 euros. Por otro lado, si necesitáis tirar muebles, podéis llamar al 010, un servicio gratuito.\n\nMuchas gracias por vuestra colaboración.\n\nUn saludo,\n\nAndrés Molina",
+      "modelAnswerKo": "주민 여러분께:\n\n주민회 회장으로서 어제 3월 1일부터 시행될 새 쓰레기 수거 시스템에 관한 시청 설명회에 참석했습니다. 재활용은 오염을 줄이는 데 꼭 필요하므로, 모든 분의 협조를 부탁드립니다.\n\n그날부터 우리는 쓰레기를 네 가지 수거함에 나누어 버려야 합니다. 갈색은 음식물 쓰레기, 노란색은 플라스틱 용기와 캔, 파란색은 종이와 판지, 초록색은 유리입니다.\n\n처음부터 쓰레기를 분리할 수 있도록 집에 여러 개의 봉투를 준비해 두시기를 권합니다. 또한 쓰레기는 저녁 8시부터 11시 사이에만 내놓는 것이 중요합니다.\n\n쓰레기를 제대로 분리하지 않으면 최대 300유로의 벌금이 부과될 수 있다는 점을 유의해 주세요. 한편 가구를 버려야 한다면 무료 서비스인 010으로 전화하시면 됩니다.\n\n협조해 주셔서 정말 감사합니다.\n\n안부를 전하며,\n\n안드레스 몰리나",
+      "templates": [
+        { "es": "Como presidente de..., ayer asistí a...", "ko": "~의 회장으로서 어제 ~에 참석했습니다" },
+        { "es": "... es imprescindible para..., así que os/les pido...", "ko": "~은 ~에 꼭 필요하므로 ~을 부탁드립니다" },
+        { "es": "A partir de esa fecha, tendremos que...", "ko": "그날부터 우리는 ~해야 합니다" },
+        { "es": "Os/Les recomiendo que + 접속법", "ko": "~하시기를 권합니다" },
+        { "es": "Tened/Tengan en cuenta que...", "ko": "~라는 점을 유의해 주세요" },
+        { "es": "Muchas gracias por vuestra/su colaboración.", "ko": "협조해 주셔서 감사합니다" }
+      ]
+    }
+  ],
+  "generator": {
+    "tarea1": {
+      "closingBullets": [
+        { "es": "proponer soluciones alternativas.", "ko": "대안 제시하기", "keywords": ["propongo", "solución", "soluciones", "debería", "podría", "sugiero"] },
+        { "es": "proponer su grado de implicación personal en esta cuestión.", "ko": "본인의 참여 정도 제안하기", "keywords": ["colaborar", "dispuest", "por mi parte", "participar", "ayudar"] },
+        { "es": "proponer medidas y advertir de las consecuencias si no se toman.", "ko": "조치를 제안하고, 조치가 없을 때의 결과 경고하기", "keywords": ["propongo", "medidas", "si no", "de lo contrario", "consecuencia"] }
+      ],
+      "situations": [
+        { "textType": "carta-organismo", "topic": "환경", "title": "Un centro comercial en el parque", "titleKo": "공원에 들어설 쇼핑몰", "situation": "El ayuntamiento ha aprobado la construcción de un gran centro comercial en el único parque de su barrio. Escriba una carta a la Concejalía de Urbanismo para expresar su rechazo. En la carta debe:", "situationKo": "시청이 동네 유일한 공원에 대형 쇼핑몰 건설을 승인했어요. 도시계획과에 반대 의견을 전하는 편지를 쓰세요.", "bullets": [
+          { "es": "explicar qué representa el parque para los vecinos;", "ko": "공원이 주민에게 어떤 의미인지 설명하기", "keywords": ["parque", "niños", "pasear", "vecinos", "verde"] },
+          { "es": "explicar las consecuencias que tendría la obra para el barrio;", "ko": "공사가 동네에 미칠 결과 설명하기", "keywords": ["consecuencia", "tráfico", "contaminación", "ruido", "perder"] }
+        ] },
+        { "textType": "carta-organismo", "topic": "도시 · 안전", "title": "Aceras en mal estado", "titleKo": "망가진 보도", "situation": "Las aceras de su calle están rotas desde hace meses y varias personas mayores se han caído. Escriba una carta al ayuntamiento para pedir una solución. En la carta debe:", "situationKo": "몇 달째 거리의 보도가 망가져 있고 노인 여러 명이 넘어졌어요. 시청에 해결을 요청하는 편지를 쓰세요.", "bullets": [
+          { "es": "describir el estado de la calle con datos concretos;", "ko": "거리 상태를 구체적 자료로 묘사하기", "keywords": ["aceras", "rotas", "meses", "caído", "estado"] },
+          { "es": "explicar a quién perjudica más esta situación;", "ko": "누가 가장 피해를 보는지 설명하기", "keywords": ["mayores", "niños", "sillas", "perjudica", "peligro"] }
+        ] },
+        { "textType": "carta-director", "topic": "주거 · 경제", "title": "Pisos turísticos y alquileres", "titleKo": "관광 숙소와 임대료", "situation": "En su ciudad, el precio del alquiler ha subido muchísimo por el aumento de pisos turísticos. Escriba una carta al director de un periódico local para dar su opinión. En la carta debe:", "situationKo": "관광용 숙소가 늘면서 도시의 임대료가 크게 올랐어요. 지역 신문 편집장에게 의견을 밝히는 편지를 쓰세요.", "bullets": [
+          { "es": "explicar cómo afecta esta situación a los jóvenes y a las familias;", "ko": "젊은이와 가족에게 미치는 영향 설명하기", "keywords": ["jóvenes", "familias", "alquiler", "precio", "afecta"] },
+          { "es": "explicar qué consecuencias puede tener para el barrio a largo plazo;", "ko": "장기적으로 동네에 미칠 결과 설명하기", "keywords": ["consecuencia", "barrio", "vecinos", "futuro", "largo plazo"] }
+        ] },
+        { "textType": "carta-director", "topic": "미디어 · 사회", "title": "«Los jóvenes ya no leen»", "titleKo": "\"젊은이들은 더 이상 책을 읽지 않는다\"", "situation": "Un periódico ha publicado un artículo en el que se afirma que los jóvenes ya no leen y solo usan el móvil. Usted no está de acuerdo. Escriba una carta al director del periódico. En la carta debe:", "situationKo": "한 신문이 '젊은이들은 이제 책을 읽지 않고 휴대폰만 한다'는 기사를 실었어요. 당신은 동의하지 않아요. 편집장에게 편지를 쓰세요.", "bullets": [
+          { "es": "explicar por qué no está de acuerdo con el artículo;", "ko": "기사에 동의하지 않는 이유 설명하기", "keywords": ["desacuerdo", "no estoy de acuerdo", "artículo", "no es cierto"] },
+          { "es": "aportar ejemplos de su experiencia personal;", "ko": "본인 경험의 예 제시하기", "keywords": ["por ejemplo", "yo", "mis amigos", "experiencia", "leo"] }
+        ] },
+        { "textType": "carta-organismo", "topic": "교육 · 건강", "title": "Menos horas de educación física", "titleKo": "줄어드는 체육 시간", "situation": "El colegio de su barrio quiere eliminar una hora semanal de educación física para dar más clases de matemáticas. Escriba una carta a la Concejalía de Educación. En la carta debe:", "situationKo": "동네 학교가 수학 수업을 늘리려고 주당 체육 시간 1시간을 없애려 해요. 시청 교육과에 편지를 쓰세요.", "bullets": [
+          { "es": "explicar la importancia del deporte para los niños;", "ko": "아이들에게 운동이 왜 중요한지 설명하기", "keywords": ["deporte", "niños", "salud", "importante", "ejercicio"] },
+          { "es": "explicar las consecuencias que puede tener esta medida en su salud;", "ko": "이 조치가 건강에 미칠 결과 설명하기", "keywords": ["consecuencia", "obesidad", "salud", "sedentari"] }
+        ] },
+        { "textType": "carta-organismo", "topic": "직업 · 사회", "title": "Desempleo juvenil en el barrio", "titleKo": "동네의 청년 실업", "situation": "En su barrio ha aumentado mucho el desempleo entre los jóvenes. Escriba una carta a la Concejalía de Empleo para pedir cursos de formación. En la carta debe:", "situationKo": "동네에서 청년 실업이 크게 늘었어요. 시청 고용과에 직업 교육 과정을 요청하는 편지를 쓰세요.", "bullets": [
+          { "es": "describir la situación de los jóvenes en paro;", "ko": "실업 상태인 젊은이들의 상황 묘사하기", "keywords": ["jóvenes", "paro", "desempleo", "trabajo"] },
+          { "es": "explicar qué ventajas tendrían los cursos para el barrio;", "ko": "교육 과정이 동네에 줄 장점 설명하기", "keywords": ["ventaja", "cursos", "formación", "oportunidad"] }
+        ] },
+        { "textType": "carta-director", "topic": "환경 · 소비", "title": "Comida tirada en el supermercado", "titleKo": "슈퍼마켓의 음식 낭비", "situation": "Ha descubierto que un supermercado de su barrio tira cada día grandes cantidades de comida en buen estado. Escriba una carta al director de un periódico local. En la carta debe:", "situationKo": "동네 슈퍼마켓이 매일 멀쩡한 음식을 대량으로 버린다는 것을 알게 됐어요. 지역 신문 편집장에게 편지를 쓰세요.", "bullets": [
+          { "es": "explicar el problema y cómo lo ha descubierto;", "ko": "문제와 발견 경위 설명하기", "keywords": ["supermercado", "comida", "tira", "descubrí", "vi"] },
+          { "es": "explicar por qué le parece grave;", "ko": "왜 심각하다고 생각하는지 설명하기", "keywords": ["grave", "desperdicio", "personas", "necesitan", "hambre"] }
+        ] },
+        { "textType": "carta-director", "topic": "교통 · 환경", "title": "Centro sin coches", "titleKo": "차 없는 도심", "situation": "El ayuntamiento quiere prohibir los coches en el centro de la ciudad durante los fines de semana. Escriba una carta al director de un periódico local para dar su opinión. En la carta debe:", "situationKo": "시청이 주말에 도심 차량 통행을 금지하려 해요. 지역 신문 편집장에게 의견을 밝히는 편지를 쓰세요.", "bullets": [
+          { "es": "explicar su opinión sobre la medida;", "ko": "이 조치에 대한 의견 밝히기", "keywords": ["opinión", "creo", "considero", "medida", "de acuerdo"] },
+          { "es": "explicar a quién beneficia y a quién perjudica;", "ko": "누구에게 이득이고 누구에게 손해인지 설명하기", "keywords": ["beneficia", "perjudica", "comercios", "vecinos"] }
+        ] }
+      ]
+    },
+    "tarea2": {
+      "situations": [
+        { "textType": "circular", "topic": "건강 · 식생활", "title": "Alimentación sana en el trabajo", "titleKo": "직장에서의 건강한 식생활", "situation": "Usted asistió ayer a una charla sobre alimentación saludable organizada por su empresa. Debe escribir una circular para sus compañeros en la que dé pautas claras para comer mejor durante la jornada laboral. Para ello cuenta con sus notas. Redacte un texto en el que deberá:", "situationKo": "어제 회사의 건강한 식생활 강연에 참석했어요. 메모를 바탕으로 근무 중 더 잘 먹기 위한 지침을 동료들에게 알리는 공지문을 쓰세요.", "notesTitle": "강연 메모 (앱에서 만든 내용)", "notes": ["El 40 % de los empleados come delante del ordenador.", "Problemas: cansancio por la tarde, dolor de estómago, aumento de peso.", "Consejos: comer en la cafetería, beber 2 litros de agua, fruta a media mañana, evitar bollería.", "Novedad: a partir del lunes, fruta gratis en la sala de descanso."], "bullets": [
+          { "es": "hacer una introducción sobre la importancia de comer bien;", "ko": "잘 먹는 것의 중요성 도입", "keywords": ["importante", "fundamental", "comer", "salud"] },
+          { "es": "explicar los problemas más frecuentes;", "ko": "흔한 문제 설명", "keywords": ["cansancio", "estómago", "peso", "problemas"] },
+          { "es": "dar consejos concretos;", "ko": "구체적 조언", "keywords": ["recomiendo", "aconsejable", "agua", "fruta"] },
+          { "es": "informar sobre la novedad de la empresa.", "ko": "회사의 새 소식 안내", "keywords": ["gratis", "lunes", "sala", "novedad"] }
+        ] },
+        { "textType": "circular", "topic": "기술 · 안전", "title": "Seguridad en internet", "titleKo": "인터넷 보안", "situation": "Usted asistió ayer a una sesión sobre seguridad informática en su centro de trabajo. Debe escribir una circular para sus compañeros con pautas claras para evitar fraudes en internet. Para ello cuenta con sus notas. Redacte un texto en el que deberá:", "situationKo": "어제 회사의 정보 보안 교육에 참석했어요. 메모를 바탕으로 인터넷 사기를 피하기 위한 지침을 동료들에게 알리는 공지문을 쓰세요.", "notesTitle": "교육 메모 (앱에서 만든 내용)", "notes": ["El mes pasado hubo 15 intentos de fraude por correo electrónico en la empresa.", "Señales: mensajes urgentes, errores de ortografía, enlaces desconocidos.", "Consejos: no abrir archivos sospechosos, cambiar la contraseña cada 3 meses, no usar la misma contraseña.", "Contacto: departamento de informática, extensión 214."], "bullets": [
+          { "es": "explicar por qué es importante este tema;", "ko": "이 주제가 왜 중요한지 설명", "keywords": ["importante", "fraude", "intentos", "15"] },
+          { "es": "explicar cómo reconocer un mensaje peligroso;", "ko": "위험한 메시지 알아보는 법 설명", "keywords": ["señales", "urgente", "enlace", "errores"] },
+          { "es": "dar recomendaciones prácticas;", "ko": "실용적인 권고", "keywords": ["recomiendo", "contraseña", "no abr", "conviene"] },
+          { "es": "indicar a quién deben dirigirse en caso de duda.", "ko": "문의처 안내", "keywords": ["informática", "214", "extensión", "contactar"] }
+        ] },
+        { "textType": "circular", "topic": "환경 · 생활", "title": "Ahorro de energía en el edificio", "titleKo": "건물 에너지 절약", "situation": "Usted es el presidente de su comunidad de vecinos y asistió a una charla sobre ahorro de energía. Debe escribir una circular para los vecinos con pautas claras para reducir el consumo. Para ello cuenta con sus notas. Redacte un texto en el que deberá:", "situationKo": "당신은 주민회 회장이고 에너지 절약 강연에 참석했어요. 메모를 바탕으로 소비를 줄이기 위한 지침을 주민들에게 알리는 공지문을 쓰세요.", "notesTitle": "강연 메모 (앱에서 만든 내용)", "notes": ["La factura de luz de la comunidad ha subido un 30 % este año.", "Gastos principales: luces de la escalera, ascensor, calefacción.", "Consejos: usar la escalera para ir a los primeros pisos, calefacción a 20 °C, apagar los aparatos en lugar de dejarlos en espera.", "Novedad: en mayo se instalarán sensores de luz en la escalera."], "bullets": [
+          { "es": "explicar la situación actual;", "ko": "현재 상황 설명", "keywords": ["factura", "30", "subido", "consumo"] },
+          { "es": "explicar en qué se gasta más energía;", "ko": "에너지가 가장 많이 쓰이는 곳 설명", "keywords": ["ascensor", "calefacción", "luces", "gasto"] },
+          { "es": "dar consejos prácticos;", "ko": "실용적인 조언", "keywords": ["recomiendo", "escalera", "apagar", "20"] },
+          { "es": "informar sobre las mejoras previstas.", "ko": "예정된 개선 사항 안내", "keywords": ["sensores", "mayo", "instalar"] }
+        ] },
+        { "textType": "circular", "topic": "건강 · 날씨", "title": "Ola de calor", "titleKo": "폭염", "situation": "Usted trabaja en un centro de mayores y asistió ayer a una sesión informativa sobre los riesgos del calor. Debe escribir una circular para las familias de los residentes con pautas claras de prevención. Para ello cuenta con sus notas. Redacte un texto en el que deberá:", "situationKo": "당신은 노인 복지시설에서 일하고 어제 폭염 위험에 관한 설명회에 참석했어요. 메모를 바탕으로 입소자 가족들에게 예방 지침을 알리는 공지문을 쓰세요.", "notesTitle": "설명회 메모 (앱에서 만든 내용)", "notes": ["Se esperan temperaturas de más de 40 °C la próxima semana.", "Grupos de riesgo: mayores de 75 años, enfermos del corazón.", "Síntomas: mareo, dolor de cabeza, piel muy seca.", "Consejos: beber agua aunque no haya sed, ropa ligera, no salir entre las 12:00 y las 17:00.", "El centro tendrá una sala con aire acondicionado abierta todo el día."], "bullets": [
+          { "es": "hacer una introducción sobre el aviso de calor;", "ko": "폭염 경보에 대한 도입", "keywords": ["calor", "40", "temperaturas", "semana"] },
+          { "es": "explicar quiénes corren más riesgo y los síntomas;", "ko": "위험군과 증상 설명", "keywords": ["riesgo", "mayores", "síntomas", "mareo"] },
+          { "es": "dar consejos de prevención;", "ko": "예방 조언", "keywords": ["recomiendo", "agua", "ropa", "no salir"] },
+          { "es": "informar sobre las medidas del centro.", "ko": "시설의 조치 안내", "keywords": ["sala", "aire acondicionado", "centro"] }
+        ] }
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+[
+  { "id": "s-e1", "difficulty": "easy", "ko": "나는 스페인어로 책 읽는 것을 좋아한다.", "es": "Me gusta leer libros en español." },
+  { "id": "s-e2", "difficulty": "easy", "ko": "내일 나는 할머니를 방문할 것이다.", "es": "Mañana voy a visitar a mi abuela." },
+  { "id": "s-e3", "difficulty": "easy", "ko": "여름에는 매우 덥다.", "es": "En verano hace mucho calor." },
+  { "id": "s-e4", "difficulty": "easy", "ko": "내 남동생은 병원에서 일한다.", "es": "Mi hermano trabaja en un hospital." },
+  { "id": "s-e5", "difficulty": "easy", "ko": "기차역은 어디에 있나요?", "es": "¿Dónde está la estación de tren?" },
+
+  { "id": "s-m1", "difficulty": "medium", "ko": "어렸을 때, 나는 공원에서 놀곤 했다.", "es": "Cuando era niño, jugaba en el parque." },
+  { "id": "s-m2", "difficulty": "medium", "ko": "네가 좋은 하루를 보내길 바라.", "es": "Espero que tengas un buen día." },
+  { "id": "s-m3", "difficulty": "medium", "ko": "나는 이미 숙제를 끝냈다.", "es": "Ya he terminado mis deberes." },
+  { "id": "s-m4", "difficulty": "medium", "ko": "집에 도착하면 너에게 전화할게.", "es": "Te llamaré cuando llegue a casa." },
+  { "id": "s-m5", "difficulty": "medium", "ko": "우리가 운동을 하는 것은 중요하다.", "es": "Es importante que hagamos ejercicio." },
+
+  { "id": "s-h1", "difficulty": "hard", "ko": "시간이 더 있다면, 피아노 치는 법을 배울 텐데.", "es": "Si tuviera más tiempo, aprendería a tocar el piano.", "distractors": ["tengo", "aprenderé"] },
+  { "id": "s-h2", "difficulty": "hard", "ko": "나는 정부가 옳은 결정을 내렸다고 생각하지 않는다.", "es": "No creo que el gobierno haya tomado la decisión correcta.", "distractors": ["ha", "tomando"] },
+  { "id": "s-h3", "difficulty": "hard", "ko": "네가 파티에 왔으면 좋았을 텐데.", "es": "Me habría gustado que vinieras a la fiesta.", "distractors": ["vienes", "gustaba"] },
+  { "id": "s-h4", "difficulty": "hard", "ko": "내일 비가 오더라도, 우리는 해변에 갈 것이다.", "es": "Aunque llueva mañana, iremos a la playa.", "distractors": ["llueve", "fuimos"] },
+  { "id": "s-h5", "difficulty": "hard", "ko": "나는 테라스가 있고 햇빛이 잘 드는 아파트를 찾고 있다.", "es": "Busco un piso que tenga terraza y mucha luz.", "distractors": ["tiene", "cual"] }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ot-cul-1", "field": "Cultura", "fieldKo": "문화", "format": "tarea1",
+    "title": "Los jóvenes y la cultura", "titleKo": "젊은이와 문화생활",
+    "situation": "Cada vez menos jóvenes van al teatro, a los museos o a conciertos de música clásica. El Ministerio de Cultura estudia varias medidas.",
+    "situationKo": "극장, 박물관, 클래식 공연에 가는 젊은이가 점점 줄고 있어요. 문화부가 여러 방안을 검토하고 있어요.",
+    "proposals": [
+      { "es": "Entradas gratuitas para menores de 25 años.", "ko": "25세 미만 무료 입장" },
+      { "es": "Organizar visitas obligatorias desde las escuelas.", "ko": "학교 단위 의무 관람" },
+      { "es": "Usar las redes sociales para promocionar los eventos.", "ko": "소셜 미디어로 행사 홍보" },
+      { "es": "Programar obras y exposiciones con temas actuales.", "ko": "요즘 주제를 다룬 공연·전시 기획" },
+      { "es": "Abrir los museos por la noche con música y actividades.", "ko": "음악과 활동이 있는 박물관 야간 개장" }
+    ],
+    "model": "Por supuesto, los jóvenes consumen mucha cultura, pero lo hacen sobre todo a través de las pantallas. Sin embargo, los teatros y los museos ofrecen una experiencia única que no deberíamos perder. Voy a comentar cuatro propuestas.\n\nLas entradas gratuitas para menores de veinticinco años eliminarían una barrera muy importante, puesto que muchos estudiantes no pueden pagar una entrada de teatro. Esta medida conlleva un gasto para el Estado, pero yo lo considero una inversión.\n\nLas visitas obligatorias desde las escuelas permiten que todos los niños conozcan un museo al menos una vez. El inconveniente es que, si se sienten obligados, algunos pueden aburrirse y no volver nunca.\n\nUsar las redes sociales es una idea muy acertada, pues es allí donde los jóvenes pasan su tiempo. Un claro ejemplo de ello es que muchos conciertos se llenan después de hacerse famosos en internet.\n\nEn cuanto a abrir los museos por la noche, me parece una propuesta original que podría convertir la cultura en un plan con amigos.\n\nEn conclusión, yo combinaría las entradas gratuitas con una buena presencia en redes sociales.",
+    "modelKo": "물론 젊은이들은 문화를 많이 소비하지만, 주로 화면을 통해서입니다. 하지만 극장과 박물관은 놓쳐서는 안 될 특별한 경험을 줍니다. 네 가지 제안에 대해 말씀드리겠습니다.\n\n25세 미만 무료 입장은 아주 큰 장벽을 없애 줄 것입니다. 많은 학생이 연극 입장권을 살 돈이 없으니까요. 이 조치에는 국가의 비용이 따르지만, 저는 그것을 투자라고 생각합니다.\n\n학교 단위 의무 관람은 모든 아이가 적어도 한 번은 박물관을 알게 해 줍니다. 단점은 억지로 간다고 느끼면 일부는 지루해하고 다시는 가지 않을 수 있다는 것입니다.\n\n소셜 미디어를 활용하는 것은 아주 적절한 생각입니다. 젊은이들이 시간을 보내는 곳이 바로 그곳이니까요. 그 분명한 예가 바로 인터넷에서 유명해진 뒤 매진되는 많은 콘서트입니다.\n\n박물관 야간 개장에 대해서는, 문화를 친구들과의 약속으로 바꿀 수 있는 독창적인 제안이라고 생각합니다.\n\n결론적으로 저는 무료 입장과 소셜 미디어 활동을 함께 하겠습니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Cree que la cultura debería ser gratuita?", "qKo": "문화생활은 무료여야 한다고 생각하나요?", "a": "No toda, pero sí debería ser accesible. A mi parecer, lo ideal sería tener precios reducidos para estudiantes y algunos días gratuitos al mes, como hacen muchos museos.", "aKo": "전부는 아니지만 누구나 접근할 수 있어야 합니다. 제 생각에는 많은 박물관처럼 학생 할인과 한 달에 며칠 무료 입장일이 있는 것이 가장 이상적입니다." },
+      { "type": "reason", "q": "¿Por qué los jóvenes van menos al teatro que antes?", "qKo": "왜 젊은이들이 예전보다 극장에 덜 갈까요?", "a": "Principalmente porque tienen muchas otras opciones de ocio en casa, más baratas y cómodas. Además, a veces piensan que el teatro es algo aburrido o para gente mayor.", "aKo": "주로 집에서 즐길 수 있는 더 싸고 편한 여가 활동이 많기 때문입니다. 게다가 연극은 지루하거나 나이 든 사람들을 위한 것이라고 생각하기도 합니다." },
+      { "type": "example", "q": "¿Cuál fue la última actividad cultural que hizo?", "qKo": "마지막으로 한 문화 활동은 무엇인가요?", "a": "El mes pasado fui a una exposición de fotografía sobre la Ciudad de México. Me gustó mucho, porque las fotos mostraban la vida diaria de la gente, no solo los lugares turísticos.", "aKo": "지난달 멕시코시티를 주제로 한 사진전에 갔습니다. 관광지만이 아니라 사람들의 일상을 보여 줘서 아주 좋았습니다." },
+      { "type": "solution", "q": "¿Qué podrían hacer los teatros para atraer a más jóvenes?", "qKo": "극장은 젊은이를 더 끌어들이기 위해 무엇을 할 수 있을까요?", "a": "Podrían ofrecer entradas de última hora más baratas y organizar encuentros con los actores después de la función. Así la experiencia sería más cercana y social.", "aKo": "공연 직전에 더 싼 입장권을 팔고, 공연 후 배우들과의 만남을 마련할 수 있습니다. 그러면 경험이 더 친근하고 사교적이 될 것입니다." }
+    ]
+  },
+  {
+    "id": "ot-cul-2", "field": "Cultura", "fieldKo": "문화", "format": "tarea1",
+    "title": "El cierre de librerías y cines de barrio", "titleKo": "동네 서점·영화관의 폐업",
+    "situation": "Muchas librerías y cines pequeños están cerrando porque la gente compra libros por internet y ve películas en plataformas digitales. El ayuntamiento propone varias medidas.",
+    "situationKo": "사람들이 책을 인터넷으로 사고 영화를 온라인 플랫폼으로 보면서 작은 서점과 영화관이 많이 문을 닫고 있어요. 시청이 여러 방안을 내놓았어요.",
+    "proposals": [
+      { "es": "Reducir los impuestos a las librerías y cines independientes.", "ko": "독립 서점·영화관 세금 감면" },
+      { "es": "Crear un bono cultural para los jóvenes.", "ko": "청년 문화 바우처 도입" },
+      { "es": "Organizar ferias del libro y festivales de cine en los barrios.", "ko": "동네 도서 박람회·영화제 개최" },
+      { "es": "Convertir los locales cerrados en centros culturales públicos.", "ko": "폐업한 공간을 공공 문화센터로 전환" },
+      { "es": "Obligar a las plataformas digitales a invertir en la cultura local.", "ko": "온라인 플랫폼에 지역 문화 투자 의무화" }
+    ],
+    "model": "Las librerías y los cines de barrio no son solo negocios: son lugares de encuentro. A pesar de que comprar por internet es más cómodo, creo que perderlos sería una pena. Voy a analizar cuatro propuestas.\n\nReducir los impuestos a los negocios independientes les daría un respiro inmediato, mientras que otras medidas tardarían más en notarse. El riesgo es que, aun así, algunos no puedan competir con los precios de internet.\n\nEl bono cultural para jóvenes me parece una excelente idea. En concreto, si los jóvenes solo pudieran usarlo en comercios locales, ayudaría a las librerías y crearía nuevos lectores.\n\nLas ferias del libro y los festivales de cine, así como otras actividades al aire libre, dan vida a los barrios, aunque solo duran unos días al año.\n\nPor último, convertir los locales cerrados en centros culturales es una solución interesante, pero llega cuando el negocio ya ha desaparecido.\n\nDesde mi punto de vista, hay que actuar rápido; de lo contrario, en pocos años no quedará ninguna librería de barrio.",
+    "modelKo": "동네 서점과 영화관은 단순한 가게가 아니라 만남의 장소입니다. 인터넷으로 사는 것이 더 편하지만, 이들을 잃는 것은 안타까운 일이라고 생각합니다. 네 가지 제안을 분석해 보겠습니다.\n\n독립 업체의 세금을 줄이면 당장 숨통이 트이는 반면, 다른 조치들은 효과가 나타나기까지 더 오래 걸릴 것입니다. 위험은 그래도 일부는 인터넷 가격과 경쟁하지 못할 수 있다는 것입니다.\n\n청년 문화 바우처는 훌륭한 생각이라고 봅니다. 구체적으로 말하면, 젊은이들이 지역 상점에서만 쓸 수 있다면 서점을 돕고 새로운 독자를 만들 것입니다.\n\n도서 박람회와 영화제뿐만 아니라 다른 야외 활동도 동네에 활기를 주지만, 일 년에 며칠뿐입니다.\n\n마지막으로, 폐업한 공간을 문화센터로 바꾸는 것은 흥미로운 해결책이지만, 가게가 이미 사라진 뒤에야 오는 해결책입니다.\n\n제 관점에서는 빨리 행동해야 합니다. 그렇지 않으면 몇 년 안에 동네 서점은 하나도 남지 않을 것입니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Prefiere comprar libros en una librería o por internet?", "qKo": "책을 서점에서 사는 것과 인터넷으로 사는 것 중 무엇을 선호하나요?", "a": "Prefiero la librería, porque me gusta hojear los libros y pedir consejo al librero. Sin embargo, reconozco que, cuando busco un libro difícil de encontrar, compro por internet.", "aKo": "서점을 더 좋아합니다. 책을 훑어보고 서점 주인에게 추천을 받는 게 좋으니까요. 하지만 구하기 어려운 책을 찾을 때는 인터넷으로 산다는 것을 인정합니다." },
+      { "type": "reason", "q": "¿Por qué la gente va menos al cine?", "qKo": "왜 사람들이 영화관에 덜 갈까요?", "a": "Esto se debe principalmente a las plataformas digitales: por el precio de una entrada puedes ver películas durante todo un mes en casa. Además, ir al cine requiere tiempo y transporte.", "aKo": "이는 주로 온라인 플랫폼 때문입니다. 영화표 한 장 값으로 한 달 내내 집에서 영화를 볼 수 있습니다. 게다가 영화관에 가려면 시간과 이동이 필요합니다." },
+      { "type": "example", "q": "¿Hay alguna librería o cine que sea especial para usted?", "qKo": "당신에게 특별한 서점이나 영화관이 있나요?", "a": "Sí, cerca de mi universidad había una pequeña librería de segunda mano. Pasaba horas allí y el dueño siempre me recomendaba novelas. Por desgracia, cerró el año pasado.", "aKo": "네, 대학 근처에 작은 헌책방이 있었습니다. 거기서 몇 시간씩 보냈고 주인은 늘 소설을 추천해 주었습니다. 안타깝게도 작년에 문을 닫았습니다." },
+      { "type": "proscons", "q": "¿Qué ventajas tienen las plataformas digitales?", "qKo": "온라인 플랫폼은 어떤 장점이 있나요?", "a": "Por un lado, ofrecen muchísimas películas a un precio bajo y puedes verlas cuando quieras. Por otro lado, ver películas en casa es una experiencia más solitaria que ir al cine con amigos.", "aKo": "한편으로는 아주 많은 영화를 싼 가격에 원할 때 볼 수 있습니다. 다른 한편으로는 집에서 영화를 보는 것은 친구들과 영화관에 가는 것보다 더 고독한 경험입니다." }
+    ]
+  },
+  {
+    "id": "ot-red-1", "field": "Redes sociales", "fieldKo": "소셜 미디어", "format": "tarea1",
+    "title": "Las noticias falsas", "titleKo": "가짜 뉴스",
+    "situation": "Las noticias falsas se difunden cada vez más rápido en las redes sociales y crean confusión en temas como la salud o la política. Expertos proponen varias medidas.",
+    "situationKo": "가짜 뉴스가 소셜 미디어에서 점점 더 빨리 퍼지면서 건강이나 정치 같은 주제에서 혼란을 일으켜요. 전문가들이 여러 조치를 제안하고 있어요.",
+    "proposals": [
+      { "es": "Obligar a las redes sociales a eliminar las noticias falsas en 24 horas.", "ko": "소셜 미디어에 가짜 뉴스 24시간 내 삭제 의무화" },
+      { "es": "Enseñar en las escuelas a comprobar la información.", "ko": "학교에서 정보 검증법 교육" },
+      { "es": "Multar a quienes compartan noticias falsas.", "ko": "가짜 뉴스 공유자에게 벌금" },
+      { "es": "Crear agencias independientes que verifiquen las noticias.", "ko": "독립적인 팩트체크 기관 설립" },
+      { "es": "Marcar con una etiqueta las publicaciones dudosas.", "ko": "의심스러운 게시물에 표시 달기" }
+    ],
+    "model": "Lo que más me preocupa de las noticias falsas es que se difundan más rápido que las verdaderas, sobre todo cuando hablan de salud. Voy a comentar cuatro propuestas.\n\nObligar a las redes sociales a eliminar las noticias falsas en veinticuatro horas parece eficaz. Por supuesto, las empresas tecnológicas tienen una gran responsabilidad. Sin embargo, existe el riesgo de que eliminen opiniones legítimas por error.\n\nEnseñar en las escuelas a comprobar la información es, para mí, la medida más importante a largo plazo. Si los jóvenes aprenden a buscar la fuente de una noticia, será mucho más difícil engañarlos.\n\nMultar a quienes compartan noticias falsas me parece excesivo. Muchas personas las comparten sin mala intención, porque creen que son verdaderas.\n\nLas etiquetas en las publicaciones dudosas son una buena idea, siempre y cuando las ponga una organización independiente y no el propio gobierno.\n\nEn definitiva, en lugar de castigar a los usuarios, sería mejor educarlos y exigir más a las plataformas.",
+    "modelKo": "가짜 뉴스에 대해 제가 가장 걱정하는 것은, 특히 건강에 관한 것일 때 진짜 뉴스보다 더 빨리 퍼진다는 점입니다. 네 가지 제안에 대해 말씀드리겠습니다.\n\n소셜 미디어에 가짜 뉴스를 24시간 안에 삭제하게 하는 것은 효과적으로 보입니다. 물론 기술 기업들에는 큰 책임이 있습니다. 하지만 실수로 정당한 의견까지 삭제할 위험이 있습니다.\n\n학교에서 정보 검증법을 가르치는 것이 제게는 장기적으로 가장 중요한 조치입니다. 젊은이들이 뉴스의 출처를 찾는 법을 배우면 그들을 속이기가 훨씬 어려워질 것입니다.\n\n가짜 뉴스를 공유한 사람에게 벌금을 물리는 것은 지나치다고 생각합니다. 많은 사람이 진짜라고 믿고 악의 없이 공유하니까요.\n\n의심스러운 게시물에 표시를 다는 것은 좋은 생각입니다. 정부가 아니라 독립적인 기관이 단다는 조건이라면요.\n\n결국 사용자를 처벌하는 대신, 교육하고 플랫폼에 더 많은 것을 요구하는 편이 나을 것입니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Confía usted en las noticias que ve en las redes sociales?", "qKo": "소셜 미디어에서 보는 뉴스를 믿나요?", "a": "Solo hasta cierto punto. Si una noticia me sorprende mucho, la busco en un periódico serio antes de creerla o compartirla.", "aKo": "어느 정도까지만 믿습니다. 어떤 뉴스가 아주 놀라우면, 믿거나 공유하기 전에 신뢰할 만한 신문에서 찾아봅니다." },
+      { "type": "reason", "q": "¿Por qué la gente comparte noticias falsas?", "qKo": "사람들은 왜 가짜 뉴스를 공유할까요?", "a": "A veces por las emociones: una noticia que nos da miedo o rabia se comparte sin pensar. Además, mucha gente solo lee el título y no comprueba quién la ha publicado.", "aKo": "때로는 감정 때문입니다. 두렵거나 화나게 하는 뉴스는 생각 없이 공유됩니다. 게다가 많은 사람이 제목만 읽고 누가 올렸는지 확인하지 않습니다." },
+      { "type": "example", "q": "¿Ha creído alguna vez una noticia falsa?", "qKo": "가짜 뉴스를 믿은 적이 있나요?", "a": "Sí, una vez compartí en un grupo de amigos un mensaje sobre un remedio casero contra la gripe. Luego descubrí que no tenía ninguna base científica y me dio bastante vergüenza.", "aKo": "네, 한번은 친구들 단체방에 독감에 좋은 민간요법 메시지를 공유했습니다. 나중에 아무런 과학적 근거가 없다는 걸 알고 꽤 부끄러웠습니다." },
+      { "type": "solution", "q": "¿Qué consejos daría para detectar una noticia falsa?", "qKo": "가짜 뉴스를 알아보려면 어떤 조언을 하겠어요?", "a": "Comprobar la fuente, mirar la fecha y buscar si otros medios dicen lo mismo. También hay que desconfiar de los títulos muy exagerados, porque suelen buscar clics, no informar.", "aKo": "출처를 확인하고, 날짜를 보고, 다른 매체도 같은 말을 하는지 찾아봐야 합니다. 또한 지나치게 과장된 제목은 의심해야 합니다. 정보를 주기보다 클릭을 노리는 경우가 많으니까요." }
+    ]
+  },
+  {
+    "id": "ot-red-2", "field": "Redes sociales", "fieldKo": "소셜 미디어", "format": "tarea3",
+    "title": "Los adolescentes y las redes sociales", "titleKo": "청소년과 소셜 미디어",
+    "situation": "Esta es una encuesta realizada entre adolescentes de 13 a 17 años sobre el tiempo que pasan en las redes sociales. Fíjese en los resultados y coméntelos con el entrevistador.",
+    "situationKo": "13~17세 청소년이 소셜 미디어에 쓰는 시간에 관한 설문이에요. 결과를 보고 면접관과 이야기해 보세요.",
+    "survey": {
+      "question": "¿Cuántas horas al día pasa en las redes sociales?", "questionKo": "하루에 몇 시간 소셜 미디어를 하나요?",
+      "rows": [
+        { "label": "Menos de 1 hora", "labelKo": "1시간 미만", "value": "9 %" },
+        { "label": "Entre 1 y 2 horas", "labelKo": "1~2시간", "value": "23 %" },
+        { "label": "Entre 2 y 4 horas", "labelKo": "2~4시간", "value": "37 %" },
+        { "label": "Más de 4 horas", "labelKo": "4시간 이상", "value": "31 %" }
+      ]
+    },
+    "model": "El dato que más me ha llamado la atención es que el 31 % de los adolescentes pasa más de cuatro horas al día en las redes sociales. Si sumamos el grupo de dos a cuatro horas, casi siete de cada diez superan las dos horas diarias. Me parece una cifra preocupante.\n\nEn cambio, solo el 9 % las usa menos de una hora, lo que demuestra lo difícil que es desconectar a esa edad.\n\nCuando yo era adolescente, las redes sociales no eran tan importantes, pero ya pasaba bastante tiempo con el celular. En mi caso, hoy las uso entre una y dos horas al día, sobre todo para hablar con mis amigos.\n\nCreo que la gente de mi entorno daría respuestas parecidas a las de la encuesta, especialmente mis primos más jóvenes.\n\nSi pudiera añadir una pregunta, preguntaría qué hacen exactamente en las redes, porque no es lo mismo ver videos educativos que pasar horas mirando fotos de famosos.",
+    "modelKo": "가장 눈에 띈 데이터는 청소년의 31%가 하루 4시간 넘게 소셜 미디어를 한다는 것입니다. 2~4시간 그룹을 더하면 거의 10명 중 7명이 하루 2시간을 넘깁니다. 걱정스러운 수치라고 생각합니다.\n\n반면에 1시간 미만으로 쓰는 청소년은 9%뿐인데, 이는 그 나이에 접속을 끊는 것이 얼마나 어려운지 보여 줍니다.\n\n제가 청소년이었을 때는 소셜 미디어가 그렇게 중요하지 않았지만, 그때도 휴대폰을 꽤 오래 봤습니다. 제 경우에는 지금 하루 1~2시간 정도 쓰는데, 주로 친구들과 이야기하기 위해서입니다.\n\n제 주변 사람들, 특히 어린 사촌들은 설문과 비슷하게 답할 것 같습니다.\n\n질문을 하나 추가할 수 있다면, 소셜 미디어에서 정확히 무엇을 하는지 묻겠습니다. 교육 영상을 보는 것과 연예인 사진을 몇 시간씩 보는 것은 같지 않으니까요.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Cree que los padres deberían controlar el uso de las redes de sus hijos?", "qKo": "부모가 자녀의 소셜 미디어 사용을 관리해야 한다고 생각하나요?", "a": "Sí, pero sin prohibirlo todo. Lo ideal sería llegar a acuerdos, por ejemplo, no usar el celular durante la cena ni después de cierta hora.", "aKo": "네, 하지만 전부 금지하지는 말아야 합니다. 예를 들어 저녁 식사 중이나 특정 시간 이후에는 휴대폰을 쓰지 않는 식으로 합의하는 것이 가장 이상적입니다." },
+      { "type": "reason", "q": "¿Por qué cree que los adolescentes pasan tanto tiempo en las redes?", "qKo": "왜 청소년들이 소셜 미디어에 그렇게 많은 시간을 쓸까요?", "a": "Porque allí está su vida social y tienen miedo de perderse algo. Además, las aplicaciones están diseñadas para que sigamos mirando, ya que cada video lleva a otro.", "aKo": "그곳에 사회생활이 있고 무언가를 놓칠까 두렵기 때문입니다. 게다가 앱은 영상 하나가 다른 영상으로 이어지도록, 우리가 계속 보도록 설계되어 있습니다." },
+      { "type": "example", "q": "¿Qué red social usa más y para qué?", "qKo": "어떤 소셜 미디어를 가장 많이 쓰고, 무엇을 위해 쓰나요?", "a": "Uso sobre todo una aplicación de mensajería para hablar con mi familia y una red de fotos para seguir a cocineros y viajeros. Me inspiran para probar recetas y planear viajes.", "aKo": "주로 가족과 이야기하는 메신저 앱과, 요리사와 여행가를 팔로하는 사진 앱을 씁니다. 새로운 요리법을 시도하고 여행을 계획하는 데 영감을 줍니다." },
+      { "type": "proscons", "q": "¿Qué efectos positivos pueden tener las redes sociales en los jóvenes?", "qKo": "소셜 미디어는 젊은이들에게 어떤 긍정적인 영향을 줄 수 있나요?", "a": "Por un lado, les permiten mantener el contacto con sus amigos y descubrir intereses nuevos. Por otro lado, pueden encontrar apoyo en comunidades de personas con problemas parecidos.", "aKo": "한편으로는 친구들과 연락을 유지하고 새로운 관심사를 발견할 수 있게 해 줍니다. 다른 한편으로는 비슷한 문제를 가진 사람들의 공동체에서 지지를 얻을 수 있습니다." }
+    ]
+  },
+  {
+    "id": "ot-con-1", "field": "Consumo", "fieldKo": "소비", "format": "tarea1",
+    "title": "El desperdicio de alimentos", "titleKo": "음식물 낭비",
+    "situation": "Cada año se tiran a la basura toneladas de comida en buen estado en supermercados, restaurantes y hogares. Varias organizaciones proponen soluciones.",
+    "situationKo": "매년 슈퍼마켓, 식당, 가정에서 멀쩡한 음식이 수 톤씩 버려져요. 여러 단체가 해결책을 제안하고 있어요.",
+    "proposals": [
+      { "es": "Obligar a los supermercados a donar la comida que no venden.", "ko": "슈퍼마켓에 팔지 못한 음식 기부 의무화" },
+      { "es": "Vender más barata la fruta fea o con fecha de caducidad próxima.", "ko": "못생긴 과일이나 유통기한 임박 제품 할인 판매" },
+      { "es": "Hacer campañas para enseñar a planificar las compras.", "ko": "장보기 계획법을 알려 주는 캠페인" },
+      { "es": "Permitir llevarse a casa la comida sobrante en los restaurantes.", "ko": "식당에서 남은 음식 포장 허용" },
+      { "es": "Multar a las empresas que tiren alimentos.", "ko": "음식을 버리는 기업에 벌금" }
+    ],
+    "model": "Me parece increíble que, mientras millones de personas pasan hambre, se tire tanta comida en buen estado. Voy a comentar cuatro propuestas.\n\nObligar a los supermercados a donar la comida que no venden es, desde mi punto de vista, la medida más justa. No solo reduce el desperdicio, sino que también ayuda a las familias que más lo necesitan. El inconveniente es la organización: hace falta transportar y repartir los alimentos rápidamente.\n\nVender más barata la fruta fea o con fecha próxima beneficia a todos: el supermercado vende más y el cliente ahorra dinero.\n\nLas campañas para planificar las compras son útiles, dado que gran parte del desperdicio ocurre en casa. Sin embargo, no cambiarán los hábitos a no ser que vayan acompañadas de otras medidas.\n\nPor último, llevarse la comida sobrante del restaurante debería ser algo normal. En algunos países la gente siente vergüenza de pedirlo, y eso habría que cambiarlo.\n\nEstoy convencido de que, combinando las donaciones obligatorias con precios más bajos, podríamos reducir mucho el problema.",
+    "modelKo": "수백만 명이 굶주리는 동안 멀쩡한 음식이 이렇게 많이 버려진다는 것은 믿기 어렵습니다. 네 가지 제안에 대해 말씀드리겠습니다.\n\n슈퍼마켓에 팔지 못한 음식을 기부하게 하는 것이 제 관점에서는 가장 공정한 조치입니다. 낭비를 줄일 뿐만 아니라 가장 도움이 필요한 가정을 돕기도 합니다. 단점은 조직입니다. 음식을 빨리 옮기고 나눠야 합니다.\n\n못생긴 과일이나 유통기한 임박 제품을 싸게 파는 것은 모두에게 이득입니다. 슈퍼마켓은 더 많이 팔고 손님은 돈을 아낍니다.\n\n낭비의 상당 부분이 가정에서 일어나므로 장보기 계획 캠페인은 유용합니다. 하지만 다른 조치가 함께하지 않는 한 습관을 바꾸지는 못할 것입니다.\n\n마지막으로, 식당에서 남은 음식을 가져가는 것은 당연한 일이 되어야 합니다. 어떤 나라에서는 사람들이 요청하는 것을 부끄러워하는데, 그것은 바꿔야 할 것입니다.\n\n의무 기부와 할인 판매를 결합하면 문제를 크게 줄일 수 있다고 확신합니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Qué medida le parece más eficaz?", "qKo": "어떤 조치가 가장 효과적이라고 생각하나요?", "a": "La donación obligatoria de los supermercados, porque actúa sobre grandes cantidades de comida a la vez. Lo que se hace en casa también importa, pero tiene un efecto más pequeño.", "aKo": "슈퍼마켓의 의무 기부입니다. 한 번에 많은 양의 음식에 작용하니까요. 가정에서 하는 일도 중요하지만 효과는 더 작습니다." },
+      { "type": "reason", "q": "¿Por qué tiramos tanta comida en casa?", "qKo": "왜 우리는 집에서 그렇게 많은 음식을 버릴까요?", "a": "Porque compramos más de lo que necesitamos, sobre todo con las ofertas, y luego se nos olvida lo que hay en el refrigerador. También nos confundimos con las fechas de caducidad.", "aKo": "특히 할인 행사 때문에 필요 이상으로 사고, 냉장고에 무엇이 있는지 잊어버리기 때문입니다. 유통기한 날짜를 헷갈리기도 합니다." },
+      { "type": "example", "q": "¿Qué hace usted para no desperdiciar comida?", "qKo": "음식을 낭비하지 않으려고 무엇을 하나요?", "a": "Hago una lista antes de ir al supermercado y cocino con lo que queda en el refrigerador al final de la semana. Por ejemplo, con las verduras un poco viejas preparo una sopa.", "aKo": "장 보러 가기 전에 목록을 만들고, 주말에는 냉장고에 남은 것으로 요리합니다. 예를 들어 조금 시든 채소로 수프를 만듭니다." },
+      { "type": "proscons", "q": "¿Qué inconvenientes tiene vender comida con fecha de caducidad próxima?", "qKo": "유통기한 임박 음식을 파는 것에는 어떤 단점이 있나요?", "a": "El principal es la desconfianza: algunos clientes piensan que esos productos no son seguros. Además, si son muy baratos, la gente puede comprar demasiado y terminar tirándolos igual.", "aKo": "가장 큰 단점은 불신입니다. 일부 손님은 그런 제품이 안전하지 않다고 생각합니다. 게다가 너무 싸면 사람들이 지나치게 많이 사서 결국 똑같이 버릴 수 있습니다." }
+    ]
+  },
+  {
+    "id": "ot-con-2", "field": "Consumo", "fieldKo": "소비", "format": "tarea3",
+    "title": "Las compras por internet", "titleKo": "온라인 쇼핑",
+    "situation": "Esta es una encuesta sobre los motivos por los que la gente compra por internet. Fíjese en los resultados y compárelos con sus propias respuestas.",
+    "situationKo": "사람들이 인터넷으로 쇼핑하는 이유에 관한 설문이에요. 결과를 보고 자신의 답과 비교해 보세요.",
+    "survey": {
+      "question": "¿Por qué compra por internet?", "questionKo": "왜 인터넷으로 쇼핑하나요?",
+      "rows": [
+        { "label": "Es más cómodo", "labelKo": "더 편하다", "value": "34 %" },
+        { "label": "Hay mejores precios", "labelKo": "가격이 더 좋다", "value": "28 %" },
+        { "label": "Encuentro productos que no hay en las tiendas", "labelKo": "매장에 없는 제품을 찾을 수 있다", "value": "15 %" },
+        { "label": "Puedo leer opiniones de otros clientes", "labelKo": "다른 구매자 후기를 볼 수 있다", "value": "12 %" },
+        { "label": "Ahorro tiempo", "labelKo": "시간을 아낀다", "value": "8 %" },
+        { "label": "Otros motivos", "labelKo": "기타", "value": "3 %" }
+      ]
+    },
+    "model": "Lo primero que me ha llamado la atención es que la comodidad sea el motivo principal, con un 34 %, por encima incluso de los precios, que están en segundo lugar con un 28 %. Pensaba que el precio sería lo más importante.\n\nCoincido con los encuestados en que comprar por internet es muy cómodo. En mi caso, compro casi todo por internet: libros, ropa e incluso comida. Sin embargo, me sorprende que solo el 12 % mencione las opiniones de otros clientes, porque para mí son decisivas. Antes de comprar algo, siempre leo los comentarios.\n\nTambién me parece curioso que solo el 8 % diga que ahorra tiempo, mientras que el 34 % habla de comodidad. Quizás la gente no distingue bien entre las dos cosas.\n\nSi yo fuera el autor de la encuesta, añadiría una pregunta sobre los problemas de comprar por internet, como los envíos que llegan tarde o las devoluciones complicadas.",
+    "modelKo": "가장 먼저 눈에 띈 것은 편리함이 34%로 가장 큰 이유이고, 28%로 2위인 가격보다도 높다는 점입니다. 저는 가격이 가장 중요할 거라고 생각했습니다.\n\n인터넷 쇼핑이 아주 편하다는 점에서는 응답자들과 같은 생각입니다. 제 경우에는 책, 옷, 심지어 음식까지 거의 모든 것을 인터넷으로 삽니다. 하지만 다른 구매자 후기를 꼽은 사람이 12%뿐이라는 것은 놀랍습니다. 저에게는 결정적이거든요. 무언가를 사기 전에 항상 후기를 읽습니다.\n\n시간을 아낀다고 답한 사람은 8%뿐인 반면 34%가 편리함을 말한 것도 흥미롭습니다. 아마 사람들이 그 둘을 잘 구분하지 못하는 것 같습니다.\n\n제가 설문 작성자라면 배송 지연이나 복잡한 반품처럼 인터넷 쇼핑의 문제점에 관한 질문을 추가하겠습니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Prefiere comprar por internet o en tiendas físicas?", "qKo": "인터넷 쇼핑과 오프라인 매장 중 무엇을 선호하나요?", "a": "Depende del producto. Los libros y los aparatos electrónicos los compro por internet, pero la ropa prefiero probármela en la tienda, porque las tallas cambian mucho de una marca a otra.", "aKo": "제품에 따라 다릅니다. 책과 전자기기는 인터넷으로 사지만, 옷은 브랜드마다 치수가 많이 달라서 매장에서 입어 보는 쪽을 선호합니다." },
+      { "type": "reason", "q": "¿Por qué cree que la comodidad es tan importante para los consumidores?", "qKo": "왜 소비자에게 편리함이 그렇게 중요할까요?", "a": "Porque tenemos poco tiempo libre. Después de trabajar, nadie quiere hacer fila en una tienda si puede recibir el paquete en casa al día siguiente.", "aKo": "여가 시간이 적기 때문입니다. 다음 날 집에서 택배를 받을 수 있는데 일을 마치고 매장에서 줄을 서고 싶은 사람은 없습니다." },
+      { "type": "example", "q": "¿Ha tenido algún problema con una compra por internet?", "qKo": "인터넷 쇼핑에서 문제를 겪은 적이 있나요?", "a": "Sí, una vez compré unos zapatos que llegaron en una talla equivocada. Devolverlos fue bastante complicado y tardaron casi un mes en devolverme el dinero.", "aKo": "네, 한번은 신발을 샀는데 치수가 잘못 왔습니다. 반품이 꽤 복잡했고 환불을 받는 데 거의 한 달이 걸렸습니다." },
+      { "type": "proscons", "q": "¿Cómo afectan las compras por internet a las tiendas de barrio?", "qKo": "인터넷 쇼핑은 동네 가게에 어떤 영향을 줄까요?", "a": "Por un lado, muchas tiendas pequeñas pierden clientes y algunas tienen que cerrar. Por otro lado, las que venden también por internet pueden llegar a clientes de todo el país.", "aKo": "한편으로는 많은 작은 가게가 손님을 잃고 일부는 문을 닫아야 합니다. 다른 한편으로는 인터넷으로도 파는 가게들은 전국의 손님에게 닿을 수 있습니다." }
+    ]
+  },
+  {
+    "id": "ot-trn-1", "field": "Transporte", "fieldKo": "교통", "format": "tarea1",
+    "title": "Los atascos en la hora punta", "titleKo": "출퇴근 시간 교통 체증",
+    "situation": "Cada mañana y cada tarde, las calles de su ciudad se llenan de autos y la gente pasa más de una hora en el tráfico. El ayuntamiento estudia varias soluciones.",
+    "situationKo": "매일 아침저녁 당신이 사는 도시의 거리가 차로 가득 차서 사람들이 교통 체증 속에서 한 시간 넘게 보내요. 시청이 여러 해결책을 검토하고 있어요.",
+    "proposals": [
+      { "es": "Aumentar la frecuencia de autobuses y metro en la hora punta.", "ko": "출퇴근 시간 버스·지하철 배차 늘리기" },
+      { "es": "Cobrar un peaje por entrar al centro en auto.", "ko": "도심 진입 차량에 통행료 부과" },
+      { "es": "Fomentar que las empresas tengan horarios de entrada escalonados.", "ko": "기업의 출근 시간 분산 장려" },
+      { "es": "Crear carriles solo para autos con dos o más personas.", "ko": "2인 이상 탑승 차량 전용 차로" },
+      { "es": "Construir estacionamientos en las afueras conectados con el transporte público.", "ko": "외곽에 대중교통과 연결된 주차장 건설" }
+    ],
+    "model": "Pasar más de una hora al día en un atasco no solo es una pérdida de tiempo, sino que también aumenta el estrés y la contaminación. Voy a analizar cuatro propuestas.\n\nEstoy de acuerdo con la propuesta de aumentar la frecuencia del transporte público porque, si los autobuses y el metro pasaran cada pocos minutos, mucha gente dejaría el auto. Como consecuencia, habría menos tráfico para todos.\n\nEl peaje para entrar al centro es eficaz, pero le veo un inconveniente importante: perjudica a las personas que no tienen otra forma de llegar a su trabajo.\n\nLos horarios de entrada escalonados son una idea sencilla e inteligente. Si unas empresas empiezan a las ocho y otras a las diez, el tráfico se reparte durante toda la mañana.\n\nLos estacionamientos en las afueras conectados con el metro me parecen muy útiles para quienes viven en las zonas alrededor de la ciudad.\n\nPor lo tanto, mi propuesta sería combinar más transporte público con horarios escalonados, porque son medidas que no castigan a nadie.",
+    "modelKo": "하루에 한 시간 넘게 교통 체증 속에 있는 것은 시간 낭비일 뿐만 아니라 스트레스와 오염도 늘립니다. 네 가지 제안을 분석해 보겠습니다.\n\n대중교통 배차를 늘리자는 제안에 동의합니다. 버스와 지하철이 몇 분마다 온다면 많은 사람이 차를 두고 나올 테니까요. 그 결과 모두에게 교통량이 줄어들 것입니다.\n\n도심 통행료는 효과적이지만 중요한 단점이 하나 보입니다. 직장에 갈 다른 방법이 없는 사람들에게 손해가 됩니다.\n\n출근 시간 분산은 간단하고 현명한 생각입니다. 어떤 회사는 8시에, 어떤 회사는 10시에 시작하면 교통량이 아침 내내 분산됩니다.\n\n지하철과 연결된 외곽 주차장은 도시 주변 지역에 사는 사람들에게 아주 유용하다고 생각합니다.\n\n따라서 제 제안은 대중교통 확대와 출근 시간 분산을 결합하는 것입니다. 아무도 처벌하지 않는 조치들이니까요.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Le parece justo cobrar por entrar al centro en auto?", "qKo": "도심에 차로 들어갈 때 돈을 받는 것이 공정하다고 생각하나요?", "a": "Solo si existe una buena alternativa. Si el transporte público es lento o caro, el peaje es injusto, porque la gente no tiene otra opción que pagar.", "aKo": "좋은 대안이 있을 때만 그렇습니다. 대중교통이 느리거나 비싸다면 통행료는 불공평합니다. 사람들이 낼 수밖에 없으니까요." },
+      { "type": "reason", "q": "¿Por qué hay cada vez más tráfico en las ciudades?", "qKo": "왜 도시에 교통량이 점점 늘어날까요?", "a": "Porque muchas personas viven lejos de su trabajo, ya que el centro es demasiado caro. Además, en algunas zonas el transporte público no llega bien, así que el auto es la única opción.", "aKo": "도심이 너무 비싸서 많은 사람이 직장에서 멀리 살기 때문입니다. 게다가 어떤 지역은 대중교통이 잘 닿지 않아서 차가 유일한 선택입니다." },
+      { "type": "example", "q": "¿Cómo es el tráfico en su ciudad?", "qKo": "당신이 사는 도시의 교통은 어떤가요?", "a": "En Seúl el tráfico es intenso, pero el metro funciona muy bien, así que yo casi nunca uso el auto. Lo malo es que en la hora punta los vagones van completamente llenos.", "aKo": "서울은 교통이 혼잡하지만 지하철이 아주 잘 되어 있어서 저는 거의 차를 쓰지 않습니다. 나쁜 점은 출퇴근 시간에 객차가 꽉 찬다는 것입니다." },
+      { "type": "solution", "q": "¿Qué otra solución se le ocurre?", "qKo": "다른 해결책이 떠오르나요?", "a": "Yo propondría que las empresas ofrecieran autobuses que recogieran a los empleados en varios puntos de la ciudad. Algunas grandes empresas ya lo hacen y funciona muy bien.", "aKo": "저라면 기업들이 도시 여러 곳에서 직원들을 태우는 통근 버스를 운영하자고 제안하겠습니다. 일부 대기업은 이미 그렇게 하고 있고 아주 효과적입니다." }
+    ]
+  },
+  {
+    "id": "ot-trn-2", "field": "Transporte", "fieldKo": "교통", "format": "tarea1",
+    "title": "Bicicletas y patinetes en la ciudad", "titleKo": "도시의 자전거와 전동 킥보드",
+    "situation": "En su ciudad han aparecido muchos patinetes eléctricos y bicicletas de alquiler. Los peatones se quejan porque circulan por las aceras y se dejan en cualquier lugar. El ayuntamiento propone varias medidas.",
+    "situationKo": "당신이 사는 도시에 전동 킥보드와 공유 자전거가 많이 생겼어요. 보도로 다니고 아무 데나 세워 둔다고 보행자들이 불평해요. 시청이 여러 조치를 내놓았어요.",
+    "proposals": [
+      { "es": "Prohibir circular por las aceras, con multas.", "ko": "보도 주행 금지와 벌금" },
+      { "es": "Crear más carriles para bicicletas y patinetes.", "ko": "자전거·킥보드 전용 도로 확대" },
+      { "es": "Obligar a usar casco.", "ko": "헬멧 착용 의무화" },
+      { "es": "Crear zonas fijas para estacionarlos.", "ko": "지정 주차 구역 설치" },
+      { "es": "Limitar la velocidad máxima de los patinetes a 15 km/h.", "ko": "킥보드 최고 속도 시속 15km로 제한" }
+    ],
+    "model": "Los patinetes eléctricos y las bicicletas son una forma de transporte limpia y rápida, pero su uso desordenado está creando conflictos con los peatones. Voy a comentar cuatro propuestas.\n\nProhibir circular por las aceras me parece imprescindible, porque son de los peatones, sobre todo de los niños y de las personas mayores. Entiendo que a veces los ciclistas no tienen otra opción, pero eso se resuelve con más carriles, no invadiendo las aceras.\n\nPor eso, crear más carriles para bicicletas y patinetes es la medida que más me convence. Beneficia a los ciclistas y también a los peatones, porque cada uno tendría su espacio.\n\nObligar a usar casco aumenta la seguridad, aunque podría hacer que menos gente usara el servicio de alquiler, ya que no todo el mundo lleva un casco consigo.\n\nLas zonas fijas para estacionar solucionarían el problema de los patinetes tirados en medio de la calle.\n\nEn resumen, lo más importante es ordenar el espacio: carriles propios, zonas de estacionamiento y multas para quien circule por la acera.",
+    "modelKo": "전동 킥보드와 자전거는 깨끗하고 빠른 교통수단이지만, 무질서한 사용이 보행자들과 갈등을 만들고 있습니다. 네 가지 제안에 대해 말씀드리겠습니다.\n\n보도 주행 금지는 꼭 필요하다고 생각합니다. 보도는 보행자, 특히 아이들과 노인들의 것이니까요. 자전거 이용자들에게 가끔 다른 선택지가 없다는 것은 이해하지만, 그것은 보도를 침범할 것이 아니라 전용 도로를 늘려서 해결해야 합니다.\n\n그래서 자전거·킥보드 전용 도로를 늘리는 것이 제가 가장 설득되는 조치입니다. 각자 자기 공간이 생기니 자전거 이용자에게도 보행자에게도 이득입니다.\n\n헬멧 의무화는 안전을 높이지만, 모두가 헬멧을 들고 다니지는 않으니 공유 서비스를 쓰는 사람이 줄어들 수 있습니다.\n\n지정 주차 구역은 길 한가운데 버려진 킥보드 문제를 해결할 것입니다.\n\n요약하면, 가장 중요한 것은 공간을 정리하는 것입니다. 전용 도로, 주차 구역, 그리고 보도로 다니는 사람에게 벌금입니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Usaría usted un patinete eléctrico para ir al trabajo?", "qKo": "출근할 때 전동 킥보드를 쓰겠어요?", "a": "Quizás para distancias cortas, sí. Es rápido y no contamina. Pero en una ciudad con mucho tráfico me daría miedo, a no ser que hubiera carriles separados.", "aKo": "짧은 거리라면 아마 그렇겠습니다. 빠르고 오염을 일으키지 않으니까요. 하지만 교통이 혼잡한 도시에서는 분리된 전용 도로가 없는 한 무서울 것 같습니다." },
+      { "type": "reason", "q": "¿Por qué cree que estos vehículos se han vuelto tan populares?", "qKo": "왜 이런 탈것이 그렇게 인기를 얻었을까요?", "a": "Porque son baratos, rápidos y fáciles de usar: se alquilan con el celular en un minuto. Además, permiten evitar los atascos y no hay que buscar estacionamiento.", "aKo": "싸고 빠르고 쓰기 쉽기 때문입니다. 휴대폰으로 1분이면 빌릴 수 있습니다. 게다가 교통 체증을 피할 수 있고 주차 공간을 찾을 필요도 없습니다." },
+      { "type": "example", "q": "¿Ha tenido alguna experiencia negativa con un patinete o una bicicleta?", "qKo": "킥보드나 자전거 때문에 안 좋은 경험을 한 적이 있나요?", "a": "Sí, una vez un patinete pasó muy rápido a mi lado en la acera y casi me tira al suelo. Desde entonces creo que hacen falta normas más claras.", "aKo": "네, 한번은 보도에서 킥보드가 제 옆을 아주 빠르게 지나가서 넘어질 뻔했습니다. 그때부터 더 분명한 규칙이 필요하다고 생각합니다." },
+      { "type": "proscons", "q": "¿Qué ventajas tienen las bicicletas de alquiler para una ciudad?", "qKo": "공유 자전거는 도시에 어떤 장점이 있나요?", "a": "Reducen el tráfico y la contaminación y, además, la gente hace ejercicio. El problema es el mantenimiento: muchas bicicletas se rompen o se dejan en mal estado.", "aKo": "교통량과 오염을 줄이고, 게다가 사람들이 운동을 하게 됩니다. 문제는 관리입니다. 많은 자전거가 고장 나거나 망가진 채로 방치됩니다." }
+    ]
+  },
+  {
+    "id": "ot-glo-1", "field": "Globalización", "fieldKo": "세계화", "format": "tarea1",
+    "title": "El comercio local frente a las grandes cadenas", "titleKo": "지역 상점과 대형 체인",
+    "situation": "En los últimos años, las grandes cadenas internacionales han ocupado las calles comerciales de su ciudad y muchos comercios tradicionales han cerrado. Se han propuesto varias medidas.",
+    "situationKo": "최근 몇 년 사이 대형 다국적 체인이 당신 도시의 상점가를 차지하면서 많은 전통 가게가 문을 닫았어요. 여러 방안이 제안되었어요.",
+    "proposals": [
+      { "es": "Limitar la apertura de nuevas cadenas en el centro histórico.", "ko": "구시가지 내 신규 체인점 제한" },
+      { "es": "Bajar los impuestos a los comercios familiares.", "ko": "가족 경영 상점 세금 인하" },
+      { "es": "Crear un sello de «producto local» para promocionarlos.", "ko": "'지역 상품' 인증 마크 도입" },
+      { "es": "Ayudar a los pequeños comercios a vender por internet.", "ko": "작은 상점의 온라인 판매 지원" },
+      { "es": "Organizar mercados semanales de productores locales.", "ko": "지역 생산자 주간 장터" }
+    ],
+    "model": "Si paseamos por el centro de cualquier ciudad del mundo, vemos las mismas tiendas, mientras que los comercios tradicionales desaparecen poco a poco. Voy a analizar cuatro propuestas.\n\nLimitar la apertura de nuevas cadenas protegería la identidad del centro histórico. Si bien esta medida puede parecer contraria a la libertad de comercio, opino que el ayuntamiento tiene derecho a proteger el carácter de sus barrios.\n\nBajar los impuestos a los comercios familiares les ayudaría a competir, teniendo en cuenta que las grandes cadenas pagan menos al comprar en grandes cantidades. El inconveniente es que el ayuntamiento recaudaría menos dinero.\n\nAyudar a los pequeños comercios a vender por internet me parece fundamental, porque hoy en día un negocio sin presencia en internet tiene muy pocas posibilidades.\n\nLos mercados de productores locales, así como las ferias de artesanía, dan vida a las calles y acercan a los vecinos a los productores.\n\nEn definitiva, creo que la mejor estrategia es combinar la ayuda digital con los mercados locales, para que el comercio tradicional se modernice sin perder su esencia.",
+    "modelKo": "세계 어느 도시의 중심가를 걸어도 같은 가게들이 보이는 반면, 전통 가게들은 조금씩 사라지고 있습니다. 네 가지 제안을 분석해 보겠습니다.\n\n신규 체인점을 제한하면 구시가지의 정체성을 지킬 수 있을 것입니다. 이 조치가 상업의 자유에 어긋나 보일 수도 있지만, 시청에는 동네의 성격을 지킬 권리가 있다고 생각합니다.\n\n대형 체인은 대량 구매로 비용을 덜 낸다는 것을 고려하면, 가족 경영 상점의 세금을 낮추는 것은 경쟁에 도움이 될 것입니다. 단점은 시청의 세수가 줄어든다는 것입니다.\n\n작은 상점의 온라인 판매를 돕는 것은 매우 중요하다고 생각합니다. 요즘 인터넷에 존재하지 않는 가게는 가능성이 아주 적으니까요.\n\n지역 생산자 장터는 수공예 박람회와 함께 거리에 활기를 주고, 주민들을 생산자와 가깝게 이어 줍니다.\n\n결국 전통 상점이 본질을 잃지 않으면서 현대화되도록, 디지털 지원과 지역 장터를 결합하는 것이 가장 좋은 전략이라고 생각합니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Dónde prefiere comprar: en grandes cadenas o en comercios locales?", "qKo": "대형 체인과 지역 상점 중 어디서 사는 것을 선호하나요?", "a": "Intento comprar en comercios locales cuando puedo, sobre todo la comida, porque la calidad es mejor y el trato es más personal. Para la ropa, en cambio, suelo ir a las grandes cadenas por el precio.", "aKo": "할 수 있을 때는 지역 상점에서 사려고 합니다. 특히 음식은 품질이 더 좋고 응대가 더 인간적이니까요. 반면 옷은 가격 때문에 보통 대형 체인에 갑니다." },
+      { "type": "reason", "q": "¿Por qué las grandes cadenas tienen tanto éxito?", "qKo": "왜 대형 체인은 그렇게 성공할까요?", "a": "Porque ofrecen precios bajos, horarios amplios y productos conocidos en todo el mundo. Además, invierten mucho en publicidad, algo que un comercio pequeño no puede permitirse.", "aKo": "낮은 가격, 긴 영업시간, 전 세계에서 알려진 제품을 제공하기 때문입니다. 게다가 광고에 많이 투자하는데, 작은 가게는 감당할 수 없는 일입니다." },
+      { "type": "example", "q": "¿Hay algún comercio tradicional que le guste especialmente?", "qKo": "특히 좋아하는 전통 가게가 있나요?", "a": "Sí, en mi barrio hay una panadería familiar que abrió hace cuarenta años. El dueño conoce a todos los clientes por su nombre, y eso no lo encuentras en un supermercado.", "aKo": "네, 우리 동네에 40년 전에 문을 연 가족 빵집이 있습니다. 주인이 손님 이름을 모두 아는데, 그런 것은 슈퍼마켓에서는 찾을 수 없습니다." },
+      { "type": "proscons", "q": "¿Qué ventajas tiene la globalización para los consumidores?", "qKo": "세계화는 소비자에게 어떤 장점이 있나요?", "a": "Lo bueno es que podemos comprar productos de todo el mundo a precios más bajos. Lo malo es que las ciudades se parecen cada vez más y se pierden tradiciones locales.", "aKo": "좋은 점은 전 세계 제품을 더 싼 가격에 살 수 있다는 것입니다. 나쁜 점은 도시들이 점점 비슷해지고 지역 전통이 사라진다는 것입니다." }
+    ]
+  },
+  {
+    "id": "ot-glo-2", "field": "Globalización", "fieldKo": "세계화", "format": "tarea1",
+    "title": "La identidad cultural y las lenguas locales", "titleKo": "문화 정체성과 지역 언어",
+    "situation": "En un mundo cada vez más globalizado, muchos jóvenes prefieren el inglés y la cultura internacional, y algunas lenguas y tradiciones locales están en peligro de desaparecer. Se han propuesto varias medidas.",
+    "situationKo": "점점 세계화되는 세상에서 많은 젊은이가 영어와 국제 문화를 선호하고, 일부 지역 언어와 전통은 사라질 위기에 있어요. 여러 방안이 제안되었어요.",
+    "proposals": [
+      { "es": "Enseñar las lenguas locales o indígenas en todas las escuelas.", "ko": "모든 학교에서 지역·원주민 언어 교육" },
+      { "es": "Dar ayudas a artistas que trabajen con tradiciones locales.", "ko": "지역 전통을 다루는 예술가 지원" },
+      { "es": "Obligar a las radios a emitir un porcentaje de música local.", "ko": "라디오에 지역 음악 일정 비율 방송 의무화" },
+      { "es": "Crear contenidos digitales (videos, aplicaciones) en las lenguas locales.", "ko": "지역 언어로 된 디지털 콘텐츠(영상·앱) 제작" },
+      { "es": "Organizar festivales de cultura tradicional.", "ko": "전통문화 축제 개최" }
+    ],
+    "model": "En muchos países de América Latina se hablan lenguas indígenas, como el náhuatl o el quechua, que cada vez tienen menos hablantes. A mi parecer, cuando desaparece una lengua, se pierde también una forma de ver el mundo. Voy a comentar cuatro propuestas.\n\nEnseñar las lenguas locales en las escuelas es la medida más importante, pues una lengua solo sobrevive si los niños la aprenden. El problema es que faltan profesores preparados.\n\nObligar a las radios a emitir música local puede ayudar a darla a conocer. Sin embargo, no creo que obligar sea la mejor manera de despertar el interés de los jóvenes.\n\nCrear contenidos digitales en las lenguas locales me parece una idea muy actual. Un claro ejemplo de ello son los creadores de videos que enseñan náhuatl y tienen miles de seguidores.\n\nLos festivales de cultura tradicional atraen tanto a los vecinos como a los turistas, aunque a veces convierten las tradiciones en un simple espectáculo.\n\nPara terminar, yo propondría que se combinara la enseñanza en las escuelas con contenidos digitales, porque así la tradición llega a los jóvenes en su propio lenguaje.",
+    "modelKo": "라틴 아메리카의 많은 나라에서는 나우아틀어나 케추아어 같은 원주민 언어가 쓰이는데, 사용자가 점점 줄고 있습니다. 제 생각에는 언어가 사라지면 세상을 보는 하나의 방식도 함께 사라집니다. 네 가지 제안에 대해 말씀드리겠습니다.\n\n학교에서 지역 언어를 가르치는 것이 가장 중요한 조치입니다. 아이들이 배워야만 언어가 살아남으니까요. 문제는 준비된 교사가 부족하다는 것입니다.\n\n라디오에 지역 음악을 의무로 틀게 하면 그 음악을 알리는 데 도움이 될 수 있습니다. 하지만 강요가 젊은이들의 관심을 깨우는 가장 좋은 방법이라고는 생각하지 않습니다.\n\n지역 언어로 디지털 콘텐츠를 만드는 것은 아주 시대에 맞는 생각이라고 봅니다. 그 분명한 예가 바로 나우아틀어를 가르치며 수천 명의 구독자를 가진 영상 제작자들입니다.\n\n전통문화 축제는 주민과 관광객 모두를 끌어들이지만, 때로는 전통을 단순한 구경거리로 만들기도 합니다.\n\n마지막으로, 저라면 학교 교육과 디지털 콘텐츠를 결합하자고 제안하겠습니다. 그러면 전통이 젊은이들의 언어로 그들에게 닿으니까요.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Cree que la globalización es una amenaza para las culturas locales?", "qKo": "세계화가 지역 문화에 위협이라고 생각하나요?", "a": "En parte, sí. Pero también puede ser una oportunidad: gracias a internet, una canción tradicional puede llegar a personas de todo el mundo. Depende de cómo la usemos.", "aKo": "어느 정도는 그렇습니다. 하지만 기회가 될 수도 있습니다. 인터넷 덕분에 전통 노래가 전 세계 사람들에게 닿을 수 있으니까요. 우리가 어떻게 활용하느냐에 달려 있습니다." },
+      { "type": "reason", "q": "¿Por qué los jóvenes se interesan menos por sus tradiciones?", "qKo": "왜 젊은이들이 자기 전통에 관심을 덜 가질까요?", "a": "Porque muchas veces las ven como algo del pasado, de sus abuelos. Además, el inglés y la cultura internacional se asocian con el éxito profesional y la modernidad.", "aKo": "전통을 과거의 것, 조부모 세대의 것으로 보는 경우가 많기 때문입니다. 게다가 영어와 국제 문화는 직업적 성공과 현대성과 연결됩니다." },
+      { "type": "example", "q": "¿Qué tradición de su país le gustaría conservar?", "qKo": "당신 나라의 어떤 전통을 지키고 싶나요?", "a": "Me gustaría conservar el Chuseok, la fiesta de la cosecha en Corea. Es un momento en que toda la familia se reúne, cocina junta y recuerda a los antepasados.", "aKo": "한국의 추수 명절인 추석을 지키고 싶습니다. 온 가족이 모여 함께 음식을 만들고 조상을 기리는 때입니다." },
+      { "type": "solution", "q": "¿Qué puede hacer cada persona para proteger su cultura?", "qKo": "각자 자기 문화를 지키기 위해 무엇을 할 수 있을까요?", "a": "Aprender las recetas, las canciones y las historias de los mayores y compartirlas con otros, por ejemplo, en las redes sociales. Si no lo hacemos nosotros, nadie lo hará.", "aKo": "어른들의 요리법, 노래, 이야기를 배우고, 예를 들어 소셜 미디어에서 다른 사람들과 나누는 것입니다. 우리가 하지 않으면 아무도 하지 않을 것입니다." }
+    ]
+  }
+]

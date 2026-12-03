@@ -1,0 +1,219 @@
+[
+  {
+    "id": "ot-soc-2", "field": "Sociedad", "fieldKo": "사회", "format": "tarea1",
+    "title": "Los jóvenes y la vivienda", "titleKo": "청년 주거와 독립",
+    "situation": "Los jóvenes de su país no pueden independizarse porque los precios de la vivienda son muy altos. El gobierno estudia varias medidas.",
+    "situationKo": "집값이 너무 비싸서 당신 나라의 젊은이들이 독립하지 못하고 있어요. 정부가 여러 방안을 검토하고 있어요.",
+    "proposals": [
+      { "es": "Limitar el precio de los alquileres en las grandes ciudades.", "ko": "대도시 임대료 상한제" },
+      { "es": "Construir viviendas públicas para jóvenes.", "ko": "청년 공공주택 건설" },
+      { "es": "Dar ayudas mensuales para el alquiler a menores de 30 años.", "ko": "30세 미만 월세 보조금" },
+      { "es": "Cobrar más impuestos a quienes tengan viviendas vacías.", "ko": "빈집 소유자 세금 인상" },
+      { "es": "Fomentar el trabajo a distancia para que los jóvenes puedan vivir en pueblos más baratos.", "ko": "원격 근무를 장려해 집값이 싼 지역에 살 수 있게 하기" }
+    ],
+    "model": "Independizarse se ha convertido en un sueño casi imposible para muchos jóvenes. Esto se debe principalmente a que los sueldos no han subido al mismo ritmo que los precios de la vivienda. Voy a comentar cuatro propuestas.\n\nLimitar el precio de los alquileres ayudaría a muchas personas a corto plazo. Sin embargo, algunos propietarios podrían retirar sus departamentos del mercado, y entonces habría todavía menos oferta.\n\nConstruir viviendas públicas para jóvenes me parece la solución más sólida, aunque es lenta: un edificio tarda años en terminarse.\n\nLas ayudas mensuales para el alquiler benefician directamente a los jóvenes, pero tienen un riesgo: si los propietarios saben que el inquilino recibe una ayuda, pueden subir el precio.\n\nEn cuanto a los impuestos a las viviendas vacías, considero que es una medida justa, dado que hay miles de casas cerradas mientras mucha gente no tiene dónde vivir.\n\nPor todo esto, yo combinaría la construcción de vivienda pública con los impuestos a las casas vacías. No es una solución rápida, pero sí duradera.",
+    "modelKo": "독립은 많은 젊은이에게 거의 불가능한 꿈이 되었습니다. 이는 주로 월급이 집값과 같은 속도로 오르지 않았기 때문입니다. 네 가지 제안에 대해 말씀드리겠습니다.\n\n임대료를 제한하면 단기적으로 많은 사람에게 도움이 될 것입니다. 하지만 일부 집주인이 집을 시장에서 거둬들일 수 있고, 그러면 공급이 더 줄어들 것입니다.\n\n청년 공공주택을 짓는 것이 가장 탄탄한 해결책이라고 생각하지만, 느립니다. 건물 하나를 완공하는 데 몇 년이 걸리니까요.\n\n월세 보조금은 젊은이들에게 직접적인 이득이 되지만 위험이 있습니다. 세입자가 보조금을 받는다는 것을 집주인이 알면 가격을 올릴 수 있습니다.\n\n빈집 세금에 대해서는 공정한 조치라고 생각합니다. 많은 사람이 살 곳이 없는데 수천 채의 집이 비어 있으니까요.\n\n이 모든 이유로 저는 공공주택 건설과 빈집 세금을 함께 하겠습니다. 빠른 해결책은 아니지만 오래가는 해결책입니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿A qué edad cree que deberían independizarse los jóvenes?", "qKo": "젊은이들은 몇 살에 독립해야 한다고 생각하나요?", "a": "No creo que haya una edad ideal; depende de cada persona y de su situación económica. Lo importante es que los jóvenes puedan elegir y no se queden en casa por obligación.", "aKo": "이상적인 나이가 있다고는 생각하지 않습니다. 사람마다, 경제 상황마다 다르니까요. 중요한 것은 젊은이들이 선택할 수 있고, 어쩔 수 없이 집에 머무르지 않는 것입니다." },
+      { "type": "reason", "q": "¿Por qué los precios de la vivienda son tan altos?", "qKo": "왜 집값이 그렇게 비쌀까요?", "a": "Hay varias causas: mucha gente quiere vivir en las grandes ciudades, se construye poco y algunos departamentos se usan para el turismo. Todo esto hace que la oferta sea muy pequeña.", "aKo": "원인은 여러 가지입니다. 많은 사람이 대도시에 살고 싶어 하고, 새로 짓는 집은 적고, 일부 집은 관광용으로 쓰입니다. 이 모든 것 때문에 공급이 아주 적어집니다." },
+      { "type": "example", "q": "¿Cómo es la situación de la vivienda en su ciudad?", "qKo": "당신이 사는 도시의 주거 상황은 어떤가요?", "a": "En Seúl es muy difícil encontrar algo barato. Muchos de mis amigos viven en habitaciones muy pequeñas, de unos diez metros cuadrados, y aun así pagan bastante.", "aKo": "서울에서는 싼 집을 찾기가 매우 어렵습니다. 제 친구들 중 많은 수가 10제곱미터 정도의 아주 작은 방에 사는데도 꽤 많은 돈을 냅니다." },
+      { "type": "solution", "q": "¿Qué haría usted si fuera ministro de Vivienda?", "qKo": "당신이 주택부 장관이라면 무엇을 하겠어요?", "a": "Si yo fuera ministro, construiría más viviendas públicas cerca de las estaciones de metro, para que los jóvenes pudieran vivir a precios razonables sin estar lejos de su trabajo.", "aKo": "제가 장관이라면 지하철역 근처에 공공주택을 더 짓겠습니다. 젊은이들이 직장에서 멀지 않으면서도 합리적인 가격에 살 수 있도록요." }
+    ]
+  },
+  {
+    "id": "ot-soc-3", "field": "Sociedad", "fieldKo": "사회", "format": "tarea1",
+    "title": "La integración de los inmigrantes", "titleKo": "이민자 통합",
+    "situation": "En su ciudad vive un número creciente de personas que han llegado de otros países. Muchas tienen dificultades para encontrar trabajo y relacionarse con los vecinos. El ayuntamiento propone varias medidas.",
+    "situationKo": "당신이 사는 도시에 다른 나라에서 온 사람이 늘고 있어요. 많은 사람이 일자리를 구하고 이웃과 어울리는 데 어려움을 겪어요. 시청이 여러 방안을 내놓았어요.",
+    "proposals": [
+      { "es": "Ofrecer clases gratuitas del idioma local.", "ko": "현지어 무료 수업" },
+      { "es": "Reconocer más rápido los títulos universitarios obtenidos en otros países.", "ko": "외국 대학 학위 인정 절차 단축" },
+      { "es": "Organizar fiestas interculturales en los barrios.", "ko": "동네 다문화 축제 개최" },
+      { "es": "Crear una oficina de ayuda para trámites.", "ko": "행정 절차 지원 사무소 설치" },
+      { "es": "Dar prioridad a los inmigrantes en las ofertas de empleo público.", "ko": "공공 일자리에서 이민자 우선 채용" }
+    ],
+    "model": "La llegada de personas de otros países enriquece a una ciudad, pero solo si se integran de verdad. Voy a hablar de cuatro propuestas.\n\nLas clases gratuitas del idioma son, en mi opinión, la base de todo. Sin hablar el idioma es muy difícil encontrar trabajo o hacer amigos. Lo bueno de esta medida es que no es muy cara; lo malo es que muchos inmigrantes trabajan muchas horas y no tienen tiempo para ir a clase.\n\nReconocer más rápido los títulos me parece muy importante. Es una pena que un médico tenga que trabajar de mesero durante años porque su título no es válido.\n\nLas fiestas interculturales ayudan a que los vecinos se conozcan, pero por sí solas no resuelven los problemas de trabajo o de vivienda.\n\nDar prioridad a los inmigrantes en el empleo público, en cambio, podría provocar el rechazo de una parte de la población. En lugar de dar prioridad a un grupo, sería mejor garantizar la igualdad de oportunidades.\n\nPara mí, lo más eficaz sería combinar las clases de idioma con el reconocimiento de títulos.",
+    "modelKo": "다른 나라에서 온 사람들은 도시를 풍요롭게 하지만, 진정으로 통합될 때만 그렇습니다. 네 가지 제안에 대해 이야기하겠습니다.\n\n무료 언어 수업은 제 생각에 모든 것의 기초입니다. 언어를 못하면 일자리를 구하거나 친구를 사귀기가 매우 어렵습니다. 이 조치의 좋은 점은 비용이 많이 들지 않는다는 것이고, 나쁜 점은 많은 이민자가 오랜 시간 일해서 수업에 갈 시간이 없다는 것입니다.\n\n학위를 더 빨리 인정하는 것은 매우 중요하다고 생각합니다. 학위가 인정되지 않아서 의사가 몇 년 동안 웨이터로 일해야 한다면 안타까운 일입니다.\n\n다문화 축제는 이웃이 서로 알게 되는 데 도움이 되지만, 그것만으로는 일자리나 주거 문제를 해결하지 못합니다.\n\n반면에 공공 일자리에서 이민자를 우선하면 일부 주민의 반발을 일으킬 수 있습니다. 한 집단에 우선권을 주는 대신 기회의 평등을 보장하는 편이 나을 것입니다.\n\n저에게는 언어 수업과 학위 인정을 결합하는 것이 가장 효과적일 것입니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Cree que la inmigración es positiva para un país?", "qKo": "이민이 나라에 긍정적이라고 생각하나요?", "a": "Sí, siempre y cuando haya políticas de integración. Los inmigrantes aportan trabajo, ideas y cultura, y en países que envejecen, como Corea, son cada vez más necesarios.", "aKo": "네, 통합 정책이 있다는 조건이라면요. 이민자들은 노동력과 아이디어와 문화를 가져오고, 한국처럼 고령화되는 나라에서는 점점 더 필요합니다." },
+      { "type": "reason", "q": "¿Por qué a muchos inmigrantes les cuesta encontrar trabajo?", "qKo": "왜 많은 이민자가 일자리를 구하기 어려워할까요?", "a": "Principalmente por el idioma y por los prejuicios. Algunas empresas desconfían de los títulos extranjeros, aunque la persona tenga mucha experiencia.", "aKo": "주로 언어와 편견 때문입니다. 경력이 많은 사람이라도 외국 학위를 믿지 않는 기업들이 있습니다." },
+      { "type": "example", "q": "¿Ha vivido o estudiado en otro país? ¿Cómo fue?", "qKo": "다른 나라에서 살거나 공부해 본 적이 있나요? 어땠나요?", "a": "Pasé seis meses en México haciendo un intercambio. Al principio todo me parecía difícil, pero mis compañeros me invitaron a sus casas y gracias a ellos me adapté muy rápido.", "aKo": "교환학생으로 멕시코에서 6개월을 보냈습니다. 처음에는 모든 게 어려웠지만, 친구들이 집에 초대해 주었고 그 덕분에 아주 빨리 적응했습니다." },
+      { "type": "proscons", "q": "¿Qué ventajas tiene vivir en una ciudad multicultural?", "qKo": "다문화 도시에 사는 것은 어떤 장점이 있나요?", "a": "Por un lado, puedes conocer otras culturas sin viajar: su comida, sus fiestas, sus idiomas. Por otro lado, aprendes a ser más tolerante. El reto es evitar que se formen barrios separados.", "aKo": "한편으로는 여행하지 않고도 다른 문화의 음식, 축제, 언어를 알 수 있습니다. 다른 한편으로는 더 관용적인 사람이 됩니다. 과제는 분리된 동네가 생기지 않게 하는 것입니다." }
+    ]
+  },
+  {
+    "id": "ot-tra-1", "field": "Trabajo", "fieldKo": "직업", "format": "tarea1",
+    "title": "El estrés y las horas extra", "titleKo": "스트레스와 초과 근무",
+    "situation": "Una encuesta revela que muchos trabajadores hacen horas extra sin cobrar y sufren estrés. Sindicatos y empresas proponen varias soluciones.",
+    "situationKo": "한 설문에서 많은 노동자가 돈을 받지 못하는 초과 근무를 하며 스트레스를 겪는 것으로 나타났어요. 노조와 기업들이 여러 해결책을 제안하고 있어요.",
+    "proposals": [
+      { "es": "Reducir la jornada laboral a cuatro días por semana.", "ko": "주 4일 근무제" },
+      { "es": "Prohibir enviar correos de trabajo fuera del horario.", "ko": "근무 시간 외 업무 메일 금지" },
+      { "es": "Pagar siempre las horas extra.", "ko": "초과 근무 수당 의무 지급" },
+      { "es": "Ofrecer servicios de psicología gratuitos en las empresas.", "ko": "회사 내 무료 심리 상담" },
+      { "es": "Controlar la hora de entrada y salida de todos los empleados.", "ko": "모든 직원의 출퇴근 시간 기록" }
+    ],
+    "model": "En muchos países se trabaja demasiado y, a pesar de que todos conocemos los efectos del estrés, la situación no cambia. Voy a analizar cuatro propuestas.\n\nLa semana de cuatro días es la más atractiva para los trabajadores. Beneficia a su salud y a su vida familiar, pero perjudica a algunos sectores, como los hospitales o las tiendas, que necesitan abrir todos los días.\n\nProhibir los correos fuera del horario me parece muy necesario. Hoy en día el celular hace que nunca desconectemos, lo que provoca que muchas personas sigan trabajando en casa.\n\nPagar siempre las horas extra es una cuestión de justicia. De lo contrario, las empresas no tienen ningún motivo para organizar mejor el trabajo.\n\nLos servicios de psicología gratuitos ayudan, pero tratan las consecuencias del estrés, no sus causas.\n\nPara terminar, yo propondría que se empezara por pagar las horas extra y respetar el derecho a desconectar. Son medidas sencillas que cambiarían mucho la vida de los trabajadores.",
+    "modelKo": "많은 나라에서 지나치게 많이 일하고, 우리 모두 스트레스의 영향을 알고 있음에도 불구하고 상황은 바뀌지 않습니다. 네 가지 제안을 분석해 보겠습니다.\n\n주 4일 근무는 노동자들에게 가장 매력적인 제안입니다. 건강과 가정생활에는 이득이지만, 병원이나 상점처럼 매일 문을 열어야 하는 일부 분야에는 손해입니다.\n\n근무 시간 외 메일을 금지하는 것은 매우 필요하다고 생각합니다. 요즘은 휴대폰 때문에 일에서 절대 벗어나지 못하고, 그래서 많은 사람이 집에서도 계속 일하게 됩니다.\n\n초과 근무 수당을 항상 지급하는 것은 정의의 문제입니다. 그렇지 않으면 기업들은 업무를 더 잘 조직할 이유가 없습니다.\n\n무료 심리 상담은 도움이 되지만, 스트레스의 원인이 아니라 결과를 다룹니다.\n\n마지막으로, 저라면 초과 근무 수당 지급과 연결되지 않을 권리를 존중하는 것부터 시작하자고 제안하겠습니다. 간단하지만 노동자의 삶을 크게 바꿀 조치들입니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Le gustaría trabajar cuatro días a la semana?", "qKo": "주 4일 일하고 싶나요?", "a": "Claro que sí, pero me preocupa que el sueldo baje o que haya que trabajar más horas cada día. Para mí, solo tendría sentido si se mantiene el salario.", "aKo": "물론입니다. 하지만 월급이 줄거나 하루에 더 오래 일해야 할까 봐 걱정됩니다. 저에게는 월급이 유지될 때만 의미가 있을 것입니다." },
+      { "type": "reason", "q": "¿Por qué muchas personas hacen horas extra sin cobrar?", "qKo": "왜 많은 사람이 돈을 받지 않고 초과 근무를 할까요?", "a": "Muchas veces por miedo a perder el trabajo. En algunas empresas quedarse hasta tarde se ve como una prueba de compromiso, aunque no sea más productivo.", "aKo": "많은 경우 일자리를 잃을까 두려워서입니다. 어떤 회사에서는 늦게까지 남는 것이 더 생산적이지 않더라도 헌신의 증거로 여겨집니다." },
+      { "type": "example", "q": "¿Ha tenido alguna experiencia de estrés laboral o académico?", "qKo": "직장이나 학업 스트레스를 겪어 본 적이 있나요?", "a": "Sí, durante los exámenes finales de la universidad dormía muy poco y tenía dolores de cabeza constantes. Aprendí que organizarme mejor y hacer deporte me ayudaba mucho.", "aKo": "네, 대학 기말고사 기간에 잠을 거의 못 자고 계속 두통이 있었습니다. 계획을 더 잘 세우고 운동하는 것이 큰 도움이 된다는 것을 배웠습니다." },
+      { "type": "solution", "q": "¿Qué pueden hacer las personas para reducir el estrés?", "qKo": "사람들이 스트레스를 줄이려면 무엇을 할 수 있을까요?", "a": "Es fundamental separar el trabajo de la vida personal: apagar las notificaciones por la noche, hacer ejercicio y dedicar tiempo a los amigos. Y si es necesario, pedir ayuda a un profesional.", "aKo": "일과 개인 생활을 분리하는 것이 매우 중요합니다. 밤에는 알림을 끄고, 운동하고, 친구들과 시간을 보내야 합니다. 필요하다면 전문가에게 도움을 요청하세요." }
+    ]
+  },
+  {
+    "id": "ot-tra-2", "field": "Trabajo", "fieldKo": "직업", "format": "tarea1",
+    "title": "Teletrabajo y vida familiar", "titleKo": "재택근무와 일·가정 양립",
+    "situation": "Muchas empresas quieren que sus empleados vuelvan a la oficina todos los días, pero muchos trabajadores, sobre todo padres y madres, prefieren seguir trabajando desde casa. Se han propuesto varias soluciones.",
+    "situationKo": "많은 기업이 직원들이 매일 사무실로 돌아오기를 원하지만, 많은 노동자, 특히 부모들은 계속 재택근무를 하고 싶어 해요. 여러 해결책이 제안되었어요.",
+    "proposals": [
+      { "es": "Volver a la oficina los cinco días.", "ko": "주 5일 사무실 출근으로 복귀" },
+      { "es": "Modelo híbrido: tres días en la oficina y dos en casa.", "ko": "혼합형: 사무실 3일, 재택 2일" },
+      { "es": "Que cada empleado elija libremente.", "ko": "직원마다 자유롭게 선택" },
+      { "es": "Horario flexible de entrada y salida.", "ko": "유연한 출퇴근 시간" },
+      { "es": "Abrir guarderías dentro de las empresas.", "ko": "직장 내 어린이집 설치" }
+    ],
+    "model": "Conciliar el trabajo con la vida familiar es uno de los grandes retos de nuestra época. Voy a comentar cuatro de las propuestas.\n\nLo bueno de volver a la oficina los cinco días es que facilita la comunicación entre compañeros; lo malo es que perjudica a los padres con hijos pequeños y a quienes viven lejos, que pierden horas en el transporte.\n\nEl modelo híbrido me parece el más equilibrado. Los empleados mantienen el contacto con el equipo, pero también ahorran tiempo algunos días. Creo que es una solución que podría satisfacer tanto a las empresas como a los trabajadores.\n\nQue cada empleado elija libremente suena bien, pero en la práctica sería difícil organizar reuniones si nadie coincide en la oficina.\n\nPor último, las guarderías dentro de las empresas son una idea excelente para las madres y los padres, aunque solo las grandes empresas podrían pagarlas.\n\nEn definitiva, el modelo híbrido, junto con un horario flexible, sería la mejor opción para todos.",
+    "modelKo": "일과 가정생활을 양립하는 것은 우리 시대의 큰 과제 중 하나입니다. 제안 중 네 가지에 대해 말씀드리겠습니다.\n\n주 5일 사무실 출근으로 돌아가는 것의 좋은 점은 동료 간 소통이 쉬워진다는 것이고, 나쁜 점은 어린 자녀가 있는 부모와 멀리 사는 사람들에게 손해라는 것입니다. 이동에 몇 시간씩 잃으니까요.\n\n혼합형이 가장 균형 잡힌 방식이라고 생각합니다. 직원들은 팀과 교류를 유지하면서도 며칠은 시간을 아낄 수 있습니다. 기업과 노동자 모두를 만족시킬 수 있는 해결책이라고 생각합니다.\n\n직원마다 자유롭게 고르는 것은 좋아 보이지만, 실제로는 사무실에서 아무도 마주치지 않으면 회의를 잡기 어려울 것입니다.\n\n마지막으로, 직장 내 어린이집은 부모들에게 훌륭한 생각이지만, 대기업만 비용을 감당할 수 있을 것입니다.\n\n결국 혼합형에 유연한 출퇴근 시간을 더하는 것이 모두에게 가장 좋은 선택일 것입니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Prefiere trabajar en casa o en la oficina?", "qKo": "집에서 일하는 것과 사무실에서 일하는 것 중 무엇을 선호하나요?", "a": "Si tuviera que elegir, me quedaría con un modelo mixto. En casa me concentro mejor, pero en la oficina aprendo mucho de mis compañeros.", "aKo": "선택해야 한다면 혼합형을 택하겠습니다. 집에서는 더 집중이 잘 되지만, 사무실에서는 동료들에게서 많이 배웁니다." },
+      { "type": "reason", "q": "¿Por qué algunas empresas no confían en el teletrabajo?", "qKo": "왜 일부 기업은 재택근무를 믿지 않을까요?", "a": "Creo que algunos jefes piensan que, si no ven a los empleados, estos no trabajan. Es una forma de pensar antigua, ya que hoy en día se puede medir el trabajo por resultados.", "aKo": "일부 상사는 직원이 안 보이면 일하지 않는다고 생각하는 것 같습니다. 요즘은 결과로 업무를 평가할 수 있으니 낡은 사고방식입니다." },
+      { "type": "example", "q": "¿Conoce a alguien que haya cambiado su vida gracias al teletrabajo?", "qKo": "재택근무 덕분에 삶이 바뀐 사람을 알고 있나요?", "a": "Una amiga mía se mudó a un pueblo cerca del mar gracias al teletrabajo. Ahora paga menos alquiler, tiene más tiempo libre y dice que es mucho más feliz.", "aKo": "제 친구 한 명이 재택근무 덕분에 바닷가 근처 마을로 이사했습니다. 지금은 월세를 덜 내고 여가 시간도 많아져서 훨씬 행복하다고 합니다." },
+      { "type": "proscons", "q": "¿Cuáles son las desventajas del teletrabajo?", "qKo": "재택근무의 단점은 무엇인가요?", "a": "La principal es la soledad: puedes pasar días sin hablar con nadie. Además, es fácil que se mezclen el trabajo y la vida personal y, al final, trabajas más horas.", "aKo": "가장 큰 단점은 외로움입니다. 며칠 동안 아무와도 이야기하지 않을 수 있습니다. 게다가 일과 개인 생활이 섞이기 쉬워서 결국 더 오래 일하게 됩니다." }
+    ]
+  },
+  {
+    "id": "ot-tra-3", "field": "Trabajo", "fieldKo": "직업", "format": "tarea1",
+    "title": "El primer empleo de los jóvenes", "titleKo": "청년의 첫 일자리",
+    "situation": "Muchos jóvenes terminan sus estudios y no encuentran trabajo porque las empresas piden experiencia. Expertos en empleo proponen varias medidas.",
+    "situationKo": "많은 젊은이가 학업을 마치고도 기업들이 경력을 요구해서 일자리를 찾지 못해요. 고용 전문가들이 여러 방안을 제안하고 있어요.",
+    "proposals": [
+      { "es": "Prácticas obligatorias y pagadas durante la carrera.", "ko": "대학 재학 중 유급 실습 의무화" },
+      { "es": "Reducir los impuestos a las empresas que contraten a jóvenes.", "ko": "청년을 고용하는 기업의 세금 감면" },
+      { "es": "Programas de orientación profesional en las universidades.", "ko": "대학의 진로 상담 프로그램" },
+      { "es": "Ayudas para jóvenes que quieran crear su propia empresa.", "ko": "창업하려는 청년 지원" },
+      { "es": "Contratos de formación con un sueldo más bajo.", "ko": "임금이 낮은 훈련 계약" }
+    ],
+    "model": "Es un círculo difícil de romper: las empresas piden experiencia, pero nadie da a los jóvenes la oportunidad de conseguirla. Voy a comentar cuatro propuestas.\n\nLas prácticas obligatorias y pagadas me parecen la solución más lógica, ya que permiten a los estudiantes conocer el mundo laboral antes de terminar la carrera. Eso sí, es fundamental que sean pagadas; de lo contrario, solo podrían hacerlas los estudiantes de familias con dinero.\n\nReducir los impuestos a las empresas que contratan a jóvenes beneficia a ambas partes. El riesgo es que algunas empresas despidan al joven cuando se acabe la ayuda.\n\nLa orientación profesional es útil, porque muchos estudiantes no saben qué salidas tiene su carrera. Sin embargo, no crea puestos de trabajo.\n\nEn cuanto a los contratos de formación con un sueldo más bajo, no estoy del todo de acuerdo con esta idea. Un sueldo demasiado bajo no permite a los jóvenes independizarse.\n\nEn conclusión, una buena medida sería combinar las prácticas pagadas con la reducción de impuestos.",
+    "modelKo": "깨기 어려운 악순환입니다. 기업은 경력을 요구하지만, 아무도 젊은이들에게 경력을 쌓을 기회를 주지 않습니다. 네 가지 제안에 대해 말씀드리겠습니다.\n\n유급 실습 의무화가 가장 논리적인 해결책이라고 생각합니다. 학생들이 졸업 전에 직업 세계를 알 수 있게 해 주니까요. 다만 반드시 유급이어야 합니다. 그렇지 않으면 여유 있는 집안의 학생들만 할 수 있을 것입니다.\n\n청년을 고용하는 기업의 세금을 줄이는 것은 양쪽 모두에게 이득입니다. 위험은 지원이 끝나면 일부 기업이 그 젊은이를 해고할 수 있다는 것입니다.\n\n진로 상담은 유용합니다. 많은 학생이 자기 전공으로 어떤 길이 있는지 모르니까요. 하지만 일자리를 만들지는 못합니다.\n\n임금이 낮은 훈련 계약에 대해서는 이 생각에 전적으로 동의하지는 않습니다. 너무 낮은 월급으로는 젊은이들이 독립할 수 없습니다.\n\n결론적으로, 좋은 조치는 유급 실습과 세금 감면을 결합하는 것일 겁니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Qué es más importante para encontrar trabajo: los estudios o la experiencia?", "qKo": "일자리를 구하는 데 학업과 경력 중 무엇이 더 중요한가요?", "a": "Hoy en día creo que la experiencia pesa más. Los estudios abren la puerta, pero las empresas quieren saber si sabes resolver problemas reales.", "aKo": "요즘은 경력이 더 중요하다고 생각합니다. 학업은 문을 열어 주지만, 기업은 실제 문제를 해결할 줄 아는지 알고 싶어 합니다." },
+      { "type": "reason", "q": "¿Por qué las empresas no quieren contratar a jóvenes sin experiencia?", "qKo": "왜 기업들은 경력 없는 젊은이를 고용하고 싶어 하지 않을까요?", "a": "Porque formar a un empleado nuevo cuesta tiempo y dinero. Muchas empresas, sobre todo las pequeñas, prefieren a alguien que pueda trabajar desde el primer día.", "aKo": "신입 직원을 교육하는 데 시간과 돈이 들기 때문입니다. 특히 작은 기업들은 첫날부터 일할 수 있는 사람을 선호합니다." },
+      { "type": "example", "q": "¿Cómo consiguió usted, o alguien que conoce, su primer trabajo?", "qKo": "당신이나 아는 사람은 첫 일자리를 어떻게 구했나요?", "a": "Mi primer trabajo fue en una cafetería durante la universidad. No tenía experiencia, pero el dueño era amigo de mi familia. Allí aprendí a trabajar en equipo y a tratar con clientes.", "aKo": "제 첫 일자리는 대학 시절 카페였습니다. 경력은 없었지만 사장님이 가족의 지인이었습니다. 그곳에서 팀으로 일하고 손님을 대하는 법을 배웠습니다." },
+      { "type": "solution", "q": "¿Qué consejo le daría a un joven que busca su primer empleo?", "qKo": "첫 일자리를 찾는 젊은이에게 어떤 조언을 하겠어요?", "a": "Le diría que haga voluntariado o prácticas aunque sean cortas, que aprenda idiomas y que no tenga miedo de enviar muchas solicitudes. Cada entrevista es una oportunidad para aprender.", "aKo": "짧더라도 자원봉사나 실습을 하고, 외국어를 배우고, 지원서를 많이 보내는 것을 두려워하지 말라고 하겠습니다. 면접 하나하나가 배울 기회입니다." }
+    ]
+  },
+  {
+    "id": "ot-sal-1", "field": "Salud", "fieldKo": "건강", "format": "tarea1",
+    "title": "El sedentarismo", "titleKo": "운동 부족",
+    "situation": "La mayoría de los adultos de su país pasa más de ocho horas al día sentada y hace poco ejercicio. El Ministerio de Salud propone varias medidas.",
+    "situationKo": "당신 나라의 성인 대부분이 하루 8시간 넘게 앉아 있고 운동을 거의 하지 않아요. 보건부가 여러 조치를 제안하고 있어요.",
+    "proposals": [
+      { "es": "Abrir gratis los polideportivos municipales.", "ko": "시립 체육관 무료 개방" },
+      { "es": "Dar descuentos en el seguro médico a quienes hagan deporte.", "ko": "운동하는 사람에게 의료보험 할인" },
+      { "es": "Aumentar las horas de educación física en las escuelas.", "ko": "학교 체육 시간 늘리기" },
+      { "es": "Crear más carriles para bicicletas.", "ko": "자전거 도로 확대" },
+      { "es": "Obligar a las empresas a dar 30 minutos diarios para hacer ejercicio.", "ko": "기업에 하루 30분 운동 시간 의무화" }
+    ],
+    "model": "Teniendo en cuenta que pasamos la mayor parte del día sentados, ya sea en la oficina o frente a una pantalla, el sedentarismo se ha convertido en un problema de salud pública. Voy a comentar cuatro propuestas.\n\nAbrir gratis los polideportivos municipales es una medida muy positiva, porque el precio es una de las razones por las que la gente no hace deporte. Sin embargo, si mucha gente empieza a ir, harían falta más instalaciones.\n\nLos descuentos en el seguro médico me parecen interesantes, siempre y cuando no discriminen a las personas que no pueden hacer deporte por una enfermedad.\n\nAumentar las horas de educación física es fundamental, porque los hábitos se crean en la infancia. El inconveniente es que habría que quitar horas a otras asignaturas.\n\nObligar a las empresas a dar treinta minutos diarios suena bien, pero muchas pequeñas empresas no podrían permitírselo.\n\nEn mi opinión, la mejor combinación sería abrir los polideportivos y aumentar la educación física. Sería conveniente, además, que los médicos recomendaran actividades concretas a sus pacientes.",
+    "modelKo": "사무실에서든 화면 앞에서든 하루의 대부분을 앉아서 보낸다는 것을 고려하면, 운동 부족은 공중 보건 문제가 되었습니다. 네 가지 제안에 대해 말씀드리겠습니다.\n\n시립 체육관을 무료로 여는 것은 매우 긍정적인 조치입니다. 가격이 사람들이 운동하지 않는 이유 중 하나니까요. 하지만 많은 사람이 가기 시작하면 시설이 더 필요할 것입니다.\n\n의료보험 할인은 흥미롭다고 생각합니다. 질병 때문에 운동할 수 없는 사람을 차별하지 않는다는 조건이라면요.\n\n체육 시간을 늘리는 것은 매우 중요합니다. 습관은 어린 시절에 만들어지니까요. 단점은 다른 과목의 시간을 줄여야 한다는 것입니다.\n\n기업에 하루 30분을 의무화하는 것은 좋아 보이지만, 많은 작은 기업은 감당할 수 없을 것입니다.\n\n제 의견으로는 체육관 개방과 체육 시간 확대를 결합하는 것이 가장 좋습니다. 게다가 의사들이 환자에게 구체적인 활동을 권하는 것이 바람직할 것입니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Cree que el gobierno debe intervenir en los hábitos de salud de las personas?", "qKo": "정부가 사람들의 건강 습관에 개입해야 한다고 생각하나요?", "a": "Hasta cierto punto, sí. Cada persona es libre de decidir, pero el gobierno debe facilitar las opciones sanas, por ejemplo, con parques y polideportivos baratos.", "aKo": "어느 정도는 그렇습니다. 각자 결정할 자유가 있지만, 정부는 예를 들어 공원과 저렴한 체육관으로 건강한 선택을 쉽게 만들어야 합니다." },
+      { "type": "reason", "q": "¿Por qué la gente hace cada vez menos ejercicio?", "qKo": "왜 사람들이 점점 운동을 덜 할까요?", "a": "Principalmente por falta de tiempo y por el tipo de trabajo que tenemos. Además, después de un día largo, es más fácil tumbarse en el sofá que ir al gimnasio.", "aKo": "주로 시간이 부족하고 우리가 하는 일의 종류 때문입니다. 게다가 긴 하루를 보내고 나면 체육관에 가는 것보다 소파에 눕는 게 더 쉽습니다." },
+      { "type": "example", "q": "¿Qué hace usted para mantenerse activo?", "qKo": "활동적으로 지내려고 무엇을 하나요?", "a": "Intento caminar al menos media hora al día y los fines de semana hago senderismo con mis amigos. Hacer deporte en grupo me motiva mucho más que ir al gimnasio sin compañía.", "aKo": "하루에 적어도 30분은 걸으려고 하고, 주말에는 친구들과 등산을 합니다. 혼자 체육관에 가는 것보다 함께 운동하는 것이 훨씬 동기 부여가 됩니다." },
+      { "type": "proscons", "q": "¿Qué ventajas tiene ir al trabajo en bicicleta?", "qKo": "자전거로 출근하면 어떤 장점이 있나요?", "a": "Por un lado, haces ejercicio sin buscar tiempo extra y ahorras dinero. Por otro lado, depende mucho del clima y de que haya carriles seguros para ciclistas.", "aKo": "한편으로는 따로 시간을 내지 않고도 운동하고 돈도 아낍니다. 다른 한편으로는 날씨와 안전한 자전거 도로가 있는지에 크게 좌우됩니다." }
+    ]
+  },
+  {
+    "id": "ot-sal-2", "field": "Salud", "fieldKo": "건강", "format": "tarea1",
+    "title": "La salud mental de los jóvenes", "titleKo": "청년 정신 건강",
+    "situation": "Los casos de ansiedad y depresión entre los jóvenes han aumentado mucho. Varias organizaciones proponen soluciones.",
+    "situationKo": "젊은이들 사이에서 불안과 우울증 사례가 크게 늘었어요. 여러 단체가 해결책을 제안하고 있어요.",
+    "proposals": [
+      { "es": "Contratar psicólogos en todas las escuelas y universidades.", "ko": "모든 학교·대학에 심리상담사 배치" },
+      { "es": "Limitar el uso de redes sociales a menores de 16 años.", "ko": "16세 미만 소셜 미디어 사용 제한" },
+      { "es": "Incluir una asignatura de educación emocional.", "ko": "감정 교육 과목 신설" },
+      { "es": "Crear una línea telefónica gratuita de ayuda las 24 horas.", "ko": "24시간 무료 상담 전화 개설" },
+      { "es": "Reducir la cantidad de exámenes y tareas.", "ko": "시험과 과제 줄이기" }
+    ],
+    "model": "Hablar de salud mental ya no es un tabú, y eso es una buena noticia. Sin embargo, los casos de ansiedad entre los jóvenes no dejan de aumentar. Voy a analizar cuatro propuestas.\n\nContratar psicólogos en todas las escuelas me parece la medida más urgente. Muchos estudiantes no pueden pagar una consulta privada, mientras que en la escuela podrían pedir ayuda fácilmente. El problema, claro, es el costo.\n\nLimitar las redes sociales a menores de dieciséis años es una idea interesante, pero difícil de aplicar. Los adolescentes siempre encuentran la manera de saltarse las normas.\n\nLa educación emocional no solo ayudaría a prevenir problemas, sino que también enseñaría a los jóvenes a apoyar a sus amigos.\n\nReducir los exámenes beneficiaría a los estudiantes más estresados; sin embargo, algunos padres pensarían que se baja el nivel.\n\nA modo de conclusión, considero que lo ideal sería combinar psicólogos en las escuelas con educación emocional, porque así trabajamos tanto la prevención como el tratamiento.",
+    "modelKo": "정신 건강에 대해 이야기하는 것은 더 이상 금기가 아니고, 그것은 좋은 소식입니다. 하지만 젊은이들의 불안 사례는 계속 늘고 있습니다. 네 가지 제안을 분석해 보겠습니다.\n\n모든 학교에 심리상담사를 두는 것이 가장 시급한 조치라고 생각합니다. 많은 학생이 개인 상담 비용을 낼 수 없는 반면, 학교에서는 쉽게 도움을 요청할 수 있을 것입니다. 물론 문제는 비용입니다.\n\n16세 미만의 소셜 미디어를 제한하는 것은 흥미로운 생각이지만 적용하기 어렵습니다. 청소년들은 늘 규칙을 피할 방법을 찾아냅니다.\n\n감정 교육은 문제를 예방하는 데 도움이 될 뿐만 아니라, 젊은이들에게 친구를 돕는 법도 가르쳐 줄 것입니다.\n\n시험을 줄이면 스트레스가 큰 학생들에게 이득이겠지만, 일부 부모는 수준이 낮아진다고 생각할 것입니다.\n\n결론 삼아 말하자면, 학교 심리상담사와 감정 교육을 결합하는 것이 가장 이상적이라고 생각합니다. 그러면 예방과 치료를 모두 다룰 수 있으니까요.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Cree que hoy los jóvenes sufren más estrés que antes?", "qKo": "요즘 젊은이들이 예전보다 스트레스를 더 받는다고 생각하나요?", "a": "Creo que sí, o al menos lo expresan más. Hay mucha presión por los estudios, por encontrar trabajo y también por la imagen que muestran en las redes sociales.", "aKo": "그렇다고 생각합니다. 적어도 더 많이 표현하기는 합니다. 학업과 취업, 그리고 소셜 미디어에 보여 주는 이미지 때문에도 압박이 큽니다." },
+      { "type": "reason", "q": "¿Por qué a muchas personas les cuesta pedir ayuda psicológica?", "qKo": "왜 많은 사람이 심리적 도움을 요청하기 어려워할까요?", "a": "Por vergüenza y por miedo a lo que piensen los demás. En algunas culturas, ir al psicólogo todavía se ve como un signo de debilidad, aunque esto está cambiando.", "aKo": "부끄럽고 다른 사람들이 어떻게 생각할지 두렵기 때문입니다. 어떤 문화에서는 아직도 상담을 받는 것을 약함의 표시로 보지만, 이것은 바뀌고 있습니다." },
+      { "type": "example", "q": "¿Qué hace usted cuando tiene mucho estrés?", "qKo": "스트레스가 많을 때 무엇을 하나요?", "a": "Salgo a caminar o escucho música. También me ayuda mucho hablar con mis amigos, porque al compartir el problema siento que pesa menos.", "aKo": "산책을 나가거나 음악을 듣습니다. 친구들과 이야기하는 것도 큰 도움이 됩니다. 문제를 나누면 덜 무겁게 느껴지니까요." },
+      { "type": "solution", "q": "¿Qué podrían hacer las familias?", "qKo": "가족들은 무엇을 할 수 있을까요?", "a": "Lo más importante es escuchar sin juzgar. Sería conveniente que los padres pasaran más tiempo con sus hijos sin pantallas, por ejemplo, cenando juntos.", "aKo": "가장 중요한 것은 판단하지 않고 들어 주는 것입니다. 예를 들어 함께 저녁을 먹으면서 부모가 자녀와 화면 없이 더 많은 시간을 보내는 것이 바람직할 것입니다." }
+    ]
+  },
+  {
+    "id": "ot-sal-3", "field": "Salud", "fieldKo": "건강", "format": "tarea3",
+    "title": "Hábitos deportivos", "titleKo": "운동 습관",
+    "situation": "Esta es una encuesta sobre la frecuencia con la que la población practica deporte. Fíjese en los resultados y coméntelos con el entrevistador.",
+    "situationKo": "사람들이 얼마나 자주 운동하는지에 관한 설문이에요. 결과를 보고 면접관과 이야기해 보세요.",
+    "survey": {
+      "question": "¿Con qué frecuencia hace deporte?", "questionKo": "얼마나 자주 운동하나요?",
+      "rows": [
+        { "label": "Todos los días", "labelKo": "매일", "value": "12 %" },
+        { "label": "Dos o tres veces por semana", "labelKo": "일주일에 2~3번", "value": "29 %" },
+        { "label": "Una vez por semana", "labelKo": "일주일에 1번", "value": "18 %" },
+        { "label": "Algunas veces al mes", "labelKo": "한 달에 몇 번", "value": "14 %" },
+        { "label": "Nunca", "labelKo": "전혀 하지 않음", "value": "27 %" }
+      ]
+    },
+    "model": "El dato que más me ha llamado la atención es que el 27 % de los encuestados no hace deporte nunca. Es una cifra muy alta: casi una de cada tres personas. En cambio, solo el 12 % hace ejercicio todos los días.\n\nEn mi caso, yo estaría en el grupo de dos o tres veces por semana, que es el más numeroso, con un 29 %. Voy a nadar los martes y los jueves, y los sábados salgo en bicicleta.\n\nCreo que la gente de mi entorno daría respuestas parecidas, aunque mis padres, por ejemplo, casi nunca hacen deporte, porque trabajan muchas horas.\n\nA juzgar por los resultados, parece que la falta de tiempo es el gran problema. Por eso, si pudiera añadir una pregunta a la encuesta, preguntaría por qué la gente no hace deporte. Así podríamos buscar soluciones más concretas.",
+    "modelKo": "가장 눈에 띈 데이터는 응답자의 27%가 운동을 전혀 하지 않는다는 것입니다. 거의 세 명 중 한 명꼴로 매우 높은 수치입니다. 반면에 매일 운동하는 사람은 12%뿐입니다.\n\n제 경우에는 가장 많은 29%를 차지한 '일주일에 2~3번' 그룹에 속할 것입니다. 화요일과 목요일에 수영을 하고 토요일에는 자전거를 탑니다.\n\n제 주변 사람들도 비슷하게 답할 것 같지만, 예를 들어 제 부모님은 오래 일하셔서 거의 운동을 하지 않으십니다.\n\n결과로 판단하건대 시간 부족이 큰 문제인 것 같습니다. 그래서 설문에 질문을 하나 추가할 수 있다면, 사람들이 왜 운동을 하지 않는지 묻겠습니다. 그러면 더 구체적인 해결책을 찾을 수 있을 것입니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Le parece suficiente hacer deporte una vez por semana?", "qKo": "일주일에 한 번 운동하는 것이 충분하다고 생각하나요?", "a": "No del todo. Los médicos recomiendan moverse casi todos los días, aunque sea caminando. Una vez por semana es mejor que nada, pero no basta para estar en forma.", "aKo": "충분하지는 않습니다. 의사들은 걷기라도 거의 매일 움직이라고 권합니다. 일주일에 한 번은 안 하는 것보다 낫지만, 건강을 유지하기에는 부족합니다." },
+      { "type": "reason", "q": "¿Por qué cree que tanta gente no hace deporte nunca?", "qKo": "왜 그렇게 많은 사람이 운동을 전혀 하지 않을까요?", "a": "Esto se debe principalmente a la falta de tiempo y de motivación. Mucha gente trabaja todo el día y, cuando llega a casa, solo quiere descansar.", "aKo": "이는 주로 시간과 동기가 부족하기 때문입니다. 많은 사람이 하루 종일 일하고, 집에 오면 쉬고 싶어 할 뿐입니다." },
+      { "type": "example", "q": "¿Qué deporte practica o le gustaría practicar?", "qKo": "어떤 운동을 하거나 해 보고 싶나요?", "a": "Me encanta nadar, porque me relaja y no me hace daño en las rodillas. Me gustaría aprender a bailar salsa, que también es una forma de hacer ejercicio y de conocer gente.", "aKo": "수영을 정말 좋아합니다. 긴장이 풀리고 무릎에 무리가 가지 않으니까요. 살사 춤도 배우고 싶은데, 그것도 운동이 되고 사람들을 만나는 방법이기도 합니다." },
+      { "type": "proscons", "q": "¿Qué ventajas tiene hacer deporte en grupo?", "qKo": "함께 운동하면 어떤 장점이 있나요?", "a": "Lo bueno es que te motivas más y conoces a otras personas. Lo malo es que tienes que adaptarte al horario del grupo, y eso no siempre es fácil.", "aKo": "좋은 점은 동기가 더 생기고 다른 사람들을 알게 된다는 것입니다. 나쁜 점은 모임 시간에 맞춰야 한다는 것인데, 그게 항상 쉽지는 않습니다." }
+    ]
+  },
+  {
+    "id": "ot-tur-1", "field": "Turismo", "fieldKo": "관광", "format": "tarea1",
+    "title": "Demasiados turistas en el centro histórico", "titleKo": "구시가지의 과잉 관광",
+    "situation": "El centro histórico de su ciudad recibe tantos turistas que los vecinos se quejan del ruido, de los precios y de la falta de espacio. El ayuntamiento estudia varias medidas.",
+    "situationKo": "당신이 사는 도시의 구시가지에 관광객이 너무 많이 와서 주민들이 소음, 물가, 공간 부족을 호소해요. 시청이 여러 조치를 검토하고 있어요.",
+    "proposals": [
+      { "es": "Limitar el número de visitantes diarios.", "ko": "하루 방문객 수 제한" },
+      { "es": "Cobrar una tasa turística por noche de hotel.", "ko": "숙박 1박당 관광세 부과" },
+      { "es": "Prohibir nuevos departamentos turísticos en el centro.", "ko": "도심 내 관광용 숙소 신규 금지" },
+      { "es": "Promocionar otros barrios y pueblos cercanos.", "ko": "다른 동네와 인근 마을 홍보" },
+      { "es": "Restringir el horario de los grupos con guía.", "ko": "가이드 단체 관광 시간 제한" }
+    ],
+    "model": "El turismo es una fuente de riqueza, pero cuando hay demasiados visitantes, el centro deja de ser un lugar para vivir. Voy a comentar cuatro propuestas.\n\nLimitar el número de visitantes diarios protegería el centro histórico, pero es difícil de controlar en una ciudad abierta. Además, perjudicaría a los comercios que viven del turismo.\n\nLa tasa turística me parece justa. El dinero podría usarse para limpiar las calles y mejorar los servicios para los vecinos, y no creo que pagar un poco más haga que los turistas dejen de venir.\n\nProhibir nuevos departamentos turísticos es necesario, porque estos hacen subir los alquileres, lo que provoca que los vecinos tengan que marcharse.\n\nLa propuesta de promocionar otros barrios y pueblos me encanta. Así el turismo se reparte mejor y otras zonas también se benefician.\n\nDesde mi punto de vista, las tres últimas propuestas son complementarias. Habría que aplicarlas juntas para que el centro vuelva a ser un barrio donde se pueda vivir.",
+    "modelKo": "관광은 부의 원천이지만, 방문객이 너무 많으면 도심은 더 이상 살 수 있는 곳이 아니게 됩니다. 네 가지 제안에 대해 말씀드리겠습니다.\n\n하루 방문객 수를 제한하면 구시가지를 보호할 수 있겠지만, 열린 도시에서는 통제하기 어렵습니다. 게다가 관광으로 먹고사는 상점들에 손해가 될 것입니다.\n\n관광세는 공정하다고 생각합니다. 그 돈으로 거리를 청소하고 주민 서비스를 개선할 수 있고, 조금 더 낸다고 관광객이 오지 않게 되지는 않을 것입니다.\n\n관광용 숙소를 새로 금지하는 것은 필요합니다. 그런 숙소가 임대료를 올려서 주민들이 떠나야 하게 되니까요.\n\n다른 동네와 마을을 홍보하자는 제안은 정말 마음에 듭니다. 그러면 관광객이 더 고르게 분산되고 다른 지역도 이득을 봅니다.\n\n제 관점에서는 마지막 세 제안이 서로 보완적입니다. 도심이 다시 살 수 있는 동네가 되도록 함께 시행해야 할 것입니다.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Le parece bien cobrar una tasa a los turistas?", "qKo": "관광객에게 세금을 받는 것이 괜찮다고 생각하나요?", "a": "Sí, siempre y cuando el dinero se invierta en la ciudad y los vecinos vean los resultados. Si se usa para otras cosas, la gente no lo entendería.", "aKo": "네, 그 돈이 도시에 투자되고 주민들이 결과를 볼 수 있다는 조건이라면요. 다른 데 쓰인다면 사람들이 이해하지 못할 것입니다." },
+      { "type": "reason", "q": "¿Por qué algunos lugares atraen a tantos turistas a la vez?", "qKo": "왜 어떤 곳에는 한꺼번에 그렇게 많은 관광객이 몰릴까요?", "a": "En gran parte por las redes sociales. Cuando una foto de un lugar se hace famosa, todo el mundo quiere ir y hacerse la misma foto, lo que hace que el lugar se llene en muy poco tiempo.", "aKo": "상당 부분 소셜 미디어 때문입니다. 어떤 장소의 사진이 유명해지면 모두가 가서 같은 사진을 찍고 싶어 해서, 그곳이 아주 짧은 시간에 가득 차게 됩니다." },
+      { "type": "example", "q": "¿Ha visitado algún lugar con demasiados turistas? ¿Cómo fue?", "qKo": "관광객이 너무 많은 곳에 가 본 적이 있나요? 어땠나요?", "a": "Sí, visité un pueblo de colores muy famoso en verano. Había tanta gente que casi no se podía caminar, y los precios de los restaurantes eran altísimos. No lo disfruté mucho.", "aKo": "네, 여름에 아주 유명한 알록달록한 마을에 갔습니다. 사람이 너무 많아서 걷기도 힘들었고 식당 가격은 엄청 비쌌습니다. 별로 즐기지 못했습니다." },
+      { "type": "solution", "q": "¿Cómo podemos ser turistas más responsables?", "qKo": "어떻게 하면 더 책임감 있는 관광객이 될 수 있을까요?", "a": "Podemos viajar fuera de temporada, alojarnos en hoteles en lugar de departamentos turísticos y consumir en comercios locales. También es importante respetar el descanso de los vecinos.", "aKo": "비수기에 여행하고, 관광용 숙소 대신 호텔에 묵고, 지역 상점에서 소비할 수 있습니다. 주민들의 휴식을 존중하는 것도 중요합니다." }
+    ]
+  },
+  {
+    "id": "ot-tur-2", "field": "Turismo", "fieldKo": "관광", "format": "tarea3",
+    "title": "Cómo eligen sus viajes los jóvenes", "titleKo": "젊은이의 여행 선택 기준",
+    "situation": "Esta es una encuesta realizada entre jóvenes de 18 a 30 años sobre sus viajes. Fíjese en los resultados y compárelos con sus propias respuestas.",
+    "situationKo": "18~30세 젊은이를 대상으로 한 여행 설문이에요. 결과를 보고 자신의 답과 비교해 보세요.",
+    "survey": {
+      "question": "¿Qué es lo más importante para usted al elegir un viaje?", "questionKo": "여행을 고를 때 가장 중요한 것은 무엇인가요?",
+      "rows": [
+        { "label": "El precio", "labelKo": "가격", "value": "41 %" },
+        { "label": "Conocer la cultura local", "labelKo": "현지 문화 체험", "value": "22 %" },
+        { "label": "La gastronomía", "labelKo": "음식", "value": "13 %" },
+        { "label": "Lugares para hacer fotos", "labelKo": "사진 찍기 좋은 장소", "value": "11 %" },
+        { "label": "La naturaleza", "labelKo": "자연", "value": "9 %" },
+        { "label": "La vida nocturna", "labelKo": "밤 문화", "value": "4 %" }
+      ]
+    },
+    "model": "Lo que más me ha llamado la atención es que el precio sea, con diferencia, lo más importante: un 41 %. Tiene sentido, porque los jóvenes suelen tener poco dinero, pero me sorprende que la cultura local quede tan lejos, con solo un 22 %.\n\nCoincido con los encuestados en que el precio es decisivo. En mi caso, siempre busco vuelos baratos y me alojo en albergues. Sin embargo, para mí la gastronomía es casi igual de importante: cuando viajo a México, por ejemplo, lo primero que hago es probar la comida de la calle.\n\nTambién me ha sorprendido que solo un 4 % mencione la vida nocturna. Pensaba que sería un motivo más importante para los jóvenes.\n\nSi pudiera añadir una opción a la encuesta, incluiría el turismo sostenible, porque cada vez más personas se preocupan por el impacto de sus viajes en el medio ambiente.",
+    "modelKo": "가장 눈에 띈 것은 가격이 41%로 압도적으로 가장 중요하다는 점입니다. 젊은이들은 보통 돈이 적으니 이해가 되지만, 현지 문화가 22%로 크게 뒤처진 것은 놀랍습니다.\n\n가격이 결정적이라는 점에서는 응답자들과 같은 생각입니다. 제 경우에는 항상 싼 항공권을 찾고 호스텔에 묵습니다. 하지만 저에게는 음식도 거의 똑같이 중요합니다. 예를 들어 멕시코에 가면 가장 먼저 길거리 음식을 맛봅니다.\n\n밤 문화를 꼽은 사람이 4%뿐이라는 것도 놀라웠습니다. 젊은이들에게 더 중요한 이유일 거라고 생각했습니다.\n\n설문에 선택지를 하나 추가할 수 있다면 지속 가능한 관광을 넣겠습니다. 여행이 환경에 주는 영향을 걱정하는 사람이 점점 늘고 있으니까요.",
+    "followUps": [
+      { "type": "opinion", "q": "¿Con qué opción está menos de acuerdo?", "qKo": "어떤 항목에 가장 동의하지 않나요?", "a": "Con la de los lugares para hacer fotos. Entiendo que a muchos jóvenes les guste compartir sus viajes, pero viajar solo para la foto es perder la experiencia real.", "aKo": "사진 찍기 좋은 장소입니다. 많은 젊은이가 여행을 공유하고 싶어 하는 것은 이해하지만, 사진만을 위해 여행하는 것은 진짜 경험을 놓치는 것입니다." },
+      { "type": "reason", "q": "¿Por qué cree que el precio es tan importante para los jóvenes?", "qKo": "왜 젊은이들에게 가격이 그렇게 중요할까요?", "a": "Porque la mayoría todavía estudia o tiene un sueldo bajo. Además, prefieren viajar más veces aunque sea de forma sencilla, en lugar de hacer un solo viaje caro.", "aKo": "대부분이 아직 학생이거나 월급이 적기 때문입니다. 게다가 비싼 여행 한 번보다 소박하더라도 여러 번 여행하는 것을 선호합니다." },
+      { "type": "example", "q": "¿Cuál ha sido su mejor viaje? ¿Por qué?", "qKo": "가장 좋았던 여행은 무엇인가요? 왜인가요?", "a": "Mi mejor viaje fue a Oaxaca, en México. Me encantó la mezcla de tradiciones indígenas, la comida y la amabilidad de la gente. Además, como era temporada baja, todo era más barato.", "aKo": "가장 좋았던 여행은 멕시코 오아하카였습니다. 원주민 전통과 음식, 사람들의 친절함이 정말 좋았습니다. 게다가 비수기라서 모든 게 더 쌌습니다." },
+      { "type": "proscons", "q": "¿Qué ventajas tiene viajar en un grupo organizado?", "qKo": "단체 여행은 어떤 장점이 있나요?", "a": "Lo bueno es que no tienes que preocuparte por nada y aprendes mucho con el guía. Lo malo es que no tienes libertad para quedarte más tiempo en el lugar que te gusta.", "aKo": "좋은 점은 아무것도 걱정할 필요가 없고 가이드에게서 많이 배운다는 것입니다. 나쁜 점은 마음에 드는 곳에 더 오래 머물 자유가 없다는 것입니다." }
+    ]
+  }
+]

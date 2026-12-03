@@ -1,0 +1,139 @@
+[
+  {
+    "id": "g-c1",
+    "type": "choice",
+    "question": "Es necesario que todos ___ a tiempo.",
+    "options": ["llegan", "lleguen", "llegarán", "llegar"],
+    "answers": ["lleguen"],
+    "explanation": "'Es necesario que'처럼 필요·의무를 나타내는 표현 뒤에 주어가 바뀌면 접속법을 씁니다. llegar → lleguen (발음 유지를 위해 g → gu)."
+  },
+  {
+    "id": "g-c2",
+    "type": "choice",
+    "question": "Si ___ dinero, viajaría por todo el mundo.",
+    "options": ["tengo", "tendría", "tuviera", "tenga"],
+    "answers": ["tuviera"],
+    "explanation": "현재 사실과 반대되는 가정은 'Si + 접속법 과거, 조건법' 구조를 씁니다. Si tuviera..., viajaría... (돈이 있다면 여행할 텐데)."
+  },
+  {
+    "id": "g-c3",
+    "type": "choice",
+    "question": "Busco a alguien que ___ hablar coreano.",
+    "options": ["sabe", "sepa", "supo", "sabrá"],
+    "answers": ["sepa"],
+    "explanation": "존재하는지 확실하지 않은 대상을 설명하는 관계절에서는 접속법을 씁니다. 한국어를 할 줄 아는 사람이 있는지 모르는 상황이므로 sepa."
+  },
+  {
+    "id": "g-c4",
+    "type": "choice",
+    "question": "Cuando ___ a Madrid, te visitaré.",
+    "options": ["llego", "llegaré", "llegue", "llegara"],
+    "answers": ["llegue"],
+    "explanation": "cuando가 미래의 일을 가리킬 때는 접속법 현재를 씁니다. 'cuando + 미래형'은 틀린 표현이에요."
+  },
+  {
+    "id": "g-b1",
+    "type": "blank",
+    "question": "Me alegro ___ que hayas aprobado el examen.",
+    "answers": ["de"],
+    "explanation": "'alegrarse de que + 접속법'(~해서 기쁘다)은 전치사 de와 함께 씁니다. 감정 동사 뒤라서 hayas aprobado(접속법 현재완료)가 왔어요."
+  },
+  {
+    "id": "g-b2",
+    "type": "blank",
+    "question": "Estoy pensando ___ cambiar de trabajo.",
+    "answers": ["en"],
+    "explanation": "'pensar en + 동사원형'은 '~할 생각을 하다'라는 뜻입니다. 'pensar + 동사원형'만 쓰면 '~할 작정이다'에 가까워요."
+  },
+  {
+    "id": "g-b3",
+    "type": "blank",
+    "question": "El libro ___ te hablé ayer es muy interesante.",
+    "hint": "두 단어로 써 보세요",
+    "answers": ["del que", "del cual"],
+    "explanation": "'hablar de algo'이므로 관계대명사 앞에 de가 필요합니다. de + el que → del que (또는 del cual)."
+  },
+  {
+    "id": "g-b4",
+    "type": "blank",
+    "question": "___ estaba cansado, siguió trabajando.",
+    "answers": ["aunque", "a pesar de que"],
+    "explanation": "'Aunque'(~에도 불구하고)는 양보를 나타냅니다. 실제로 피곤했던 사실이므로 직설법(estaba)을 씁니다."
+  },
+  {
+    "id": "g-v1",
+    "type": "conjugation",
+    "question": "Ojalá ___ buen tiempo este fin de semana.",
+    "verb": "hacer",
+    "hint": "접속법 현재",
+    "answers": ["haga"],
+    "explanation": "'Ojalá'(~하면 좋겠다) 뒤에는 접속법을 씁니다. hacer의 접속법 현재 3인칭 단수는 haga."
+  },
+  {
+    "id": "g-v2",
+    "type": "conjugation",
+    "question": "Ayer nosotros ___ la mesa antes de cenar.",
+    "verb": "poner",
+    "hint": "단순과거 (pretérito indefinido)",
+    "answers": ["pusimos"],
+    "explanation": "poner는 단순과거에서 불규칙 어간 'pus-'를 씁니다: puse, pusiste, puso, pusimos, pusisteis, pusieron."
+  },
+  {
+    "id": "g-v3",
+    "type": "conjugation",
+    "question": "Si me lo hubieras dicho, te ___.",
+    "verb": "ayudar",
+    "hint": "과거 사실의 반대 (두 단어)",
+    "answers": ["habría ayudado", "hubiera ayudado"],
+    "explanation": "과거 사실과 반대되는 가정은 'Si + 접속법 과거완료, 조건법 완료(habría + 과거분사)'를 씁니다. hubiera ayudado도 가능합니다."
+  },
+  {
+    "id": "g-v4",
+    "type": "conjugation",
+    "question": "Le pedí que me ___ un café.",
+    "verb": "traer",
+    "hint": "접속법 과거",
+    "answers": ["trajera", "trajese"],
+    "explanation": "주절이 과거(pedí)이고 요청을 나타내므로 접속법 과거를 씁니다. traer → trajera / trajese."
+  },
+  {
+    "id": "g-e1",
+    "type": "correction",
+    "question": "틀린 부분을 올바르게 고친 문장을 고르세요.",
+    "wrongSentence": "Quiero que vienes conmigo.",
+    "wrongPart": "vienes",
+    "options": ["Quiero que vengas conmigo.", "Quiero que vendrás conmigo.", "Quiero que venir conmigo."],
+    "answers": ["Quiero que vengas conmigo."],
+    "explanation": "'querer que'처럼 바람을 나타내고 두 주어가 다르면 접속법을 씁니다. venir → vengas."
+  },
+  {
+    "id": "g-e2",
+    "type": "correction",
+    "question": "틀린 부분을 올바르게 고친 문장을 고르세요.",
+    "wrongSentence": "Si tendría tiempo, iría al cine.",
+    "wrongPart": "tendría",
+    "options": ["Si tuviera tiempo, iría al cine.", "Si tengo tiempo, iría al cine.", "Si tendré tiempo, iría al cine."],
+    "answers": ["Si tuviera tiempo, iría al cine."],
+    "explanation": "si 조건절에는 조건법(tendría)을 쓸 수 없습니다. 현재 사실의 반대이므로 접속법 과거 tuviera를 씁니다."
+  },
+  {
+    "id": "g-e3",
+    "type": "correction",
+    "question": "틀린 부분을 올바르게 고친 문장을 고르세요.",
+    "wrongSentence": "Me molesta que la gente habla alto en el metro.",
+    "wrongPart": "habla",
+    "options": ["Me molesta que la gente hable alto en el metro.", "Me molesta que la gente hablará alto en el metro.", "Me molesta que la gente hablar alto en el metro."],
+    "answers": ["Me molesta que la gente hable alto en el metro."],
+    "explanation": "'Me molesta que'처럼 감정을 나타내는 표현 뒤에는 접속법을 씁니다. hablar → hable."
+  },
+  {
+    "id": "g-e4",
+    "type": "correction",
+    "question": "틀린 부분을 올바르게 고친 문장을 고르세요.",
+    "wrongSentence": "Es obvio que tenga razón.",
+    "wrongPart": "tenga",
+    "options": ["Es obvio que tiene razón.", "Es obvio que tuviera razón.", "Es obvio que tener razón."],
+    "answers": ["Es obvio que tiene razón."],
+    "explanation": "'Es obvio que', 'Es evidente que'처럼 확실성을 나타내는 표현 뒤에는 직설법을 씁니다. 반대로 'No es obvio que' 뒤에는 접속법이 와요."
+  }
+]

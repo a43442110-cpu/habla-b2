@@ -1,0 +1,874 @@
+{
+  "categories": [
+    { "id": "opinion", "ko": "의견 제시", "es": "Expresar opinión" },
+    { "id": "acuerdo", "ko": "동의와 반대", "es": "Acuerdo y desacuerdo" },
+    { "id": "causa", "ko": "이유 설명", "es": "Explicar causas" },
+    { "id": "ejemplo", "ko": "예시 제시", "es": "Dar ejemplos" },
+    { "id": "comparacion", "ko": "장단점 비교", "es": "Ventajas e inconvenientes" },
+    { "id": "problema", "ko": "문제 제기", "es": "Presentar un problema" },
+    { "id": "solucion", "ko": "해결책 제안", "es": "Proponer soluciones" },
+    { "id": "conclusion", "ko": "결론 및 요약", "es": "Concluir" },
+    { "id": "condicion", "ko": "가정 및 조건", "es": "Hipótesis y condiciones" },
+    { "id": "consecuencia", "ko": "결과 및 원인", "es": "Consecuencias" }
+  ],
+  "patterns": [
+    {
+      "id": "p-op-1", "category": "opinion", "source": "app",
+      "es": "Desde mi punto de vista, ...", "core": "desde mi punto de vista", "match": ["desde mi punto de vista"],
+      "ko": "제 관점에서는, 제가 보기에는",
+      "usage": "자기 의견을 처음 밝힐 때 써요.",
+      "structure": "Desde mi punto de vista, + 직설법 문장",
+      "examples": [
+        { "es": "Desde mi punto de vista, el transporte público debería ser más barato.", "ko": "제 관점에서는 대중교통이 더 저렴해야 합니다." },
+        { "es": "Desde mi punto de vista, esta medida beneficia sobre todo a los jóvenes.", "ko": "제가 보기에 이 조치는 특히 젊은이들에게 이득이 됩니다." }
+      ],
+      "oral": "독백의 첫마디나 면접관 질문에 대한 첫 대답으로 쓰면 생각할 시간을 벌 수 있어요.",
+      "written": "본론에서 주장을 처음 제시하는 문장으로 쓰세요."
+    },
+    {
+      "id": "p-op-2", "category": "opinion", "source": "material",
+      "es": "A mi parecer, ...", "core": "a mi parecer", "match": ["a mi parecer"],
+      "ko": "제 생각에는",
+      "usage": "의견을 부드럽게 말할 때. 교재 편지 예시에 나온 표현이에요.",
+      "structure": "A mi parecer, + 직설법/조건법 문장",
+      "examples": [
+        { "es": "A mi parecer, sería una lástima cerrar la biblioteca del barrio.", "ko": "제 생각에는 동네 도서관을 닫는 것은 안타까운 일일 것입니다." },
+        { "es": "A mi parecer, los precios de los museos son demasiado altos.", "ko": "제 생각에는 박물관 가격이 너무 비쌉니다." }
+      ],
+      "oral": "Desde mi punto de vista와 번갈아 쓰면 표현이 반복되지 않아요.",
+      "written": "편지에서 문제의 심각성을 평가하는 문장에 잘 어울려요."
+    },
+    {
+      "id": "p-op-3", "category": "opinion", "source": "material",
+      "es": "Considero que + 직설법", "core": "considero que", "match": ["considero que"],
+      "ko": "~라고 생각합니다 (판단)",
+      "usage": "creo que보다 조금 더 격식 있게 판단을 말할 때.",
+      "structure": "Considero que + 직설법 / No considero que + 접속법",
+      "examples": [
+        { "es": "Considero que la educación debería ser gratuita para todos.", "ko": "저는 교육이 모두에게 무료여야 한다고 생각합니다." },
+        { "es": "Considero que esta propuesta no resuelve el problema de fondo.", "ko": "저는 이 제안이 근본적인 문제를 해결하지 못한다고 생각합니다." }
+      ],
+      "oral": "creo que를 반복하지 않도록 바꿔 쓰는 표현으로 좋아요.",
+      "written": "격식 있는 편지·기사에서 creo que 대신 쓰세요."
+    },
+    {
+      "id": "p-op-4", "category": "opinion", "source": "app",
+      "es": "No cabe duda de que + 직설법", "core": "no cabe duda de que", "match": ["no cabe duda de que", "no me cabe la menor duda de que"],
+      "ko": "~라는 것은 의심의 여지가 없습니다",
+      "usage": "모두가 인정할 만한 사실로 시작한 뒤 자기 주장으로 넘어갈 때. (교재: No me cabe la menor duda de que...)",
+      "structure": "No cabe duda de que + 직설법",
+      "examples": [
+        { "es": "No cabe duda de que internet ha cambiado nuestra forma de trabajar.", "ko": "인터넷이 우리의 일하는 방식을 바꿨다는 것은 의심의 여지가 없습니다." },
+        { "es": "No cabe duda de que el reciclaje es necesario, pero no es suficiente.", "ko": "재활용이 필요하다는 것은 분명하지만, 그것만으로는 충분하지 않습니다." }
+      ],
+      "oral": "주제를 소개하는 첫 문장으로 쓰고 바로 pero로 자기 의견을 덧붙여 보세요.",
+      "written": "블로그·기사의 도입 문장으로 좋아요."
+    },
+    {
+      "id": "p-op-5", "category": "opinion", "source": "material",
+      "es": "Desde mi humilde opinión, ...", "core": "desde mi humilde opinión", "match": ["desde mi humilde opinión"],
+      "ko": "제 소견으로는 (겸손하게)",
+      "usage": "편지에서 공손하면서도 분명하게 의견을 낼 때. 교재 항의 편지 예시에 나와요.",
+      "structure": "Desde mi humilde opinión, + 직설법 문장",
+      "examples": [
+        { "es": "Desde mi humilde opinión, el arte debería estar al alcance de todos.", "ko": "제 소견으로는 예술은 모두가 누릴 수 있어야 합니다." },
+        { "es": "Desde mi humilde opinión, faltan más espacios verdes en la ciudad.", "ko": "제 소견으로는 도시에 녹지 공간이 더 필요합니다." }
+      ],
+      "oral": "회화에서는 조금 격식 있게 들리므로 결론 부분에 한 번만 쓰세요.",
+      "written": "편집장·관공서 편지의 마지막 주장 문단에 잘 어울려요."
+    },
+    {
+      "id": "p-op-6", "category": "opinion", "source": "app",
+      "es": "Estoy convencido/a de que + 직설법", "core": "estoy convencido de que", "match": ["estoy convencido de que", "estoy convencida de que"],
+      "ko": "~라고 확신합니다",
+      "usage": "강한 확신을 표현할 때.",
+      "structure": "Estoy convencido/a de que + 직설법",
+      "examples": [
+        { "es": "Estoy convencido de que el teletrabajo llegó para quedarse.", "ko": "저는 재택근무가 앞으로도 계속될 것이라고 확신합니다." },
+        { "es": "Estoy convencido de que los jóvenes leen más de lo que se cree.", "ko": "저는 젊은이들이 생각보다 많이 읽는다고 확신합니다." }
+      ],
+      "oral": "독백의 마지막에 가장 좋은 해결책을 고를 때 쓰면 인상이 강해요.",
+      "written": "결론 문단에서 자신의 입장을 확실히 할 때."
+    },
+    {
+      "id": "p-ac-1", "category": "acuerdo", "source": "material",
+      "es": "Estoy de acuerdo con la propuesta de... porque...", "core": "estoy de acuerdo con la propuesta de", "match": ["estoy de acuerdo con la propuesta de", "estoy de acuerdo con"],
+      "ko": "~라는 제안에 동의합니다, 왜냐하면…",
+      "usage": "회화 Tarea 1에서 제안 하나를 평가할 때. 교재 예시 문장이에요.",
+      "structure": "Estoy de acuerdo con la propuesta de + 동사원형/명사 + porque + 직설법",
+      "examples": [
+        { "es": "Estoy de acuerdo con la propuesta de bajar el precio del transporte porque así más gente dejaría el auto en casa.", "ko": "교통 요금을 낮추자는 제안에 동의합니다. 그러면 더 많은 사람이 차를 집에 두고 나올 테니까요." },
+        { "es": "Estoy de acuerdo con la propuesta de crear más carriles para bicicletas porque mejoraría la calidad del aire.", "ko": "자전거 도로를 더 만들자는 제안에 동의합니다. 공기 질이 좋아질 테니까요." }
+      ],
+      "oral": "제안을 하나씩 평가할 때 문장의 틀로 그대로 쓰세요.",
+      "written": "편집장 편지에서 기사 속 제안에 대한 입장을 밝힐 때."
+    },
+    {
+      "id": "p-ac-2", "category": "acuerdo", "source": "material",
+      "es": "Coincido con... en que + 직설법", "core": "coincido con", "match": ["coincido con"],
+      "ko": "~와 ~라는 점에서 의견이 같습니다",
+      "usage": "회화 Tarea 3에서 설문 결과와 내 생각을 비교할 때. (교재: ¿Coincides con los encuestados?)",
+      "structure": "Coincido con + 사람 + en que + 직설법",
+      "examples": [
+        { "es": "Coincido con los encuestados en que la tecnología mejora la calidad de vida.", "ko": "기술이 삶의 질을 높인다는 점에서 저는 응답자들과 같은 생각입니다." },
+        { "es": "Coincido con mis compañeros en que hacen falta más becas.", "ko": "장학금이 더 필요하다는 점에서 저는 동료들과 같은 생각입니다." }
+      ],
+      "oral": "Tarea 3의 단골 질문 '설문과 어디가 같나요?'에 바로 답할 수 있어요.",
+      "written": "포럼 글에서 다른 참여자의 의견에 동의할 때."
+    },
+    {
+      "id": "p-ac-3", "category": "acuerdo", "source": "app",
+      "es": "No estoy del todo de acuerdo con...", "core": "no estoy del todo de acuerdo con", "match": ["no estoy del todo de acuerdo con"],
+      "ko": "~에 전적으로 동의하지는 않습니다",
+      "usage": "부드럽게 반대 의견을 낼 때.",
+      "structure": "No estoy del todo de acuerdo con + 명사/lo que + 직설법",
+      "examples": [
+        { "es": "No estoy del todo de acuerdo con esta medida, porque perjudica a los pequeños comercios.", "ko": "이 조치에 전적으로 동의하지는 않습니다. 작은 상점들에 손해를 주기 때문입니다." },
+        { "es": "No estoy del todo de acuerdo con lo que dice el artículo.", "ko": "기사에서 말하는 내용에 전적으로 동의하지는 않습니다." }
+      ],
+      "oral": "면접관 의견에 반대할 때 공손하게 들려요.",
+      "written": "편집장 편지에서 기사 내용을 반박하는 첫 문장으로."
+    },
+    {
+      "id": "p-ac-4", "category": "acuerdo", "source": "material",
+      "es": "Si bien..., opino que...", "core": "si bien", "match": ["si bien"],
+      "ko": "비록 ~이긴 하지만, ~라고 생각합니다",
+      "usage": "상대 주장의 일부를 인정한 뒤 반대할 때. 교재 편집장 편지 예시에 나와요.",
+      "structure": "Si bien + 직설법, opino que + 직설법",
+      "examples": [
+        { "es": "Si bien la autopista reduciría el tráfico, opino que destruiría el parque.", "ko": "고속도로가 교통량을 줄이겠지만, 공원을 파괴할 것이라고 생각합니다." },
+        { "es": "Si bien internet facilita el acceso a la información, opino que no sustituye al médico.", "ko": "인터넷이 정보 접근을 쉽게 해 주긴 하지만, 의사를 대신하지는 못한다고 생각합니다." }
+      ],
+      "oral": "aunque 대신 쓰면 B2다운 인상을 줘요.",
+      "written": "반론 문단의 시작으로 아주 효과적이에요."
+    },
+    {
+      "id": "p-ac-5", "category": "acuerdo", "source": "app",
+      "es": "Entiendo que..., pero...", "core": "entiendo que", "match": ["entiendo que"],
+      "ko": "~라는 것은 이해하지만, …",
+      "usage": "상대의 사정을 인정하면서 요구를 할 때.",
+      "structure": "Entiendo que + 직설법, pero + 직설법",
+      "examples": [
+        { "es": "Entiendo que el presupuesto es limitado, pero la salud debe ser una prioridad.", "ko": "예산이 한정된 것은 이해하지만, 건강이 우선이어야 합니다." },
+        { "es": "Entiendo que el turismo genera empleo, pero los vecinos también necesitan descansar.", "ko": "관광이 일자리를 만든다는 것은 이해하지만, 주민들도 쉴 필요가 있습니다." }
+      ],
+      "oral": "면접관이 반대 의견을 말할 때 받아치는 표현으로 좋아요.",
+      "written": "관공서 편지에서 예의를 지키며 요구할 때."
+    },
+    {
+      "id": "p-ac-6", "category": "acuerdo", "source": "material",
+      "es": "Por supuesto, ... Sin embargo, ...", "core": "por supuesto", "match": ["por supuesto"],
+      "ko": "물론 ~입니다. 하지만 …",
+      "usage": "당연한 점을 먼저 인정하고 반대 의견을 이어 갈 때. 교재 편지 예시의 흐름이에요.",
+      "structure": "Por supuesto, + 문장. Sin embargo, + 문장.",
+      "examples": [
+        { "es": "Por supuesto, debemos usar las nuevas tecnologías. Sin embargo, tenemos que ser conscientes de sus riesgos.", "ko": "물론 우리는 신기술을 써야 합니다. 하지만 그 위험을 알고 있어야 합니다." },
+        { "es": "Por supuesto, el turismo es importante para la economía. Sin embargo, hay que controlarlo.", "ko": "물론 관광은 경제에 중요합니다. 하지만 통제해야 합니다." }
+      ],
+      "oral": "균형 잡힌 사람처럼 들리게 해 줘요.",
+      "written": "반론을 담는 본론 문단의 틀로 쓰세요."
+    },
+    {
+      "id": "p-ac-7", "category": "acuerdo", "source": "app",
+      "es": "A pesar de que + 직설법/접속법", "core": "a pesar de que", "match": ["a pesar de que", "a pesar de"],
+      "ko": "~에도 불구하고",
+      "usage": "예상과 다른 결과를 말할 때. 사실이면 직설법, 가능성이면 접속법.",
+      "structure": "A pesar de que + 직설법(사실)/접속법(가정), + 문장",
+      "examples": [
+        { "es": "A pesar de que el gobierno ha invertido mucho, el problema sigue sin resolverse.", "ko": "정부가 많이 투자했음에도 불구하고 문제는 여전히 해결되지 않았습니다." },
+        { "es": "A pesar de que trabajo muchas horas, intento hacer deporte cada día.", "ko": "많은 시간 일하지만 저는 매일 운동하려고 노력합니다." }
+      ],
+      "oral": "개인 경험을 말할 때 자연스럽게 섞어 보세요.",
+      "written": "항의 편지에서 '여러 번 연락했는데도'처럼 상황을 강조할 때."
+    },
+    {
+      "id": "p-ca-1", "category": "causa", "source": "app",
+      "es": "Esto se debe principalmente a que + 직설법", "core": "se debe principalmente a que", "match": ["se debe principalmente a que", "se debe a que"],
+      "ko": "이는 주로 ~때문입니다",
+      "usage": "현상의 원인을 설명할 때.",
+      "structure": "Esto se debe (principalmente) a que + 직설법",
+      "examples": [
+        { "es": "Muchos jóvenes viven con sus padres. Esto se debe principalmente a que los alquileres son muy caros.", "ko": "많은 젊은이가 부모와 삽니다. 이는 주로 임대료가 매우 비싸기 때문입니다." },
+        { "es": "El tráfico ha aumentado, y esto se debe principalmente a que hay pocas alternativas.", "ko": "교통량이 늘었는데, 이는 주로 대안이 적기 때문입니다." }
+      ],
+      "oral": "Tarea 3에서 '왜 이런 차이가 날까요?'라는 질문에 답할 때.",
+      "written": "블로그·기사에서 문제의 원인을 분석하는 문단에."
+    },
+    {
+      "id": "p-ca-2", "category": "causa", "source": "material",
+      "es": "..., ya que + 직설법", "core": "ya que", "match": ["ya que"],
+      "ko": "~이기 때문에",
+      "usage": "이유를 덧붙일 때 porque 대신. 교재 예시마다 자주 나와요.",
+      "structure": "주절 + , ya que + 직설법",
+      "examples": [
+        { "es": "Decidí cancelar el contrato, ya que el servicio no funcionaba.", "ko": "서비스가 작동하지 않았기 때문에 계약을 취소하기로 했습니다." },
+        { "es": "Es una buena propuesta, ya que no cuesta mucho dinero.", "ko": "돈이 많이 들지 않기 때문에 좋은 제안입니다." }
+      ],
+      "oral": "porque만 계속 쓰지 않도록 섞어 쓰세요.",
+      "written": "모든 유형의 글에서 이유를 간결하게 붙일 때."
+    },
+    {
+      "id": "p-ca-3", "category": "causa", "source": "material",
+      "es": "..., puesto que + 직설법", "core": "puesto que", "match": ["puesto que"],
+      "ko": "~이므로",
+      "usage": "ya que와 같은 뜻으로 조금 더 격식 있게.",
+      "structure": "주절 + , puesto que + 직설법",
+      "examples": [
+        { "es": "La situación afecta a los comercios, puesto que han perdido clientes.", "ko": "상점들이 손님을 잃었으므로 이 상황은 상점들에 영향을 줍니다." },
+        { "es": "No pude asistir, puesto que el curso fue cancelado.", "ko": "강좌가 취소되었으므로 참석할 수 없었습니다." }
+      ],
+      "oral": "회화보다는 격식 있는 상황에 어울려요.",
+      "written": "항의 편지·관공서 편지에서 근거를 댈 때."
+    },
+    {
+      "id": "p-ca-4", "category": "causa", "source": "material",
+      "es": "..., pues + 직설법", "core": "pues", "match": ["pues"],
+      "ko": "왜냐하면 ~이니까요",
+      "usage": "앞 문장의 이유를 덧붙일 때. 교재 편지·블로그 예시에 여러 번 나와요.",
+      "structure": "주절 + , pues + 직설법",
+      "examples": [
+        { "es": "Deberían ver este gasto como una inversión, pues todos nos beneficiamos.", "ko": "이 지출을 투자로 봐야 합니다. 우리 모두가 혜택을 받으니까요." },
+        { "es": "Les recomiendo esta obra, pues los niños participan activamente.", "ko": "이 작품을 추천합니다. 아이들이 적극적으로 참여하니까요." }
+      ],
+      "oral": "문장 첫머리의 'Pues...'(글쎄요)와는 다른 쓰임이에요.",
+      "written": "글에서 이유를 짧게 붙이는 세련된 방법이에요."
+    },
+    {
+      "id": "p-ca-5", "category": "causa", "source": "app",
+      "es": "Dado que + 직설법, ...", "core": "dado que", "match": ["dado que"],
+      "ko": "~이므로, ~인 만큼",
+      "usage": "이유를 문장 앞에 두고 결론을 이어 갈 때.",
+      "structure": "Dado que + 직설법, + 주절",
+      "examples": [
+        { "es": "Dado que muchos jóvenes no encuentran empleo, habría que ofrecer más prácticas.", "ko": "많은 젊은이가 일자리를 찾지 못하므로 인턴십을 더 제공해야 할 것입니다." },
+        { "es": "Dado que el agua es un recurso limitado, debemos ahorrarla.", "ko": "물은 한정된 자원이므로 아껴야 합니다." }
+      ],
+      "oral": "해결책을 말하기 직전에 상황을 정리하는 문장으로.",
+      "written": "제안 문단의 첫 문장으로 좋아요."
+    },
+    {
+      "id": "p-ca-6", "category": "causa", "source": "material",
+      "es": "Teniendo en cuenta que + 직설법 / Teniendo en cuenta + 명사", "core": "teniendo en cuenta", "match": ["teniendo en cuenta"],
+      "ko": "~을 고려하면",
+      "usage": "근거가 되는 사실을 먼저 제시할 때. 교재 항의 편지 표현(Teniendo en cuenta el prestigio...)이에요.",
+      "structure": "Teniendo en cuenta que + 직설법 / Teniendo en cuenta + 명사, + 주절",
+      "examples": [
+        { "es": "Teniendo en cuenta que el sueldo medio es bajo, los precios son excesivos.", "ko": "평균 월급이 낮다는 것을 고려하면 가격이 지나칩니다." },
+        { "es": "Teniendo en cuenta el prestigio de su empresa, confío en una solución rápida.", "ko": "귀사의 명성을 고려하여 빠른 해결을 믿습니다." }
+      ],
+      "oral": "설문 데이터를 근거로 의견을 말할 때.",
+      "written": "항의 편지 끝에서 상대의 책임감을 자극할 때."
+    },
+    {
+      "id": "p-ej-1", "category": "ejemplo", "source": "material",
+      "es": "Por ejemplo, ...", "core": "por ejemplo", "match": ["por ejemplo"],
+      "ko": "예를 들어",
+      "usage": "주장을 뒷받침하는 예를 들 때.",
+      "structure": "주장 + ; por ejemplo, + 예시",
+      "examples": [
+        { "es": "Hay muchas maneras de ahorrar energía; por ejemplo, apagar las luces que no usamos.", "ko": "에너지를 아끼는 방법은 많습니다. 예를 들어 쓰지 않는 불을 끄는 것입니다." },
+        { "es": "Mis alumnos, por ejemplo, no van a museos sin sus padres.", "ko": "예를 들어 제 학생들은 부모 없이 박물관에 가지 않습니다." }
+      ],
+      "oral": "예시를 하나라도 들면 답이 훨씬 구체적으로 들려요.",
+      "written": "본론마다 예시 한 문장을 넣으세요."
+    },
+    {
+      "id": "p-ej-2", "category": "ejemplo", "source": "material",
+      "es": "En concreto, ...", "core": "en concreto", "match": ["en concreto"],
+      "ko": "구체적으로 말하면",
+      "usage": "일반적인 말 뒤에 구체적인 사실을 보여 줄 때. 교재 편집장 편지 예시에 나와요.",
+      "structure": "일반적인 문장. En concreto, + 구체적 사실",
+      "examples": [
+        { "es": "En concreto, la carretera pasará junto al único parque del barrio.", "ko": "구체적으로 말하면, 그 도로는 동네 유일한 공원 옆을 지나갈 것입니다." },
+        { "es": "En concreto, me gustaría saber cuánto cuesta la matrícula.", "ko": "구체적으로는 등록금이 얼마인지 알고 싶습니다." }
+      ],
+      "oral": "설문의 특정 수치를 짚을 때 쓰세요.",
+      "written": "요청 편지에서 알고 싶은 정보를 구체화할 때."
+    },
+    {
+      "id": "p-ej-3", "category": "ejemplo", "source": "app",
+      "es": "Un claro ejemplo de ello es...", "core": "un claro ejemplo de ello es", "match": ["un claro ejemplo de ello es"],
+      "ko": "그 분명한 예가 바로 ~입니다",
+      "usage": "주장을 증명하는 대표적인 예를 들 때.",
+      "structure": "주장 + ; un claro ejemplo de ello es + 명사/que + 직설법",
+      "examples": [
+        { "es": "Las redes sociales influyen en los jóvenes; un claro ejemplo de ello es la moda.", "ko": "소셜 미디어는 젊은이들에게 영향을 줍니다. 그 분명한 예가 바로 패션입니다." },
+        { "es": "La ciudad tiene un problema de tráfico; un claro ejemplo de ello es la avenida principal.", "ko": "도시에는 교통 문제가 있습니다. 그 분명한 예가 바로 중심 대로입니다." }
+      ],
+      "oral": "por ejemplo보다 수준 높게 들려요.",
+      "written": "기사·블로그 본론에서 주장 다음 문장으로."
+    },
+    {
+      "id": "p-ej-4", "category": "ejemplo", "source": "material",
+      "es": "Como prueba de (todo lo dicho), le adjunto...", "core": "como prueba de", "match": ["como prueba de"],
+      "ko": "(말씀드린 것에 대한) 증거로 ~을 첨부합니다",
+      "usage": "항의 편지에서 증거 서류를 첨부할 때. 교재 항의 메일 예시예요.",
+      "structure": "Como prueba de + 명사, le adjunto + 서류",
+      "examples": [
+        { "es": "Como prueba de todo lo dicho, le adjunto la factura.", "ko": "말씀드린 모든 것의 증거로 영수증을 첨부합니다." },
+        { "es": "Como prueba de ello, le envío las fotos del producto dañado.", "ko": "그 증거로 손상된 제품 사진을 보내 드립니다." }
+      ],
+      "oral": "회화에서는 거의 쓰지 않아요.",
+      "written": "항의 편지 마지막 부분의 단골 문장이에요."
+    },
+    {
+      "id": "p-ej-5", "category": "ejemplo", "source": "app",
+      "es": "En mi caso, ...", "core": "en mi caso", "match": ["en mi caso"],
+      "ko": "제 경우에는",
+      "usage": "개인 경험을 예로 들 때. 회화 Tarea 3는 개인 경험을 많이 묻는다고 교재에 나와요.",
+      "structure": "En mi caso, + 직설법 문장",
+      "examples": [
+        { "es": "En mi caso, uso internet para informarme sobre salud.", "ko": "제 경우에는 건강 정보를 얻으려고 인터넷을 씁니다." },
+        { "es": "En mi caso, prefiero estudiar en la biblioteca.", "ko": "제 경우에는 도서관에서 공부하는 것을 더 좋아합니다." }
+      ],
+      "oral": "설문 결과와 나를 비교할 때 가장 자연스러운 시작이에요.",
+      "written": "블로그 글에서 독자와 거리를 좁힐 때."
+    },
+    {
+      "id": "p-ej-6", "category": "ejemplo", "source": "material",
+      "es": "A juzgar por + 명사, ...", "core": "a juzgar por", "match": ["a juzgar por"],
+      "ko": "~로 판단하건대",
+      "usage": "관찰한 사실을 근거로 결론을 낼 때. 교재 리뷰 예시(A juzgar por la reacción del público)예요.",
+      "structure": "A juzgar por + 명사, + 결론 문장",
+      "examples": [
+        { "es": "A juzgar por la reacción del público, la obra fue un éxito.", "ko": "관객의 반응으로 판단하건대 그 작품은 성공이었습니다." },
+        { "es": "A juzgar por los datos de la encuesta, los jóvenes leen más en pantalla.", "ko": "설문 데이터로 판단하건대 젊은이들은 화면으로 더 많이 읽습니다." }
+      ],
+      "oral": "설문 데이터를 해석할 때 아주 유용해요.",
+      "written": "리뷰에서 관객·독자의 반응을 평가할 때."
+    },
+    {
+      "id": "p-ej-7", "category": "ejemplo", "source": "material",
+      "es": "..., así como + 명사", "core": "así como", "match": ["así como"],
+      "ko": "~뿐만 아니라 ~도",
+      "usage": "목록을 덧붙일 때 y 대신. 교재 편지·지원서 예시에 나와요.",
+      "structure": "A, así como B",
+      "examples": [
+        { "es": "He participado en el concurso de fotografía, así como en los talleres de lectura.", "ko": "저는 사진 공모전뿐만 아니라 독서 모임에도 참여했습니다." },
+        { "es": "Tengo un alto nivel de inglés, así como conocimientos de francés.", "ko": "저는 높은 수준의 영어 실력과 함께 프랑스어 지식도 있습니다." }
+      ],
+      "oral": "경험을 나열할 때 y를 반복하지 않게 해 줘요.",
+      "written": "지원 동기 편지에서 능력을 나열할 때."
+    },
+    {
+      "id": "p-co-1", "category": "comparacion", "source": "material",
+      "es": "Por un lado, ... Por otro lado, ...", "core": "por un lado", "match": ["por un lado", "por otro lado", "por otra parte", "por una parte"],
+      "ko": "한편으로는 ~, 다른 한편으로는 ~",
+      "usage": "두 측면(장점과 단점, 두 의견)을 나란히 보여 줄 때. 교재 예시에서 가장 자주 쓰여요.",
+      "structure": "Por un lado, + 문장. Por otro lado, + 문장.",
+      "examples": [
+        { "es": "Por un lado, el teletrabajo ahorra tiempo. Por otro lado, puede aislarnos.", "ko": "한편으로 재택근무는 시간을 절약해 줍니다. 다른 한편으로는 우리를 고립시킬 수 있습니다." },
+        { "es": "Por un lado, los niños estaban muy implicados; por otro lado, los padres también se emocionaron.", "ko": "한편으로 아이들은 매우 몰입했고, 다른 한편으로 부모들도 감동했습니다." }
+      ],
+      "oral": "제안 하나의 장점과 단점을 말할 때 그대로 쓰세요.",
+      "written": "본론 문단을 두 부분으로 나눌 때."
+    },
+    {
+      "id": "p-co-2", "category": "comparacion", "source": "material",
+      "es": "A la propuesta de... le veo una ventaja muy clara: ...", "core": "le veo una ventaja muy clara", "match": ["le veo una ventaja muy clara", "le veo una ventaja", "le veo un inconveniente"],
+      "ko": "~라는 제안에는 아주 분명한 장점이 하나 보입니다",
+      "usage": "회화 Tarea 1에서 제안을 평가하기 시작할 때. 교재에 나온 예시 문장이에요.",
+      "structure": "A la propuesta de + 명사/동사원형 + le veo una ventaja/un inconveniente: + 설명",
+      "examples": [
+        { "es": "A la propuesta de bajar los impuestos le veo una ventaja muy clara: las empresas contratarían a más jóvenes.", "ko": "세금을 낮추자는 제안에는 분명한 장점이 보입니다. 기업들이 젊은이를 더 많이 고용할 것입니다." },
+        { "es": "A esta propuesta le veo una ventaja muy clara, pero también un inconveniente.", "ko": "이 제안에는 분명한 장점이 보이지만, 단점도 하나 있습니다." }
+      ],
+      "oral": "제안 4개를 평가할 때 첫 번째나 두 번째 제안에 써 보세요.",
+      "written": "작문에서는 '이 제안의 장점은…'처럼 바꿔 쓸 수 있어요."
+    },
+    {
+      "id": "p-co-3", "category": "comparacion", "source": "material",
+      "es": "Esta medida beneficia a..., pero perjudica a...", "core": "beneficia a", "match": ["beneficia a", "beneficiaría a", "perjudica a", "perjudicaría a"],
+      "ko": "이 조치는 ~에게 이득이지만 ~에게는 손해입니다",
+      "usage": "누가 이득을 보고 누가 손해를 보는지 말할 때. 교재 Tarea 1 지시문의 평가 기준이에요.",
+      "structure": "Esta medida beneficia a + 사람, pero perjudica a + 사람",
+      "examples": [
+        { "es": "Esta medida beneficia a los ciclistas, pero perjudica a los comerciantes.", "ko": "이 조치는 자전거 이용자에게는 이득이지만 상인들에게는 손해입니다." },
+        { "es": "Subir los precios beneficia a los museos, pero perjudica a las familias.", "ko": "가격 인상은 박물관에는 이득이지만 가정에는 손해입니다." }
+      ],
+      "oral": "Tarea 1의 평가 기준(¿a quién beneficia y a quién perjudica?)에 정확히 답하는 문장이에요.",
+      "written": "관공서 편지에서 조치의 문제점을 지적할 때."
+    },
+    {
+      "id": "p-co-4", "category": "comparacion", "source": "app",
+      "es": "Lo bueno de... es que...; lo malo es que...", "core": "lo bueno de", "match": ["lo bueno de", "lo malo es que", "lo malo de"],
+      "ko": "~의 좋은 점은 ~이고, 나쁜 점은 ~입니다",
+      "usage": "장점과 단점을 짧게 대비할 때.",
+      "structure": "Lo bueno de + 명사/동사원형 + es que + 직설법; lo malo es que + 직설법",
+      "examples": [
+        { "es": "Lo bueno de vivir en el centro es que todo está cerca; lo malo es que hay mucho ruido.", "ko": "시내에 사는 것의 좋은 점은 모든 게 가깝다는 것이고, 나쁜 점은 소음이 많다는 것입니다." },
+        { "es": "Lo bueno de esta propuesta es que es barata.", "ko": "이 제안의 좋은 점은 비용이 적게 든다는 것입니다." }
+      ],
+      "oral": "말하기에서 가장 쉽고 자연스러운 장단점 표현이에요.",
+      "written": "블로그 글처럼 친근한 글에 어울려요."
+    },
+    {
+      "id": "p-co-5", "category": "comparacion", "source": "app",
+      "es": "..., en cambio, ...", "core": "en cambio", "match": ["en cambio"],
+      "ko": "반면에",
+      "usage": "두 대상을 대조할 때.",
+      "structure": "A + 문장; en cambio, B + 문장",
+      "examples": [
+        { "es": "En mi país la gente cena tarde; en cambio, en Corea se cena temprano.", "ko": "제 나라에서는 사람들이 늦게 저녁을 먹습니다. 반면에 한국에서는 일찍 먹습니다." },
+        { "es": "Los jóvenes prefieren las redes sociales; los mayores, en cambio, leen el periódico.", "ko": "젊은이들은 소셜 미디어를 선호합니다. 반면에 노인들은 신문을 읽습니다." }
+      ],
+      "oral": "설문의 높은 수치와 낮은 수치를 비교할 때.",
+      "written": "비교가 필요한 기사·리뷰에서."
+    },
+    {
+      "id": "p-co-6", "category": "comparacion", "source": "material",
+      "es": "No solo..., sino (que) también...", "core": "no solo", "match": ["no solo", "sino que también", "sino también"],
+      "ko": "~뿐만 아니라 ~도",
+      "usage": "두 가지를 강조하며 덧붙일 때. 교재 블로그 예시에 나와요.",
+      "structure": "no solo + A, sino también + B / no solo + 동사, sino que también + 동사",
+      "examples": [
+        { "es": "El impacto ambiental no solo afecta a la naturaleza, sino también a nuestra salud.", "ko": "환경에 대한 영향은 자연뿐만 아니라 우리의 건강에도 영향을 줍니다." },
+        { "es": "La biblioteca no solo presta libros, sino que también organiza talleres.", "ko": "도서관은 책을 빌려줄 뿐만 아니라 모임도 엽니다." }
+      ],
+      "oral": "주장을 강하게 만들 때 독백 중 한 번 써 보세요.",
+      "written": "어떤 유형의 글에서든 B2다운 문장 구조예요."
+    },
+    {
+      "id": "p-co-7", "category": "comparacion", "source": "app",
+      "es": "..., mientras que + 직설법", "core": "mientras que", "match": ["mientras que"],
+      "ko": "~인 반면",
+      "usage": "수치나 두 집단을 대조할 때.",
+      "structure": "A + 직설법, mientras que B + 직설법",
+      "examples": [
+        { "es": "El 32 % se informa por internet, mientras que solo el 28 % consulta al médico.", "ko": "32%는 인터넷으로 정보를 얻는 반면, 의사에게 묻는 사람은 28%뿐입니다." },
+        { "es": "Mientras que en la ciudad hay muchos servicios, en los pueblos faltan médicos.", "ko": "도시에는 서비스가 많은 반면, 마을에는 의사가 부족합니다." }
+      ],
+      "oral": "Tarea 3에서 설문 수치를 비교할 때 꼭 필요해요.",
+      "written": "데이터가 나오는 기사·블로그에서."
+    },
+    {
+      "id": "p-pr-1", "category": "problema", "source": "app",
+      "es": "Uno de los principales problemas es que + 직설법", "core": "uno de los principales problemas es que", "match": ["uno de los principales problemas es que", "uno de los principales problemas"],
+      "ko": "주요 문제 중 하나는 ~라는 것입니다",
+      "usage": "문제를 소개하는 첫 문장으로.",
+      "structure": "Uno de los principales problemas es que + 직설법",
+      "examples": [
+        { "es": "Uno de los principales problemas es que los alquileres no paran de subir.", "ko": "주요 문제 중 하나는 임대료가 계속 오른다는 것입니다." },
+        { "es": "Uno de los principales problemas es que los jóvenes no tienen experiencia.", "ko": "주요 문제 중 하나는 젊은이들에게 경력이 없다는 것입니다." }
+      ],
+      "oral": "Tarea 1 독백의 첫 문장으로 상황을 요약할 때.",
+      "written": "기사·블로그 도입부에서 문제를 제기할 때."
+    },
+    {
+      "id": "p-pr-2", "category": "problema", "source": "material",
+      "es": "El motivo de mi carta es (poner en su conocimiento)...", "core": "el motivo de mi carta es", "match": ["el motivo de mi carta es", "poner en su conocimiento"],
+      "ko": "제가 편지를 쓰는 이유는 ~(을 알려 드리기 위해서)입니다",
+      "usage": "편지의 목적을 밝힐 때. 교재 관공서 편지 예시예요.",
+      "structure": "El motivo de mi carta es + 동사원형",
+      "examples": [
+        { "es": "El motivo de mi carta es poner en su conocimiento la falta de iluminación en nuestra calle.", "ko": "제가 편지를 쓰는 이유는 우리 거리의 조명 부족을 알려 드리기 위해서입니다." },
+        { "es": "El motivo de mi carta es expresar mi desacuerdo con la subida de precios.", "ko": "제가 편지를 쓰는 이유는 가격 인상에 반대하는 뜻을 밝히기 위해서입니다." }
+      ],
+      "oral": "회화에서는 쓰지 않아요.",
+      "written": "Tarea 1 편지의 둘째 문장(자기소개 다음)으로 외워 두세요."
+    },
+    {
+      "id": "p-pr-3", "category": "problema", "source": "material",
+      "es": "Me dirijo a usted(es) con la intención de + 동사원형", "core": "me dirijo a ustedes con la intención de", "match": ["me dirijo a ustedes", "me dirijo a usted"],
+      "ko": "~하고자 여러분께 글을 씁니다",
+      "usage": "격식 있는 편지의 시작. 교재 편지·요청서 뼈대에 모두 나와요.",
+      "structure": "Me dirijo a usted(es) con la intención de / con el propósito de + 동사원형",
+      "examples": [
+        { "es": "Me dirijo a ustedes con la intención de expresar mi oposición al cierre del mercado.", "ko": "시장 폐쇄에 반대하는 뜻을 밝히고자 여러분께 글을 씁니다." },
+        { "es": "Me dirijo a ustedes con la intención de solicitar información sobre la beca.", "ko": "장학금에 관한 정보를 요청하고자 글을 씁니다." }
+      ],
+      "oral": "회화에서는 쓰지 않아요.",
+      "written": "모든 Tarea 1 편지의 첫 문장으로 쓸 수 있어요."
+    },
+    {
+      "id": "p-pr-4", "category": "problema", "source": "material",
+      "es": "Me pongo en contacto con usted para expresarle mi descontento con/por...", "core": "me pongo en contacto con usted", "match": ["me pongo en contacto con usted", "me pongo en contacto con ustedes"],
+      "ko": "~에 대한 불만을 전하고자 연락드립니다",
+      "usage": "항의 편지의 첫 문장. 교재 항의 편지 아이디어 1번이에요.",
+      "structure": "Me pongo en contacto con usted para + 동사원형",
+      "examples": [
+        { "es": "Me pongo en contacto con usted para expresarle mi descontento con el servicio recibido.", "ko": "받은 서비스에 대한 불만을 전하고자 연락드립니다." },
+        { "es": "Me pongo en contacto con usted para informarle de un problema en mi pedido.", "ko": "제 주문에 생긴 문제를 알려 드리고자 연락드립니다." }
+      ],
+      "oral": "회화에서는 쓰지 않아요.",
+      "written": "항의 편지·메일의 첫 문장으로 외워 두세요."
+    },
+    {
+      "id": "p-pr-5", "category": "problema", "source": "material",
+      "es": "Por si esto fuera poco, ...", "core": "por si esto fuera poco", "match": ["por si esto fuera poco", "por si fuera poco"],
+      "ko": "설상가상으로, 그것도 모자라",
+      "usage": "문제를 하나 더 덧붙여 불만을 강조할 때. 교재 항의 편지 표현이에요.",
+      "structure": "Por si esto fuera poco, + 추가 문제",
+      "examples": [
+        { "es": "Por si esto fuera poco, nadie respondió a mis correos.", "ko": "설상가상으로 아무도 제 메일에 답하지 않았습니다." },
+        { "es": "Por si esto fuera poco, el precio del transporte ha subido un 20 %.", "ko": "그것도 모자라 교통 요금이 20% 올랐습니다." }
+      ],
+      "oral": "불만을 말하는 상황 연기에서 쓸 수 있어요.",
+      "written": "항의 편지에서 둘째 문제를 꺼낼 때."
+    },
+    {
+      "id": "p-pr-6", "category": "problema", "source": "material",
+      "es": "De más está decir que + 직설법", "core": "de más está decir que", "match": ["de más está decir que"],
+      "ko": "~은 말할 필요도 없습니다",
+      "usage": "당연하지만 중요한 점을 강조할 때. 교재 관공서 편지 예시에 나와요.",
+      "structure": "De más está decir que + 직설법",
+      "examples": [
+        { "es": "De más está decir que esta situación afecta a todo el barrio.", "ko": "이 상황이 동네 전체에 영향을 준다는 것은 말할 필요도 없습니다." },
+        { "es": "De más está decir que la seguridad es lo más importante.", "ko": "안전이 가장 중요하다는 것은 말할 필요도 없습니다." }
+      ],
+      "oral": "중남미에서 특히 자주 쓰는 표현이에요.",
+      "written": "편지에서 결과의 심각성을 강조할 때."
+    },
+    {
+      "id": "p-pr-7", "category": "problema", "source": "app",
+      "es": "Lo que más me preocupa es que + 접속법", "core": "lo que más me preocupa es que", "match": ["lo que más me preocupa es que", "lo que más me preocupa"],
+      "ko": "제가 가장 걱정하는 것은 ~라는 점입니다",
+      "usage": "가장 큰 걱정거리를 강조할 때. que 뒤에 접속법이 와요.",
+      "structure": "Lo que más me preocupa es que + 접속법",
+      "examples": [
+        { "es": "Lo que más me preocupa es que los niños pasen tantas horas frente a la pantalla.", "ko": "제가 가장 걱정하는 것은 아이들이 화면 앞에서 그렇게 많은 시간을 보낸다는 점입니다." },
+        { "es": "Lo que más me preocupa es que no haya médicos suficientes.", "ko": "제가 가장 걱정하는 것은 의사가 충분하지 않다는 점입니다." }
+      ],
+      "oral": "Tarea 3에서 '어떤 데이터가 눈에 띄었나요?'의 답과도 연결돼요.",
+      "written": "문제 제기 문단에서."
+    },
+    {
+      "id": "p-so-1", "category": "solucion", "source": "app",
+      "es": "Sería conveniente que + 접속법 과거", "core": "sería conveniente que", "match": ["sería conveniente que", "sería conveniente"],
+      "ko": "~하는 것이 바람직할 것입니다",
+      "usage": "공손하게 해결책을 제안할 때. 조건법 뒤라서 접속법 과거가 와요.",
+      "structure": "Sería conveniente que + 접속법 과거",
+      "examples": [
+        { "es": "Sería conveniente que el ayuntamiento ampliara el horario del autobús.", "ko": "시청이 버스 운행 시간을 늘리는 것이 바람직할 것입니다." },
+        { "es": "Sería conveniente que las empresas ofrecieran horarios flexibles.", "ko": "기업들이 유연 근무 시간을 제공하는 것이 바람직할 것입니다." }
+      ],
+      "oral": "독백 마지막에 내가 추가하고 싶은 제안을 말할 때.",
+      "written": "편지·기사의 해결책 문단에서."
+    },
+    {
+      "id": "p-so-2", "category": "solucion", "source": "app",
+      "es": "En lugar de + 동사원형, sería mejor + 동사원형", "core": "en lugar de", "match": ["en lugar de"],
+      "ko": "~하는 대신 ~하는 편이 나을 것입니다",
+      "usage": "어떤 조치를 반대하면서 대안을 낼 때.",
+      "structure": "En lugar de + 동사원형, sería mejor + 동사원형",
+      "examples": [
+        { "es": "En lugar de cerrar la biblioteca, sería mejor reducir su horario.", "ko": "도서관을 닫는 대신 운영 시간을 줄이는 편이 나을 것입니다." },
+        { "es": "En lugar de prohibir los celulares, sería mejor enseñar a usarlos bien.", "ko": "휴대폰을 금지하는 대신 잘 쓰는 법을 가르치는 편이 나을 것입니다." }
+      ],
+      "oral": "제안의 단점을 말한 뒤 바로 대안을 붙여 보세요.",
+      "written": "반대 편지에서 '건설적인 비판'을 할 때 (교재 강조점)."
+    },
+    {
+      "id": "p-so-3", "category": "solucion", "source": "material",
+      "es": "Habría que + 동사원형", "core": "habría que", "match": ["habría que"],
+      "ko": "~해야 할 것입니다",
+      "usage": "일반적인 해결책을 말할 때. 교재 회화 제안문(Habría que fomentar...)이에요.",
+      "structure": "Habría que + 동사원형",
+      "examples": [
+        { "es": "Habría que fomentar acuerdos entre universidades y empresas.", "ko": "대학과 기업 간의 협약을 장려해야 할 것입니다." },
+        { "es": "Habría que invertir más en transporte público.", "ko": "대중교통에 더 투자해야 할 것입니다." }
+      ],
+      "oral": "주어 없이 쓸 수 있어서 말하기 쉬워요.",
+      "written": "기사·블로그의 해결책 제안에."
+    },
+    {
+      "id": "p-so-4", "category": "solucion", "source": "material",
+      "es": "Yo propondría que se + 접속법 과거", "core": "yo propondría que", "match": ["yo propondría que", "propondría que"],
+      "ko": "저라면 ~하자고 제안하겠습니다",
+      "usage": "자기만의 해결책을 낼 때. 교재 회화 제안문(Yo propondría que se hicieran...)이에요.",
+      "structure": "Yo propondría que (se) + 접속법 과거",
+      "examples": [
+        { "es": "Yo propondría que se crearan más zonas peatonales.", "ko": "저라면 보행자 구역을 더 만들자고 제안하겠습니다." },
+        { "es": "Yo propondría que se ofrecieran cursos gratuitos para mayores.", "ko": "저라면 노인을 위한 무료 강좌를 제공하자고 제안하겠습니다." }
+      ],
+      "oral": "면접관이 '다른 해결책은?'이라고 물을 때 바로 쓰세요.",
+      "written": "편지의 해결책 제안 문단에서."
+    },
+    {
+      "id": "p-so-5", "category": "solucion", "source": "material",
+      "es": "Una buena medida sería + 동사원형", "core": "una buena medida sería", "match": ["una buena medida sería"],
+      "ko": "좋은 조치는 ~하는 것일 겁니다",
+      "usage": "구체적인 조치를 제안할 때. 교재 편집장 편지 예시예요.",
+      "structure": "Una buena medida sería + 동사원형",
+      "examples": [
+        { "es": "Una buena medida sería instalar las antenas lejos de las escuelas.", "ko": "좋은 조치는 안테나를 학교에서 먼 곳에 설치하는 것일 겁니다." },
+        { "es": "Una buena medida sería bajar el precio de la fruta.", "ko": "좋은 조치는 과일 가격을 낮추는 것일 겁니다." }
+      ],
+      "oral": "Habría que와 번갈아 써 보세요.",
+      "written": "건설적인 제안을 담는 문단에서."
+    },
+    {
+      "id": "p-so-6", "category": "solucion", "source": "material",
+      "es": "Le(s) ruego que + 접속법", "core": "les ruego que", "match": ["les ruego que", "le ruego que"],
+      "ko": "~해 주시기를 간곡히 부탁드립니다",
+      "usage": "격식 있게 요청할 때. 교재 편지 예시와 항의 편지 아이디어에 나와요.",
+      "structure": "Le/Les ruego que + 접속법 현재",
+      "examples": [
+        { "es": "Les ruego que reconsideren el cierre de la biblioteca.", "ko": "도서관 폐쇄를 재고해 주시기를 간곡히 부탁드립니다." },
+        { "es": "Les ruego que tomen las medidas adecuadas lo antes posible.", "ko": "가능한 한 빨리 적절한 조치를 취해 주시기를 부탁드립니다." }
+      ],
+      "oral": "회화에서는 너무 격식 있게 들려요.",
+      "written": "편지의 요청 문장으로 꼭 외워 두세요."
+    },
+    {
+      "id": "p-so-7", "category": "solucion", "source": "material",
+      "es": "Les animo a que + 접속법", "core": "les animo a que", "match": ["les animo a que", "le animo a que", "los animo a"],
+      "ko": "여러분께 ~하시기를 권합니다",
+      "usage": "독자나 상대에게 행동을 권할 때. 교재 편지 예시(les animo a que reconsideren)예요.",
+      "structure": "Les animo a que + 접속법 / Los animo a + 동사원형",
+      "examples": [
+        { "es": "Les animo a que visiten esta exposición antes de que termine.", "ko": "이 전시가 끝나기 전에 방문해 보시기를 권합니다." },
+        { "es": "Les animo a que participen en la campaña de reciclaje.", "ko": "재활용 캠페인에 참여하시기를 권합니다." }
+      ],
+      "oral": "면접관에게 무언가를 권할 때도 쓸 수 있어요.",
+      "written": "블로그·리뷰의 마지막 문장으로 좋아요."
+    },
+    {
+      "id": "p-cn-1", "category": "conclusion", "source": "material",
+      "es": "En conclusión, ...", "core": "en conclusión", "match": ["en conclusión"],
+      "ko": "결론적으로",
+      "usage": "글이나 독백을 마무리할 때. 교재 블로그 예시에 나와요.",
+      "structure": "En conclusión, + 요약 문장",
+      "examples": [
+        { "es": "En conclusión, es necesario tomar medidas concretas para cuidar el planeta.", "ko": "결론적으로 지구를 지키기 위해 구체적인 조치를 취해야 합니다." },
+        { "es": "En conclusión, ninguna propuesta es perfecta, pero la tercera me parece la más realista.", "ko": "결론적으로 완벽한 제안은 없지만, 세 번째가 가장 현실적이라고 생각합니다." }
+      ],
+      "oral": "독백이 끝났다는 신호로 쓰면 깔끔해요.",
+      "written": "블로그·기사의 마지막 문단 첫 단어로."
+    },
+    {
+      "id": "p-cn-2", "category": "conclusion", "source": "material",
+      "es": "A modo de conclusión, ...", "core": "a modo de conclusión", "match": ["a modo de conclusión"],
+      "ko": "결론 삼아 말하자면",
+      "usage": "en conclusión의 다른 표현. 교재 리뷰 예시예요.",
+      "structure": "A modo de conclusión, + 문장",
+      "examples": [
+        { "es": "A modo de conclusión, me gustaría recomendarles esta película.", "ko": "결론 삼아 이 영화를 추천해 드리고 싶습니다." },
+        { "es": "A modo de conclusión, creo que el teletrabajo tiene más ventajas que inconvenientes.", "ko": "결론적으로 재택근무는 단점보다 장점이 많다고 생각합니다." }
+      ],
+      "oral": "en conclusión과 번갈아 쓰세요.",
+      "written": "리뷰의 추천 문장 앞에서."
+    },
+    {
+      "id": "p-cn-3", "category": "conclusion", "source": "material",
+      "es": "Por todo lo anteriormente mencionado, ...", "core": "por todo lo anteriormente mencionado", "match": ["por todo lo anteriormente mencionado", "por todo lo mencionado"],
+      "ko": "앞서 말씀드린 모든 이유로",
+      "usage": "앞의 논거를 묶어 요청이나 결론으로 넘어갈 때. 교재 편집장 편지 예시예요.",
+      "structure": "Por todo lo anteriormente mencionado, + 요청/결론",
+      "examples": [
+        { "es": "Por todo lo anteriormente mencionado, me gustaría sugerirle que publique una aclaración.", "ko": "앞서 말씀드린 모든 이유로 해명 기사를 실어 주실 것을 제안하고 싶습니다." },
+        { "es": "Por todo lo anteriormente mencionado, considero que la medida es injusta.", "ko": "앞서 말씀드린 모든 이유로 이 조치는 부당하다고 생각합니다." }
+      ],
+      "oral": "회화에서는 조금 길어요. Por todo esto로 줄여 쓰세요.",
+      "written": "편지 마지막 요청 문단의 첫 문장으로."
+    },
+    {
+      "id": "p-cn-4", "category": "conclusion", "source": "material",
+      "es": "Por todos los motivos expuestos, le solicito...", "core": "por todos los motivos expuestos", "match": ["por todos los motivos expuestos", "por todo ello"],
+      "ko": "말씀드린 모든 이유로 ~을 요청합니다",
+      "usage": "항의 편지에서 보상을 요구할 때. 교재 항의 편지 아이디어 4번이에요.",
+      "structure": "Por todos los motivos expuestos, le solicito + 명사 / que + 접속법",
+      "examples": [
+        { "es": "Por todos los motivos expuestos, le solicito la devolución íntegra del importe.", "ko": "말씀드린 모든 이유로 금액 전액 환불을 요청합니다." },
+        { "es": "Por todos los motivos expuestos, les pido que mantengan abierto el centro.", "ko": "말씀드린 모든 이유로 센터를 계속 열어 두시기를 요청합니다." }
+      ],
+      "oral": "회화에서는 쓰지 않아요.",
+      "written": "항의 편지의 요구 문장으로 외워 두세요."
+    },
+    {
+      "id": "p-cn-5", "category": "conclusion", "source": "app",
+      "es": "En definitiva, ...", "core": "en definitiva", "match": ["en definitiva"],
+      "ko": "결국, 요컨대",
+      "usage": "짧게 정리할 때.",
+      "structure": "En definitiva, + 요약 문장",
+      "examples": [
+        { "es": "En definitiva, la tecnología es una herramienta, no un fin.", "ko": "결국 기술은 수단이지 목적이 아닙니다." },
+        { "es": "En definitiva, lo ideal sería combinar ambos modelos.", "ko": "요컨대 두 방식을 결합하는 것이 가장 이상적일 것입니다." }
+      ],
+      "oral": "꼬리 질문에 짧게 결론을 낼 때 좋아요.",
+      "written": "블로그·기사의 결론 문장으로."
+    },
+    {
+      "id": "p-cn-6", "category": "conclusion", "source": "material",
+      "es": "Quedo a la espera de su respuesta.", "core": "quedo a la espera de su respuesta", "match": ["quedo a la espera de su respuesta", "quedo a la espera", "quedo atenta a su respuesta", "quedo atento a su respuesta", "espero su pronta respuesta"],
+      "ko": "답변을 기다리겠습니다",
+      "usage": "편지의 마지막 인사 바로 앞. 교재 편지 예시들에 나와요.",
+      "structure": "Quedo a la espera de su respuesta. / Quedo atento/a a su respuesta.",
+      "examples": [
+        { "es": "Quedo a la espera de su respuesta.", "ko": "답변을 기다리겠습니다." },
+        { "es": "Quedo a la espera de su respuesta y le agradezco su atención.", "ko": "답변을 기다리며 관심에 감사드립니다." }
+      ],
+      "oral": "회화에서는 쓰지 않아요.",
+      "written": "Tarea 1 편지의 맺음말로 외워 두세요."
+    },
+    {
+      "id": "p-cn-7", "category": "conclusion", "source": "material",
+      "es": "Le agradezco de antemano su atención.", "core": "de antemano", "match": ["de antemano"],
+      "ko": "미리 감사드립니다",
+      "usage": "편지의 감사 인사. 교재 모든 편지 유형에 나와요.",
+      "structure": "Le agradezco / Agradezco de antemano + 명사",
+      "examples": [
+        { "es": "Le agradezco de antemano su atención.", "ko": "관심에 미리 감사드립니다." },
+        { "es": "Agradezco de antemano su tiempo y consideración.", "ko": "시간을 내어 검토해 주셔서 미리 감사드립니다." }
+      ],
+      "oral": "회화에서는 쓰지 않아요.",
+      "written": "편지 마지막 줄 바로 앞에 쓰세요."
+    },
+    {
+      "id": "p-cd-1", "category": "condicion", "source": "app",
+      "es": "Siempre y cuando + 접속법", "core": "siempre y cuando", "match": ["siempre y cuando"],
+      "ko": "~하는 한, ~라는 조건이라면",
+      "usage": "조건을 달아 찬성할 때. 뒤에 반드시 접속법.",
+      "structure": "주절 + siempre y cuando + 접속법",
+      "examples": [
+        { "es": "El turismo es positivo siempre y cuando respete a los vecinos.", "ko": "관광은 주민을 존중하는 한 긍정적입니다." },
+        { "es": "Estoy de acuerdo con la medida siempre y cuando sea temporal.", "ko": "일시적이라는 조건이라면 이 조치에 동의합니다." }
+      ],
+      "oral": "제안에 '조건부 찬성'을 할 때 아주 B2다워요.",
+      "written": "균형 잡힌 의견을 보여 줄 때."
+    },
+    {
+      "id": "p-cd-2", "category": "condicion", "source": "material",
+      "es": "De lo contrario, ...", "core": "de lo contrario", "match": ["de lo contrario", "de no ser así"],
+      "ko": "그렇지 않으면",
+      "usage": "요청이 받아들여지지 않을 때의 결과를 경고할 때. 교재 편지 예시와 항의 편지 구조에 나와요.",
+      "structure": "요청 문장. De lo contrario, + 미래/조건 문장",
+      "examples": [
+        { "es": "Espero una solución rápida; de lo contrario, me veré obligado a tomar medidas legales.", "ko": "빠른 해결을 기대합니다. 그렇지 않으면 법적 조치를 취할 수밖에 없습니다." },
+        { "es": "Hay que actuar ya; de lo contrario, el problema será más grave.", "ko": "지금 행동해야 합니다. 그렇지 않으면 문제가 더 심각해질 것입니다." }
+      ],
+      "oral": "독백에서 조치의 필요성을 강조할 때.",
+      "written": "항의 편지의 '부드러운 경고'로 (교재: amenaza sutil)."
+    },
+    {
+      "id": "p-cd-3", "category": "condicion", "source": "material",
+      "es": "Si no recibo noticias suyas..., me veré obligado/a a + 동사원형", "core": "me veré obligado a", "match": ["me veré obligado a", "me veré obligada a"],
+      "ko": "~하지 않으면 ~할 수밖에 없을 것입니다",
+      "usage": "항의 편지의 마지막 경고. 교재 항의 편지 아이디어 4번이에요.",
+      "structure": "Si no + 직설법 현재, me veré obligado/a a + 동사원형",
+      "examples": [
+        { "es": "Si no recibo noticias suyas en dos semanas, me veré obligado a tomar medidas legales.", "ko": "2주 안에 연락이 없으면 법적 조치를 취할 수밖에 없을 것입니다." },
+        { "es": "Si el problema continúa, me veré obligado a cancelar el contrato.", "ko": "문제가 계속되면 계약을 해지할 수밖에 없을 것입니다." }
+      ],
+      "oral": "회화에서는 쓰지 않아요.",
+      "written": "항의 편지 결론 직전의 단골 문장이에요."
+    },
+    {
+      "id": "p-cd-4", "category": "condicion", "source": "app",
+      "es": "Si yo fuera..., + 조건법", "core": "si yo fuera", "match": ["si yo fuera", "si tuviera", "si pudiera", "si fuera"],
+      "ko": "제가 ~라면 ~할 텐데요",
+      "usage": "가정해서 의견을 말할 때. Si + 접속법 과거, 조건법.",
+      "structure": "Si + 접속법 과거, + 조건법",
+      "examples": [
+        { "es": "Si yo fuera alcalde, crearía más parques.", "ko": "제가 시장이라면 공원을 더 만들 텐데요." },
+        { "es": "Si yo fuera el director, cambiaría el horario.", "ko": "제가 교장이라면 시간표를 바꿀 텐데요." }
+      ],
+      "oral": "면접관이 '당신이라면 어떻게 하겠어요?'라고 물을 때 바로 쓰세요.",
+      "written": "블로그·기사에서 해결책을 가정으로 제시할 때."
+    },
+    {
+      "id": "p-cd-5", "category": "condicion", "source": "app",
+      "es": "En caso de que + 접속법", "core": "en caso de que", "match": ["en caso de que"],
+      "ko": "~할 경우에는",
+      "usage": "만일의 경우를 말할 때. 뒤에 접속법.",
+      "structure": "En caso de que + 접속법, + 주절",
+      "examples": [
+        { "es": "En caso de que necesite más información, puede escribirme.", "ko": "정보가 더 필요하시면 저에게 메일을 주셔도 됩니다." },
+        { "es": "En caso de que llueva, la actividad se hará en el gimnasio.", "ko": "비가 올 경우 활동은 체육관에서 진행됩니다." }
+      ],
+      "oral": "조건을 정확히 말할 때.",
+      "written": "지원 편지 마지막 문장, 공지문의 안내 문장에서."
+    },
+    {
+      "id": "p-cd-6", "category": "condicion", "source": "app",
+      "es": "A no ser que + 접속법", "core": "a no ser que", "match": ["a no ser que"],
+      "ko": "~하지 않는 한",
+      "usage": "예외 조건을 말할 때. 뒤에 접속법.",
+      "structure": "주절 + a no ser que + 접속법",
+      "examples": [
+        { "es": "La situación no mejorará a no ser que el gobierno invierta más.", "ko": "정부가 더 투자하지 않는 한 상황은 나아지지 않을 것입니다." },
+        { "es": "No iré al concierto a no ser que bajen los precios.", "ko": "가격이 내리지 않는 한 콘서트에 가지 않을 것입니다." }
+      ],
+      "oral": "제안의 한계를 말할 때.",
+      "written": "기사에서 경고성 결론을 낼 때."
+    },
+    {
+      "id": "p-cs-1", "category": "consecuencia", "source": "material",
+      "es": "Como consecuencia (de...), ...", "core": "como consecuencia", "match": ["como consecuencia", "en consecuencia"],
+      "ko": "그 결과",
+      "usage": "결과를 설명할 때. 교재 항의 편지 구조에 나와요.",
+      "structure": "Como consecuencia (de + 명사), + 결과 문장",
+      "examples": [
+        { "es": "Como consecuencia, muchos clientes dejaron de ir a los restaurantes.", "ko": "그 결과 많은 손님이 식당에 가지 않게 되었습니다." },
+        { "es": "Como consecuencia de la subida, menos familias visitan los museos.", "ko": "가격 인상의 결과 박물관을 찾는 가족이 줄었습니다." }
+      ],
+      "oral": "제안이 일으킬 결과를 말할 때.",
+      "written": "문제의 결과를 설명하는 문단에서."
+    },
+    {
+      "id": "p-cs-2", "category": "consecuencia", "source": "app",
+      "es": "..., lo que provoca que + 접속법", "core": "lo que provoca que", "match": ["lo que provoca que", "lo que provocaría que"],
+      "ko": "그래서 ~하게 됩니다",
+      "usage": "앞 문장 전체가 일으키는 결과를 붙일 때. 뒤에 접속법.",
+      "structure": "문장 + , lo que provoca que + 접속법",
+      "examples": [
+        { "es": "Hay pocos autobuses, lo que provoca que la gente use más el auto.", "ko": "버스가 적어서 사람들이 차를 더 많이 쓰게 됩니다." },
+        { "es": "Los alquileres suben, lo que provoca que los jóvenes se vayan del barrio.", "ko": "임대료가 올라서 젊은이들이 동네를 떠나게 됩니다." }
+      ],
+      "oral": "원인과 결과를 한 문장으로 이어 말할 때.",
+      "written": "블로그·기사의 원인 분석 문단에서."
+    },
+    {
+      "id": "p-cs-3", "category": "consecuencia", "source": "material",
+      "es": "Por eso, ...", "core": "por eso", "match": ["por eso", "es por esto que"],
+      "ko": "그래서",
+      "usage": "앞의 이유에서 결론·요청으로 넘어갈 때. 교재 예시에 자주 나와요.",
+      "structure": "이유 문장. Por eso, + 결론/요청",
+      "examples": [
+        { "es": "Por eso, le pido que intervenga lo más pronto posible.", "ko": "그래서 가능한 한 빨리 개입해 주시기를 부탁드립니다." },
+        { "es": "Por eso, es fundamental que todos pongamos de nuestra parte.", "ko": "그래서 우리 모두가 각자 역할을 하는 것이 매우 중요합니다." }
+      ],
+      "oral": "가장 쉬운 결과 연결어예요.",
+      "written": "Es por esto que...로 바꿔 쓰면 더 강조돼요 (교재 표현)."
+    },
+    {
+      "id": "p-cs-4", "category": "consecuencia", "source": "material",
+      "es": "Por lo tanto, ...", "core": "por lo tanto", "match": ["por lo tanto"],
+      "ko": "따라서",
+      "usage": "논리적인 결론을 낼 때. 교재 항의 편지 아이디어 3번이에요.",
+      "structure": "근거 문장. Por lo tanto, + 결론",
+      "examples": [
+        { "es": "Por lo tanto, le ruego que tome las medidas adecuadas.", "ko": "따라서 적절한 조치를 취해 주시기를 부탁드립니다." },
+        { "es": "El agua es escasa; por lo tanto, debemos ahorrarla.", "ko": "물은 부족합니다. 따라서 우리는 물을 아껴야 합니다." }
+      ],
+      "oral": "por eso보다 격식 있게 결론을 낼 때.",
+      "written": "편지·기사의 결론부에서."
+    },
+    {
+      "id": "p-cs-5", "category": "consecuencia", "source": "material",
+      "es": "Esto conlleva + 명사", "core": "conlleva", "match": ["conlleva", "conllevaría", "conllevan"],
+      "ko": "이것은 ~을 수반합니다, ~이 따릅니다",
+      "usage": "어떤 조치에 따라오는 결과·부담을 말할 때. 교재 편지 예시에 나와요.",
+      "structure": "주어 + conlleva + 명사",
+      "examples": [
+        { "es": "Esta medida conlleva un gasto importante.", "ko": "이 조치에는 상당한 비용이 따릅니다." },
+        { "es": "La autopista conlleva más contaminación para el barrio.", "ko": "고속도로는 동네에 더 많은 오염을 가져옵니다." }
+      ],
+      "oral": "제안의 단점(비용, 부담)을 말할 때.",
+      "written": "조치의 부정적인 측면을 지적할 때."
+    },
+    {
+      "id": "p-cs-6", "category": "consecuencia", "source": "app",
+      "es": "Esto hace que + 접속법", "core": "hace que", "match": ["hace que", "hacen que", "haría que"],
+      "ko": "이것 때문에 ~하게 됩니다",
+      "usage": "원인이 결과를 만든다고 말할 때. 뒤에 접속법.",
+      "structure": "원인 + hace que + 접속법",
+      "examples": [
+        { "es": "La falta de luz hace que las calles sean peligrosas.", "ko": "조명이 부족해서 거리가 위험해집니다." },
+        { "es": "El precio de las entradas hace que muchas familias no vayan al teatro.", "ko": "입장권 가격 때문에 많은 가족이 극장에 가지 않게 됩니다." }
+      ],
+      "oral": "원인과 결과를 쉽게 연결하는 표현이에요.",
+      "written": "문제의 영향을 설명하는 문단에서."
+    }
+  ]
+}

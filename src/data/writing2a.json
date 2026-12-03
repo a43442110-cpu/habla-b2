@@ -1,0 +1,366 @@
+[
+  {
+    "id": "w1-recl-1", "taskId": "tarea1", "textType": "carta-reclamacion", "topic": "소비 · 온라인 쇼핑",
+    "title": "Una computadora que llegó rota", "titleKo": "망가진 채 도착한 노트북",
+    "situation": "Hace un mes compró una computadora portátil en una tienda en línea. Cuando la recibió, la pantalla estaba rota y el servicio de atención al cliente no responde. Escuche la noticia sobre los derechos de los consumidores y escriba una carta de reclamación a la empresa. En la carta deberá:",
+    "situationKo": "한 달 전 온라인 매장에서 노트북을 샀는데, 받아 보니 화면이 깨져 있었고 고객 센터는 답이 없어요. 소비자 권리에 관한 뉴스를 듣고 회사에 항의 편지를 쓰세요.",
+    "purpose": "손상된 제품에 대해 불만을 전하고 교환이나 환불을 받기",
+    "audience": "온라인 매장 고객 서비스 부서 (격식체 usted/ustedes)",
+    "notesTitle": "뉴스 원고 (오디오 대신 읽기 · 앱 제작)",
+    "notes": [
+      "Según la Asociación de Consumidores, las quejas por compras en línea han aumentado un 25 % este año.",
+      "Los consumidores tienen derecho a cambiar o devolver un producto defectuoso durante el periodo de garantía.",
+      "Si la empresa no responde, se puede presentar una reclamación ante la oficina del consumidor."
+    ],
+    "bullets": [
+      { "es": "presentarse y explicar qué compró y cuándo;", "ko": "자기소개와 무엇을 언제 샀는지 설명하기", "keywords": ["compré", "pedido", "el pasado", "modelo"] },
+      { "es": "describir el problema;", "ko": "문제 묘사하기", "keywords": ["rota", "roto", "pantalla", "problema", "dañad"] },
+      { "es": "explicar qué pasos ha dado sin éxito;", "ko": "시도했지만 소용없었던 일 설명하기", "keywords": ["llamé", "envié", "correo", "ninguna respuesta", "no respondió"] },
+      { "es": "pedir una solución concreta.", "ko": "구체적인 해결책 요구하기", "keywords": ["solicito", "devolución", "cambio", "reembolso", "les pido"] }
+    ],
+    "structure": [
+      { "title": "인사", "desc": "Estimados señores: (콜론)" },
+      { "title": "구매 정보와 편지 목적", "desc": "El pasado (날짜) compré... + Me pongo en contacto con ustedes para expresarles mi descontento..." },
+      { "title": "문제와 시도한 일", "desc": "Desgraciadamente, ... / Por si esto fuera poco, ..." },
+      { "title": "증거와 근거", "desc": "Como prueba de todo lo dicho, les adjunto... + 뉴스에서 들은 소비자 권리" },
+      { "title": "요구와 경고, 맺음말", "desc": "Por todos los motivos expuestos, les solicito... / Si no recibo noticias suyas..., me veré obligado/a a... / Atentamente," }
+    ],
+    "minWords": 150, "maxWords": 180,
+    "modelAnswer": "Estimados señores:\n\nEl pasado 3 de noviembre compré en su tienda en línea una computadora portátil modelo X15, con el número de pedido 48392. Me pongo en contacto con ustedes para expresarles mi descontento con el producto y con el servicio recibido.\n\nDesgraciadamente, cuando abrí la caja, la pantalla estaba rota. Ese mismo día llamé a su servicio de atención al cliente, pero nadie respondió. Por si esto fuera poco, envié dos correos electrónicos y todavía no he recibido ninguna respuesta.\n\nComo prueba de todo lo dicho, les adjunto la factura y varias fotos de la pantalla dañada. Según he escuchado en la radio, los consumidores tenemos derecho a cambiar un producto defectuoso durante el periodo de garantía.\n\nPor todos los motivos expuestos, les solicito el cambio inmediato de la computadora o la devolución íntegra del importe. Si no recibo noticias suyas en un plazo de dos semanas, me veré obligado a presentar una reclamación ante la oficina del consumidor.\n\nQuedo a la espera de su respuesta.\n\nAtentamente,\n\nDaniel Ortega",
+    "modelAnswerKo": "담당자분들께:\n\n지난 11월 3일 귀사의 온라인 매장에서 주문 번호 48392로 X15 모델 노트북을 구입했습니다. 제품과 서비스에 대한 불만을 전하고자 연락드립니다.\n\n안타깝게도 상자를 열었을 때 화면이 깨져 있었습니다. 그날 바로 고객 센터에 전화했지만 아무도 받지 않았습니다. 설상가상으로 메일을 두 번 보냈는데도 아직 아무런 답을 받지 못했습니다.\n\n말씀드린 모든 것의 증거로 영수증과 손상된 화면 사진 몇 장을 첨부합니다. 라디오에서 들은 바로는, 소비자는 보증 기간 동안 불량 제품을 교환할 권리가 있습니다.\n\n말씀드린 모든 이유로 노트북의 즉시 교환이나 금액 전액 환불을 요청합니다. 2주 안에 연락이 없으면 소비자 보호 기관에 신고할 수밖에 없을 것입니다.\n\n답변을 기다리겠습니다.\n\n정중히,\n\n다니엘 오르테가",
+    "templates": [
+      { "es": "El pasado (fecha) compré en su tienda...", "ko": "지난 (날짜) 귀사 매장에서 ~을 샀습니다" },
+      { "es": "Me pongo en contacto con ustedes para expresarles mi descontento con...", "ko": "~에 대한 불만을 전하고자 연락드립니다" },
+      { "es": "Por si esto fuera poco, ...", "ko": "설상가상으로 ~" },
+      { "es": "Como prueba de todo lo dicho, les adjunto...", "ko": "말씀드린 것의 증거로 ~을 첨부합니다" },
+      { "es": "Si no recibo noticias suyas en..., me veré obligado/a a...", "ko": "~ 안에 연락이 없으면 ~할 수밖에 없습니다" }
+    ]
+  },
+  {
+    "id": "w1-recl-2", "taskId": "tarea1", "textType": "carta-reclamacion", "topic": "관광 · 소비",
+    "title": "Un hotel que no era lo prometido", "titleKo": "광고와 다른 호텔",
+    "situation": "Contrató en una agencia de viajes unas vacaciones en un hotel junto al mar, pero la realidad fue muy distinta a la publicidad. Escuche la noticia sobre las obligaciones de las agencias de viajes y escriba una carta de reclamación a la agencia. En la carta deberá:",
+    "situationKo": "여행사에서 바닷가 호텔 휴가 상품을 샀는데 실제는 광고와 전혀 달랐어요. 여행사의 의무에 관한 뉴스를 듣고 여행사에 항의 편지를 쓰세요.",
+    "purpose": "광고와 다른 서비스에 대해 항의하고 보상 받기",
+    "audience": "여행사 (격식체)",
+    "notesTitle": "뉴스 원고 (오디오 대신 읽기 · 앱 제작)",
+    "notes": [
+      "Las agencias de viajes están obligadas a cumplir lo que ofrecen en sus folletos y en su página web.",
+      "Si el servicio es peor de lo anunciado, el cliente puede pedir la devolución de la diferencia de precio.",
+      "Es recomendable guardar fotos y documentos como prueba."
+    ],
+    "bullets": [
+      { "es": "presentarse y explicar qué viaje contrató;", "ko": "자기소개와 어떤 여행을 계약했는지 설명하기", "keywords": ["me llamo", "contraté", "viaje", "soy"] },
+      { "es": "comparar lo que prometía la publicidad con la realidad;", "ko": "광고 내용과 실제 비교하기", "keywords": ["según su folleto", "folleto", "sin embargo", "realidad", "prometía"] },
+      { "es": "contar cómo reaccionó la agencia;", "ko": "여행사가 어떻게 대응했는지 말하기", "keywords": ["llamé", "me dijeron", "no podían"] },
+      { "es": "pedir una compensación.", "ko": "보상 요구하기", "keywords": ["devuelvan", "descuento", "compensación", "les ruego", "solicito"] }
+    ],
+    "structure": [
+      { "title": "인사와 목적", "desc": "Estimados señores: + Me dirijo a ustedes con la intención de presentar una reclamación..." },
+      { "title": "광고 vs 현실", "desc": "Según su folleto, ... Sin embargo, la realidad fue muy diferente: ..." },
+      { "title": "여행사의 반응", "desc": "Llamé..., pero me dijeron que... / Quiero pensar que se trató de un error, pero lo cierto es que..." },
+      { "title": "요구와 경고", "desc": "Por lo tanto, les ruego que... De lo contrario, ..." }
+    ],
+    "minWords": 150, "maxWords": 180,
+    "modelAnswer": "Estimados señores:\n\nMe llamo Laura Méndez y el mes pasado contraté con su agencia un viaje de una semana a Cancún, con alojamiento en el hotel Playa Azul. Me dirijo a ustedes con la intención de presentar una reclamación por el servicio recibido.\n\nSegún su folleto, el hotel estaba frente al mar y tenía piscina. Sin embargo, la realidad fue muy diferente: el hotel se encontraba a veinte minutos de la playa, la piscina estuvo cerrada toda la semana y la habitación no estaba limpia.\n\nLlamé a su oficina desde el hotel, pero me dijeron que no podían hacer nada. Quiero pensar que se trató de un error, pero lo cierto es que pagué por unas vacaciones que no recibí.\n\nComo he oído en las noticias, las agencias están obligadas a cumplir lo que anuncian. Por lo tanto, les ruego que me devuelvan la diferencia de precio o me ofrezcan un descuento en mi próximo viaje. De lo contrario, me veré obligada a llevar el caso ante las autoridades de consumo.\n\nAtentamente,\n\nLaura Méndez",
+    "modelAnswerKo": "담당자분들께:\n\n저는 라우라 멘데스이며, 지난달 귀사에서 플라야 아술 호텔 숙박이 포함된 칸쿤 일주일 여행을 계약했습니다. 받은 서비스에 대해 항의하고자 글을 씁니다.\n\n귀사의 안내 책자에 따르면 호텔은 바다 앞에 있고 수영장이 있었습니다. 하지만 실제는 전혀 달랐습니다. 호텔은 해변에서 20분 거리에 있었고, 수영장은 일주일 내내 닫혀 있었으며, 객실은 깨끗하지 않았습니다.\n\n호텔에서 귀사 사무실에 전화했지만, 아무것도 해 줄 수 없다는 답을 들었습니다. 실수였다고 생각하고 싶지만, 분명한 것은 제가 받지 못한 휴가에 돈을 냈다는 사실입니다.\n\n뉴스에서 들은 대로 여행사는 광고한 내용을 지킬 의무가 있습니다. 따라서 차액을 돌려주시거나 다음 여행에 할인을 제공해 주시기를 부탁드립니다. 그렇지 않으면 소비자 보호 당국에 이 일을 가져갈 수밖에 없습니다.\n\n정중히,\n\n라우라 멘데스",
+    "templates": [
+      { "es": "Me dirijo a ustedes con la intención de presentar una reclamación por...", "ko": "~에 대해 항의하고자 글을 씁니다" },
+      { "es": "Según su folleto/su página web, ... Sin embargo, la realidad fue muy diferente: ...", "ko": "안내 책자에 따르면 ~. 하지만 실제는 전혀 달랐습니다" },
+      { "es": "Quiero pensar que se trató de un error, pero lo cierto es que...", "ko": "실수였다고 생각하고 싶지만 분명한 것은 ~입니다 (교재 표현)" },
+      { "es": "Les ruego que me devuelvan...", "ko": "~을 돌려주시기를 부탁드립니다" },
+      { "es": "De lo contrario, me veré obligado/a a...", "ko": "그렇지 않으면 ~할 수밖에 없습니다" }
+    ]
+  },
+  {
+    "id": "w1-recl-3", "taskId": "tarea1", "textType": "carta-reclamacion", "topic": "교육 · 소비",
+    "title": "Un curso de idiomas cancelado", "titleKo": "취소된 어학 강좌",
+    "situation": "Pagó un curso intensivo de verano en una academia de idiomas. La academia lo canceló y, después de varias semanas, todavía no le ha devuelto el dinero. Escuche la noticia y escriba una carta de reclamación a la dirección de la academia. En la carta deberá:",
+    "situationKo": "어학원 여름 집중 강좌 비용을 냈는데 학원이 강좌를 취소했고, 몇 주가 지나도 돈을 돌려주지 않아요. 뉴스를 듣고 학원 측에 항의 편지를 쓰세요.",
+    "purpose": "환불을 요구하고, 받지 못하면 법적 조치를 하겠다고 알리기",
+    "audience": "어학원 운영진 (격식체)",
+    "notesTitle": "뉴스 원고 (오디오 대신 읽기 · 앱 제작)",
+    "notes": [
+      "Cuando una academia cancela un curso, debe devolver el importe completo en un plazo máximo de 14 días.",
+      "Muchos alumnos denuncian retrasos en las devoluciones."
+    ],
+    "bullets": [
+      { "es": "presentarse;", "ko": "자기소개하기", "keywords": ["soy", "me llamo", "alumna", "alumno"] },
+      { "es": "explicar qué curso pagó y qué ocurrió;", "ko": "어떤 강좌에 돈을 냈고 무슨 일이 있었는지 설명하기", "keywords": ["curso", "pagué", "cancelado", "cancelación"] },
+      { "es": "contar las consecuencias que ha tenido para usted;", "ko": "자신에게 생긴 결과 말하기", "keywords": ["problemas", "consecuencias", "necesitaba", "rechacé", "puesto que"] },
+      { "es": "exigir la devolución y advertir de las medidas que tomará.", "ko": "환불 요구와 앞으로의 조치 경고", "keywords": ["devolución", "solicito", "medidas legales", "me veré obligad"] }
+    ],
+    "structure": [
+      { "title": "인사와 자기소개, 목적", "desc": "Soy..., alumna de su academia... Les escribo para quejarme de..." },
+      { "title": "일어난 일", "desc": "날짜와 약속을 구체적으로 (교재: 가능한 한 많은 자료 제시)" },
+      { "title": "나에게 생긴 피해", "desc": "Esta situación me ha causado muchos problemas, puesto que..." },
+      { "title": "요구와 압박", "desc": "Por todo ello, les solicito... Estoy seguro/a de que una academia con su prestigio... Si no..., me veré obligado/a a..." }
+    ],
+    "minWords": 150, "maxWords": 180,
+    "modelAnswer": "Estimados señores:\n\nSoy Andrea Torres, alumna de su academia desde hace dos años. Les escribo para quejarme de la cancelación del curso intensivo de francés que pagué en mayo.\n\nEl curso debía empezar el 1 de julio, pero una semana antes recibí un breve correo en el que se me informaba de que se había cancelado por falta de alumnos. En ese momento me prometieron que me devolverían el dinero en pocos días. Sin embargo, han pasado ya seis semanas y no he recibido nada.\n\nEsta situación me ha causado muchos problemas, puesto que necesitaba el certificado para solicitar una beca y, además, rechacé un trabajo de verano para poder asistir a las clases.\n\nPor todo ello, les solicito la devolución íntegra de los 350 dólares que pagué. Estoy segura de que una academia con su prestigio sabrá resolver este problema con rapidez. Si no recibo el dinero en quince días, me veré obligada a tomar medidas legales.\n\nQuedo atenta a su respuesta.\n\nAtentamente,\n\nAndrea Torres",
+    "modelAnswerKo": "담당자분들께:\n\n저는 2년째 귀 학원 수강생인 안드레아 토레스입니다. 5월에 수강료를 낸 프랑스어 집중 강좌의 취소에 대해 항의하고자 글을 씁니다.\n\n강좌는 7월 1일에 시작할 예정이었는데, 일주일 전에 수강생 부족으로 취소되었다는 짧은 메일을 받았습니다. 그때 며칠 안에 돈을 돌려주겠다고 약속하셨습니다. 하지만 벌써 6주가 지났는데 아무것도 받지 못했습니다.\n\n이 상황으로 많은 문제가 생겼습니다. 장학금을 신청하려면 수료증이 필요했고, 게다가 수업에 가려고 여름 아르바이트도 거절했기 때문입니다.\n\n이 모든 이유로 제가 낸 350달러 전액 환불을 요청합니다. 귀 학원 정도의 명성이라면 이 문제를 빨리 해결하시리라 확신합니다. 15일 안에 돈을 받지 못하면 법적 조치를 취할 수밖에 없습니다.\n\n답변을 기다리겠습니다.\n\n정중히,\n\n안드레아 토레스",
+    "templates": [
+      { "es": "Les escribo para quejarme de...", "ko": "~에 대해 항의하고자 글을 씁니다 (교재 표현)" },
+      { "es": "En ese momento me prometieron que... Sin embargo, han pasado ya... y...", "ko": "그때 ~라고 약속했지만, 벌써 ~이 지났는데 ~" },
+      { "es": "Esta situación me ha causado muchos problemas, puesto que...", "ko": "이 상황으로 많은 문제가 생겼습니다. 왜냐하면 ~" },
+      { "es": "Estoy seguro/a de que una empresa con su prestigio sabrá...", "ko": "귀사 정도의 명성이라면 ~하시리라 확신합니다 (교재 표현)" },
+      { "es": "Quedo atento/a a su respuesta.", "ko": "답변을 기다리겠습니다 (교재 표현)" }
+    ]
+  },
+  {
+    "id": "w1-recl-4", "taskId": "tarea1", "textType": "carta-reclamacion", "topic": "건강 · 소비",
+    "title": "Un gimnasio que sigue cobrando", "titleKo": "탈퇴 후에도 돈을 받는 헬스장",
+    "situation": "Hace dos meses se dio de baja en su gimnasio, pero sigue cobrándole la cuota mensual. Escuche la noticia sobre los cobros indebidos y escriba una carta de reclamación al director del gimnasio. En la carta deberá:",
+    "situationKo": "두 달 전에 헬스장을 탈퇴했는데 계속 월회비가 빠져나가요. 부당 청구에 관한 뉴스를 듣고 헬스장 대표에게 항의 편지를 쓰세요.",
+    "purpose": "부당하게 빠져나간 돈을 돌려받고 계약을 확실히 끝내기",
+    "audience": "헬스장 대표 (격식체 usted)",
+    "notesTitle": "뉴스 원고 (오디오 대신 읽기 · 앱 제작)",
+    "notes": [
+      "Las asociaciones de consumidores reciben cada mes cientos de quejas por gimnasios que siguen cobrando después de la baja.",
+      "Se recomienda guardar siempre una copia del formulario de baja."
+    ],
+    "bullets": [
+      { "es": "presentarse;", "ko": "자기소개하기", "keywords": ["socio", "socia", "soy", "fui"] },
+      { "es": "explicar cuándo y cómo se dio de baja;", "ko": "언제 어떻게 탈퇴했는지 설명하기", "keywords": ["baja", "formulario", "solicité"] },
+      { "es": "describir los cobros y los intentos de solucionarlo;", "ko": "청구 내역과 해결 시도 설명하기", "keywords": ["cargo", "cobr", "llamé", "cuota"] },
+      { "es": "pedir la devolución del dinero.", "ko": "환불 요구하기", "keywords": ["devolución", "solicito", "cancelación"] }
+    ],
+    "structure": [
+      { "title": "인사와 목적", "desc": "Señor director: + Me pongo en contacto con usted para expresarle mi descontento con..." },
+      { "title": "탈퇴 사실", "desc": "El pasado (날짜) solicité la baja..." },
+      { "title": "부당 청구와 시도", "desc": "A pesar de ello, ... / Por si fuera poco, ..." },
+      { "title": "증거와 요구", "desc": "Como prueba de ello, le adjunto... Por todos los motivos expuestos, le solicito..." }
+    ],
+    "minWords": 150, "maxWords": 180,
+    "modelAnswer": "Señor director:\n\nMe pongo en contacto con usted para expresarle mi descontento con el servicio de su gimnasio, del que fui socio durante dos años.\n\nEl pasado 15 de agosto solicité la baja en la recepción del centro y rellené el formulario correspondiente. La empleada me aseguró que no se me cobraría ninguna cuota más. A pesar de ello, en septiembre y en octubre volví a ver en mi cuenta un cargo de 40 dólares.\n\nLlamé por teléfono en varias ocasiones, pero siempre me pasaban de un empleado a otro sin darme una solución. Por si fuera poco, la última vez me dijeron que mi formulario no aparecía en su sistema.\n\nComo prueba de ello, le adjunto una copia del formulario firmado y los extractos bancarios. Por todos los motivos expuestos, le solicito la devolución de los 80 dólares cobrados indebidamente y la cancelación definitiva de mi contrato.\n\nConfío en que sabrá darle una solución a este problema lo antes posible.\n\nAtentamente,\n\nRicardo Fuentes",
+    "modelAnswerKo": "대표님께:\n\n제가 2년 동안 회원이었던 귀 헬스장의 서비스에 대한 불만을 전하고자 연락드립니다.\n\n지난 8월 15일 센터 접수처에서 탈퇴를 신청하고 해당 양식을 작성했습니다. 직원은 더 이상 회비가 청구되지 않을 거라고 확인해 주었습니다. 그럼에도 불구하고 9월과 10월에 제 계좌에서 다시 40달러가 빠져나갔습니다.\n\n여러 번 전화했지만, 해결책 없이 늘 이 직원에서 저 직원으로 돌려졌습니다. 설상가상으로 마지막에는 제 양식이 시스템에 없다는 말을 들었습니다.\n\n그 증거로 서명한 양식 사본과 은행 거래 내역을 첨부합니다. 말씀드린 모든 이유로 부당하게 청구된 80달러의 환불과 계약의 완전한 해지를 요청합니다.\n\n이 문제를 가능한 한 빨리 해결해 주시리라 믿습니다.\n\n정중히,\n\n리카르도 푸엔테스",
+    "templates": [
+      { "es": "El pasado (fecha) solicité la baja...", "ko": "지난 (날짜)에 탈퇴를 신청했습니다" },
+      { "es": "A pesar de ello, ...", "ko": "그럼에도 불구하고 ~" },
+      { "es": "Siempre me pasaban de un empleado a otro sin darme una solución.", "ko": "해결책 없이 늘 이 직원에서 저 직원으로 돌려졌습니다 (교재 표현 응용)" },
+      { "es": "Le solicito la devolución de... cobrados indebidamente.", "ko": "부당하게 청구된 ~의 환불을 요청합니다" },
+      { "es": "Confío en que sabrá darle una solución a este problema.", "ko": "이 문제를 해결해 주시리라 믿습니다 (교재 표현)" }
+    ]
+  },
+  {
+    "id": "w1-dir-1", "taskId": "tarea1", "textType": "carta-director", "topic": "교통 · 도시",
+    "title": "La subida del transporte público", "titleKo": "대중교통 요금 인상",
+    "situation": "Usted usa el transporte público todos los días. Ha escuchado en la radio que el ayuntamiento va a subir mucho el precio del metro y del autobús. Escriba una carta al director de un periódico local para expresar su opinión. En la carta deberá:",
+    "situationKo": "당신은 매일 대중교통을 이용해요. 시청이 지하철과 버스 요금을 크게 올린다는 뉴스를 라디오에서 들었어요. 지역 신문 편집장에게 의견을 밝히는 편지를 쓰세요.",
+    "purpose": "요금 인상에 반대하는 의견을 신문에 알리고 대안 제시하기",
+    "audience": "지역 신문 편집장과 독자들 (격식체)",
+    "notesTitle": "뉴스 원고 (오디오 대신 읽기 · 앱 제작)",
+    "notes": [
+      "El ayuntamiento subirá un 20 % el precio del billete de metro y autobús a partir de enero.",
+      "Según el ayuntamiento, la subida es necesaria para cubrir los gastos de mantenimiento.",
+      "Las asociaciones de estudiantes ya han anunciado protestas."
+    ],
+    "bullets": [
+      { "es": "presentarse;", "ko": "자기소개하기", "keywords": ["soy", "lectora", "lector", "me llamo"] },
+      { "es": "explicar cómo le afecta a usted la subida;", "ko": "인상이 자신에게 미치는 영향 설명하기", "keywords": ["uso", "todos los días", "gastaré", "sueldo"] },
+      { "es": "exponer las consecuencias que, en su opinión, tendrá para la ciudad;", "ko": "도시에 미칠 결과 설명하기", "keywords": ["consecuencias", "tráfico", "contaminación", "auto"] },
+      { "es": "proponer alternativas.", "ko": "대안 제시하기", "keywords": ["en lugar de", "sería mejor", "propongo", "soluciones"] }
+    ],
+    "structure": [
+      { "title": "인사와 자기소개", "desc": "Señor director: + Soy lector/a habitual de su periódico..." },
+      { "title": "편지를 쓰는 이유", "desc": "Tras escuchar en la radio que..., he decidido escribirle para expresar mi total desacuerdo..." },
+      { "title": "나에게 미치는 영향", "desc": "개인 상황을 구체적인 숫자와 함께" },
+      { "title": "도시에 미치는 결과", "desc": "..., lo que provoca que..." },
+      { "title": "건설적인 대안과 감사", "desc": "Entiendo que..., pero... En lugar de..., sería mejor... / Le agradezco de antemano..." }
+    ],
+    "minWords": 150, "maxWords": 180,
+    "modelAnswer": "Señor director:\n\nSoy lectora habitual de su periódico y estudiante de la Universidad Nacional. Tras escuchar en la radio que el precio del metro y del autobús subirá un 20 % en enero, he decidido escribirle para expresar mi total desacuerdo con esta medida.\n\nComo muchos estudiantes, uso el transporte público todos los días para ir a clase y al trabajo. Con la subida, gastaré casi la mitad de mi sueldo de medio tiempo solo en transporte.\n\nAdemás, me temo que esta decisión tendrá graves consecuencias para la ciudad. Si el transporte público es más caro, mucha gente volverá a usar el auto, lo que provocará que aumenten el tráfico y la contaminación.\n\nEntiendo que el mantenimiento del metro es costoso; sin embargo, existen otras soluciones. Por eso, en lugar de subir el precio a todos, sería mejor mantener tarifas reducidas para estudiantes y jubilados, y buscar otras fuentes de financiamiento.\n\nLe agradezco de antemano su atención y la oportunidad de expresar mi opinión.\n\nAtentamente,\n\nSofía Ramírez",
+    "modelAnswerKo": "편집장님께:\n\n저는 귀 신문의 애독자이자 국립대학교 학생입니다. 1월에 지하철과 버스 요금이 20% 오른다는 소식을 라디오에서 듣고, 이 조치에 전적으로 반대한다는 뜻을 밝히고자 편지를 쓰기로 했습니다.\n\n많은 학생처럼 저도 수업과 일을 하러 가기 위해 매일 대중교통을 이용합니다. 요금이 오르면 아르바이트 월급의 거의 절반을 교통비로만 쓰게 될 것입니다.\n\n게다가 이 결정이 도시에 심각한 결과를 가져올까 걱정됩니다. 대중교통이 더 비싸지면 많은 사람이 다시 차를 쓰게 되고, 그래서 교통량과 오염이 늘어날 것입니다.\n\n지하철 유지 비용이 많이 든다는 것은 이해하지만, 다른 해결책도 있습니다. 모두에게 요금을 올리는 대신, 학생과 은퇴자에게는 할인 요금을 유지하고 다른 재원을 찾는 편이 나을 것입니다.\n\n관심을 가져 주시고 의견을 밝힐 기회를 주셔서 미리 감사드립니다.\n\n정중히,\n\n소피아 라미레스",
+    "templates": [
+      { "es": "Soy lector/a habitual de su periódico.", "ko": "저는 귀 신문의 애독자입니다 (교재 표현)" },
+      { "es": "Tras escuchar en la radio que..., he decidido escribirle para expresar mi total desacuerdo con...", "ko": "라디오에서 ~라는 소식을 듣고 ~에 전적으로 반대한다는 뜻을 밝히고자 편지를 씁니다" },
+      { "es": "Me temo que esta decisión tendrá graves consecuencias para...", "ko": "이 결정이 ~에 심각한 결과를 가져올까 걱정됩니다" },
+      { "es": "Entiendo que..., pero existen otras soluciones.", "ko": "~은 이해하지만 다른 해결책도 있습니다" },
+      { "es": "Le agradezco de antemano su atención.", "ko": "관심에 미리 감사드립니다" }
+    ]
+  },
+  {
+    "id": "w1-org-1", "taskId": "tarea1", "textType": "carta-organismo", "topic": "도시 · 안전",
+    "title": "Un parque infantil en mal estado", "titleKo": "망가진 어린이 놀이터",
+    "situation": "El parque infantil de su barrio lleva meses en mal estado y ya se han producido accidentes. Escriba una carta a la concejala de Parques y Jardines de su ayuntamiento para pedir una solución. En la carta deberá:",
+    "situationKo": "동네 어린이 놀이터가 몇 달째 망가진 상태이고 이미 사고도 있었어요. 시청 공원 담당 시의원에게 해결을 요청하는 편지를 쓰세요.",
+    "purpose": "문제를 알리고 빠른 수리를 요청하기",
+    "audience": "시청 공원 담당 시의원 (격식체, Estimada concejala:)",
+    "notesTitle": "뉴스 원고 (오디오 대신 읽기 · 앱 제작)",
+    "notes": [
+      "Según un informe municipal, el 30 % de los parques infantiles de la ciudad necesita reparaciones urgentes.",
+      "La semana pasada, una niña resultó herida al caerse de un columpio roto."
+    ],
+    "bullets": [
+      { "es": "presentarse;", "ko": "자기소개하기", "keywords": ["mi nombre es", "vivo", "me llamo"] },
+      { "es": "describir el estado del parque con datos concretos;", "ko": "놀이터 상태를 구체적 자료로 묘사하기", "keywords": ["en concreto", "columpios", "rotos", "farolas", "meses"] },
+      { "es": "explicar a quién perjudica la situación;", "ko": "누구에게 피해가 가는지 설명하기", "keywords": ["perjudica", "niños", "familias", "mayores"] },
+      { "es": "pedir medidas y advertir de las consecuencias si no se toman.", "ko": "조치를 요청하고 조치가 없을 때의 결과 경고하기", "keywords": ["le ruego", "de lo contrario", "accidente", "reparar"] }
+    ],
+    "structure": [
+      { "title": "인사와 자기소개", "desc": "Estimada concejala: + Mi nombre es... y vivo desde hace..." },
+      { "title": "편지 목적", "desc": "El motivo de mi carta es poner en su conocimiento... (교재 표현)" },
+      { "title": "구체적 자료", "desc": "En concreto, ... / Hasta ahora, nuestros intentos... no han tenido ningún éxito." },
+      { "title": "피해자와 심각성", "desc": "De más está decir que... / Esta situación perjudica sobre todo a..." },
+      { "title": "요청, 경고, 맺음말", "desc": "Por eso, le ruego que... De lo contrario, ... / Espero su pronta respuesta." }
+    ],
+    "minWords": 150, "maxWords": 180,
+    "modelAnswer": "Estimada concejala:\n\nMi nombre es Carmen Rivas y vivo desde hace seis años en el barrio de Las Flores. El motivo de mi carta es poner en su conocimiento el mal estado del parque infantil de la calle Olivo.\n\nEn concreto, dos columpios están rotos desde hace tres meses, el suelo tiene agujeros y varias farolas no funcionan. La semana pasada, una niña de cinco años se cayó y tuvo que ir al médico. Hasta ahora, nuestros intentos de comunicarnos con el ayuntamiento no han tenido ningún éxito.\n\nDe más está decir que este parque es el único espacio de juego para las familias del barrio. Esta situación perjudica sobre todo a los niños y a los abuelos que los cuidan, que ya no se atreven a ir.\n\nPor eso, le ruego que envíe lo antes posible un equipo para reparar los juegos y la iluminación. De lo contrario, me temo que pronto ocurrirá un accidente más grave.\n\nLe adjunto las firmas de sesenta vecinos. Espero su pronta respuesta.\n\nAtentamente,\n\nCarmen Rivas",
+    "modelAnswerKo": "시의원님께:\n\n저는 카르멘 리바스이고 6년째 라스플로레스 동네에 살고 있습니다. 제가 편지를 쓰는 이유는 올리보 거리 어린이 놀이터의 열악한 상태를 알려 드리기 위해서입니다.\n\n구체적으로 말하면, 그네 두 개가 석 달째 망가져 있고, 바닥에는 구멍이 나 있으며, 가로등 여러 개가 작동하지 않습니다. 지난주에는 다섯 살 여자아이가 넘어져 병원에 가야 했습니다. 지금까지 시청에 연락하려는 우리의 시도는 아무런 성과가 없었습니다.\n\n이 놀이터가 동네 가족들의 유일한 놀이 공간이라는 것은 말할 필요도 없습니다. 이 상황은 특히 아이들과 아이를 돌보는 조부모들에게 피해를 주고, 이제 그들은 놀이터에 갈 엄두를 내지 못합니다.\n\n그래서 가능한 한 빨리 놀이기구와 조명을 고칠 팀을 보내 주시기를 간곡히 부탁드립니다. 그렇지 않으면 곧 더 심각한 사고가 일어날까 걱정됩니다.\n\n주민 60명의 서명을 첨부합니다. 빠른 답변을 기다리겠습니다.\n\n정중히,\n\n카르멘 리바스",
+    "templates": [
+      { "es": "Mi nombre es... y vivo desde hace... en el barrio de...", "ko": "저는 ~이고 ~째 ~ 동네에 살고 있습니다 (교재 표현)" },
+      { "es": "El motivo de mi carta es poner en su conocimiento...", "ko": "제가 편지를 쓰는 이유는 ~을 알려 드리기 위해서입니다" },
+      { "es": "Hasta ahora, nuestros intentos de... no han tenido ningún éxito.", "ko": "지금까지 ~하려는 시도는 아무 성과가 없었습니다 (교재 표현)" },
+      { "es": "De más está decir que...", "ko": "~은 말할 필요도 없습니다" },
+      { "es": "Le ruego que envíe lo antes posible...", "ko": "가능한 한 빨리 ~을 보내 주시기를 부탁드립니다" }
+    ]
+  },
+  {
+    "id": "w1-dir-2", "taskId": "tarea1", "textType": "carta-director", "topic": "도시 · 세계화",
+    "title": "El cierre del mercado tradicional", "titleKo": "전통 시장 폐쇄",
+    "situation": "Un periódico ha publicado que el ayuntamiento quiere cerrar el mercado municipal de su barrio para construir un centro comercial. Escriba una carta al director del periódico. En la carta deberá:",
+    "situationKo": "한 신문에 시청이 쇼핑몰을 짓기 위해 동네 시립 시장을 닫으려 한다는 기사가 실렸어요. 그 신문 편집장에게 편지를 쓰세요.",
+    "purpose": "기사에 대한 반대 의견을 밝히고 신문이 주민의 목소리를 전해 주기를 요청하기",
+    "audience": "신문 편집장 (격식체)",
+    "notesTitle": "기사 요약 (앱 제작)",
+    "notes": [
+      "El ayuntamiento quiere sustituir el mercado municipal de San Juan por un centro comercial.",
+      "El edificio del mercado tiene ochenta años y necesita reformas.",
+      "En el mercado trabajan más de cuarenta familias."
+    ],
+    "bullets": [
+      { "es": "presentarse;", "ko": "자기소개하기", "keywords": ["me llamo", "pertenezco", "soy"] },
+      { "es": "explicar qué representa el mercado para el barrio;", "ko": "시장이 동네에 어떤 의미인지 설명하기", "keywords": ["mercado", "lugar de encuentro", "productos", "vecinos"] },
+      { "es": "exponer su opinión sobre el proyecto;", "ko": "계획에 대한 의견 밝히기", "keywords": ["opino", "error", "si bien", "disconformidad"] },
+      { "es": "sugerir alternativas.", "ko": "대안 제안하기", "keywords": ["sugerirle", "una buena medida", "reformar", "propongo"] }
+    ],
+    "structure": [
+      { "title": "인사와 자기소개", "desc": "Señor director: + Me llamo... y pertenezco a la asociación de vecinos..." },
+      { "title": "기사와 목적", "desc": "Tras leer el artículo publicado..., me pongo en contacto con usted para expresarle mi disconformidad con... (교재 표현)" },
+      { "title": "반론", "desc": "Según el artículo, ... Si bien..., opino que..." },
+      { "title": "추가 논거", "desc": "Además, quisiera destacar que..." },
+      { "title": "제안과 맺음말", "desc": "Por todo lo anteriormente mencionado, me gustaría sugerirle que... / Cordialmente," }
+    ],
+    "minWords": 150, "maxWords": 180,
+    "modelAnswer": "Señor director:\n\nMe llamo Jorge Castillo y pertenezco a la asociación de vecinos del barrio San Juan. Tras leer el artículo publicado el pasado domingo en su periódico, me pongo en contacto con usted para expresarle mi disconformidad con el cierre del mercado municipal.\n\nSegún el artículo, el ayuntamiento quiere sustituir el mercado por un centro comercial moderno. Si bien es cierto que el edificio necesita reformas, opino que cerrarlo sería un grave error. El mercado no solo ofrece productos frescos a buen precio, sino que también es un lugar de encuentro para los vecinos, especialmente para los mayores.\n\nAdemás, quisiera destacar que en él trabajan más de cuarenta familias que perderían su fuente de ingresos.\n\nPor todo lo anteriormente mencionado, me gustaría sugerirle que su periódico dé voz a los comerciantes y a los vecinos. Una buena medida sería reformar el edificio y añadir nuevos servicios, como una zona de comidas.\n\nLe agradezco mucho su atención y quedo a su disposición para cualquier duda.\n\nCordialmente,\n\nJorge Castillo",
+    "modelAnswerKo": "편집장님께:\n\n저는 호르헤 카스티요이고 산후안 동네 주민회 회원입니다. 지난 일요일 귀 신문에 실린 기사를 읽고, 시립 시장 폐쇄에 반대하는 뜻을 전하고자 연락드립니다.\n\n기사에 따르면 시청은 시장을 현대식 쇼핑몰로 바꾸려고 합니다. 건물에 보수가 필요한 것은 사실이지만, 문을 닫는 것은 큰 실수라고 생각합니다. 시장은 신선한 제품을 좋은 가격에 제공할 뿐만 아니라, 특히 노인들에게 이웃을 만나는 장소이기도 합니다.\n\n게다가 그곳에서 일하는 40여 가족이 생계를 잃게 된다는 점을 강조하고 싶습니다.\n\n앞서 말씀드린 모든 이유로 귀 신문이 상인과 주민들의 목소리를 전해 주실 것을 제안하고 싶습니다. 좋은 조치는 건물을 보수하고 푸드 코트 같은 새로운 서비스를 더하는 것일 겁니다.\n\n관심에 깊이 감사드리며, 궁금한 점이 있으면 언제든지 연락 주십시오.\n\n진심을 담아,\n\n호르헤 카스티요",
+    "templates": [
+      { "es": "Tras leer el artículo publicado..., me pongo en contacto con usted para expresarle mi disconformidad con...", "ko": "~에 실린 기사를 읽고 ~에 반대하는 뜻을 전하고자 연락드립니다 (교재 표현)" },
+      { "es": "Si bien es cierto que..., opino que...", "ko": "~인 것은 사실이지만, ~라고 생각합니다" },
+      { "es": "Además, quisiera destacar que...", "ko": "게다가 ~라는 점을 강조하고 싶습니다 (교재 표현)" },
+      { "es": "Por todo lo anteriormente mencionado, me gustaría sugerirle que + 접속법", "ko": "앞서 말씀드린 모든 이유로 ~할 것을 제안하고 싶습니다" },
+      { "es": "Le agradezco mucho su atención y quedo a su disposición para cualquier duda.", "ko": "관심에 감사드리며 궁금한 점이 있으면 언제든 연락 주십시오 (교재 표현 응용)" }
+    ]
+  },
+  {
+    "id": "w1-mot-1", "taskId": "tarea1", "textType": "carta-motivacion", "topic": "직업 · 교육",
+    "title": "Profesora de coreano en una academia", "titleKo": "어학원 한국어 강사 지원",
+    "situation": "Ha escuchado en la radio que una academia de idiomas de su ciudad busca profesores de coreano. Escriba un correo electrónico para presentar su candidatura. En el correo deberá:",
+    "situationKo": "당신이 사는 도시의 어학원이 한국어 강사를 구한다는 소식을 라디오에서 들었어요. 지원하는 메일을 쓰세요.",
+    "purpose": "자신을 소개하고 이 일에 맞는 사람이라는 것을 설득하기",
+    "audience": "어학원 채용 담당자 (격식체)",
+    "notesTitle": "라디오 광고 원고 (오디오 대신 읽기 · 앱 제작)",
+    "notes": [
+      "La academia Puente Asia busca profesores de coreano para cursos de adultos y adolescentes.",
+      "Se valora la experiencia en enseñanza y el uso de herramientas digitales.",
+      "Horario: tardes y sábados. Enviar el currículum a rrhh@puenteasia.com."
+    ],
+    "bullets": [
+      { "es": "presentarse;", "ko": "자기소개하기", "keywords": ["soy", "me llamo", "me gradué"] },
+      { "es": "hablar de su formación y experiencia;", "ko": "학력과 경력 말하기", "keywords": ["me gradué", "experiencia", "he dado clases", "clases"] },
+      { "es": "comentar sus habilidades y explicar qué aportaría a la academia;", "ko": "능력과 기여할 점 설명하기", "keywords": ["me considero", "aportar", "podría", "habilidades"] },
+      { "es": "agradecer y despedirse.", "ko": "감사 인사와 맺음말", "keywords": ["agradezco", "atentamente", "entrevista"] }
+    ],
+    "structure": [
+      { "title": "메일 머리", "desc": "Para / Asunto(candidatura) + Estimado equipo de...:" },
+      { "title": "지원 목적", "desc": "He escuchado su anuncio... y me dirijo a ustedes en respuesta a su oferta de trabajo como... (교재 뼈대)" },
+      { "title": "학력과 경력", "desc": "Me gradué en... / he dado clases..., así como..." },
+      { "title": "능력과 기여", "desc": "Me considero una persona... / Estoy particularmente interesado/a en... porque..." },
+      { "title": "맺음말", "desc": "Adjunto mi currículum... Agradezco sinceramente su tiempo y consideración. / Atentamente," }
+    ],
+    "minWords": 150, "maxWords": 180,
+    "modelAnswer": "Para: rrhh@puenteasia.com\nAsunto: candidatura para el puesto de profesora de coreano\n\nEstimado equipo de Puente Asia:\n\nHe escuchado su anuncio en la radio y me dirijo a ustedes en respuesta a su oferta de trabajo como profesora de coreano.\n\nSoy coreana, me gradué en Filología Hispánica en Seúl y vivo en Guadalajara desde hace dos años. Durante este tiempo he dado clases particulares de coreano a adultos y adolescentes, así como talleres de cultura coreana en un centro cultural.\n\nMe considero una persona paciente, organizada y creativa. Tengo un buen nivel de español y de inglés, lo que me permite explicar la gramática con claridad a alumnos de distintos países. Además, sé utilizar plataformas digitales para dar clases en línea.\n\nEstoy particularmente interesada en su academia porque comparto su idea de enseñar la lengua a través de la cultura. Creo que podría aportar materiales actuales, como canciones y series, que motivan mucho a los estudiantes.\n\nAdjunto mi currículum y quedo a su disposición para una entrevista. Agradezco sinceramente su tiempo y consideración.\n\nAtentamente,\n\nMinji Park",
+    "modelAnswerKo": "받는 사람: rrhh@puenteasia.com\n제목: 한국어 강사직 지원\n\n푸엔테 아시아 채용팀께:\n\n라디오에서 광고를 듣고 한국어 강사 채용 공고에 지원하고자 글을 씁니다.\n\n저는 한국인이고 서울에서 스페인어문학을 전공했으며, 2년째 과달라하라에 살고 있습니다. 그동안 성인과 청소년에게 한국어 개인 수업을 했고, 문화센터에서 한국 문화 강좌도 진행했습니다.\n\n저는 인내심 있고, 체계적이며, 창의적인 사람이라고 생각합니다. 스페인어와 영어 실력이 좋아서 여러 나라 학생들에게 문법을 명확하게 설명할 수 있습니다. 또한 온라인 수업을 위한 디지털 플랫폼도 다룰 줄 압니다.\n\n문화를 통해 언어를 가르친다는 귀 학원의 생각에 공감하여 특히 관심이 있습니다. 학생들에게 큰 동기가 되는 노래와 드라마 같은 최신 자료를 제공할 수 있다고 생각합니다.\n\n이력서를 첨부하며, 면접이 가능하니 언제든지 연락 주십시오. 시간을 내어 검토해 주셔서 진심으로 감사드립니다.\n\n정중히,\n\n박민지",
+    "templates": [
+      { "es": "Me dirijo a ustedes en respuesta a su oferta de trabajo como...", "ko": "~ 채용 공고에 지원하고자 글을 씁니다 (교재 뼈대)" },
+      { "es": "He dado clases..., así como talleres de...", "ko": "~ 수업뿐만 아니라 ~ 강좌도 했습니다" },
+      { "es": "Me considero una persona..., lo que me permite...", "ko": "저는 ~한 사람이라 ~할 수 있습니다" },
+      { "es": "Estoy particularmente interesado/a en... porque...", "ko": "~ 때문에 특히 ~에 관심이 있습니다 (교재 뼈대)" },
+      { "es": "Agradezco sinceramente su tiempo y consideración.", "ko": "시간을 내어 검토해 주셔서 진심으로 감사드립니다 (교재 뼈대)" }
+    ]
+  },
+  {
+    "id": "w1-mot-2", "taskId": "tarea1", "textType": "carta-motivacion", "topic": "문화 · 자원봉사",
+    "title": "Voluntario en un festival de cine", "titleKo": "영화제 자원봉사 지원",
+    "situation": "Ha escuchado en la radio que el festival internacional de cine de su ciudad busca voluntarios. Escriba un correo electrónico a los organizadores para presentar su candidatura. En el correo deberá:",
+    "situationKo": "당신이 사는 도시의 국제 영화제가 자원봉사자를 모집한다는 소식을 라디오에서 들었어요. 주최 측에 지원 메일을 쓰세요.",
+    "purpose": "자원봉사자로 뽑히도록 동기와 능력을 보여 주기",
+    "audience": "영화제 주최 측 (격식체)",
+    "notesTitle": "라디오 광고 원고 (오디오 대신 읽기 · 앱 제작)",
+    "notes": [
+      "El festival internacional de cine busca cien voluntarios para atender al público y a los invitados.",
+      "Se valoran los idiomas y la experiencia en atención al público.",
+      "Los voluntarios recibirán entradas gratuitas para todas las películas."
+    ],
+    "bullets": [
+      { "es": "presentarse;", "ko": "자기소개하기", "keywords": ["me llamo", "tengo", "estudio"] },
+      { "es": "explicar por qué quiere participar;", "ko": "참여하고 싶은 이유 설명하기", "keywords": ["pasión", "me gustaría", "interesa"] },
+      { "es": "describir su experiencia y habilidades;", "ko": "경험과 능력 설명하기", "keywords": ["experiencia", "trabajé", "hablo", "organizo"] },
+      { "es": "indicar su disponibilidad y despedirse.", "ko": "가능한 일정 알리고 맺음말", "keywords": ["disponible", "horario", "agradezco"] }
+    ],
+    "structure": [
+      { "title": "메일 머리와 인사", "desc": "Para / Asunto + Estimados organizadores:" },
+      { "title": "자기소개와 지원 동기", "desc": "Me llamo..., tengo... años y estudio... Tras escuchar..., me gustaría presentar mi candidatura." },
+      { "title": "관련 경험", "desc": "Desde hace... / Además, tengo experiencia en..., ya que..." },
+      { "title": "기여할 점과 일정", "desc": "Estoy convencido/a de que... / Estoy disponible..." },
+      { "title": "맺음말", "desc": "En caso de que necesiten más información, ... Les agradezco de antemano su atención." }
+    ],
+    "minWords": 150, "maxWords": 180,
+    "modelAnswer": "Para: voluntarios@festivaldecine.mx\nAsunto: solicitud para participar como voluntario\n\nEstimados organizadores:\n\nMe llamo Tomás Herrera, tengo veintitrés años y estudio Comunicación en la universidad. Tras escuchar en la radio que buscan voluntarios para el festival de cine de este año, me gustaría presentar mi candidatura.\n\nEl cine es una de mis grandes pasiones. Desde hace tres años escribo críticas de películas en un blog y participo en el cineclub de mi facultad, donde organizo proyecciones y debates.\n\nAdemás, tengo experiencia en atención al público, ya que trabajé dos veranos como recepcionista en un hotel. Hablo español, inglés y un poco de francés, por lo que podría ayudar a los invitados extranjeros.\n\nEstoy convencido de que esta experiencia me permitiría aprender mucho sobre la organización de eventos culturales. Estoy disponible durante todas las fechas del festival y puedo trabajar en cualquier horario.\n\nEn caso de que necesiten más información, pueden escribirme a esta misma dirección. Les agradezco de antemano su atención.\n\nAtentamente,\n\nTomás Herrera",
+    "modelAnswerKo": "받는 사람: voluntarios@festivaldecine.mx\n제목: 자원봉사자 지원\n\n주최 측 담당자분들께:\n\n저는 토마스 에레라이고 스물세 살이며 대학에서 커뮤니케이션을 공부하고 있습니다. 올해 영화제 자원봉사자를 모집한다는 소식을 라디오에서 듣고 지원하고 싶습니다.\n\n영화는 제가 가장 열정을 가진 것 중 하나입니다. 3년 전부터 블로그에 영화 비평을 쓰고 있고, 학과 영화 동아리에서 상영회와 토론을 기획하고 있습니다.\n\n또한 두 번의 여름 동안 호텔 접수 직원으로 일했기 때문에 고객 응대 경험이 있습니다. 스페인어, 영어, 그리고 약간의 프랑스어를 할 수 있어서 외국 손님들을 도울 수 있습니다.\n\n이 경험이 문화 행사의 운영에 대해 많이 배울 기회가 되리라 확신합니다. 영화제 기간 내내 참여할 수 있고 어떤 시간대든 일할 수 있습니다.\n\n정보가 더 필요하시면 이 주소로 메일을 주시면 됩니다. 관심에 미리 감사드립니다.\n\n정중히,\n\n토마스 에레라",
+    "templates": [
+      { "es": "Tras escuchar en la radio que..., me gustaría presentar mi candidatura.", "ko": "라디오에서 ~라는 소식을 듣고 지원하고 싶습니다" },
+      { "es": "... es una de mis grandes pasiones. Desde hace... ", "ko": "~은 제가 가장 열정을 가진 것 중 하나입니다. ~ 전부터 ~" },
+      { "es": "Tengo experiencia en..., ya que...", "ko": "~했기 때문에 ~ 경험이 있습니다" },
+      { "es": "Estoy disponible durante... y puedo...", "ko": "~ 동안 참여할 수 있고 ~할 수 있습니다" },
+      { "es": "En caso de que necesiten más información, pueden escribirme a...", "ko": "정보가 더 필요하시면 ~로 연락 주세요" }
+    ]
+  },
+  {
+    "id": "w1-sol-1", "taskId": "tarea1", "textType": "carta-solicitud", "topic": "교육",
+    "title": "Información sobre una beca de verano", "titleKo": "여름 강좌 장학금 정보 요청",
+    "situation": "Ha escuchado en un podcast que una universidad latinoamericana ofrece becas para su curso de verano de Lengua y Cultura Hispánicas. Escriba un correo electrónico a la responsable del programa para pedir información. En el correo deberá:",
+    "situationKo": "중남미의 한 대학이 스페인어·문화 여름 강좌 장학금을 준다는 소식을 팟캐스트에서 들었어요. 프로그램 담당자에게 정보를 요청하는 메일을 쓰세요.",
+    "purpose": "장학금 조건과 마감일 등 필요한 정보를 정확하게 요청하기",
+    "audience": "대학 여름 강좌 담당자 (격식체, Estimada Sra. + 성:)",
+    "notesTitle": "팟캐스트 원고 (오디오 대신 읽기 · 앱 제작)",
+    "notes": [
+      "La universidad ofrece veinte becas para estudiantes extranjeros con nivel B2 de español.",
+      "El curso dura cuatro semanas, en julio.",
+      "Para más información, contactar con la Sra. Gómez, responsable del programa."
+    ],
+    "bullets": [
+      { "es": "presentarse;", "ko": "자기소개하기", "keywords": ["soy", "estudiante", "me llamo"] },
+      { "es": "explicar qué información necesita;", "ko": "필요한 정보 설명하기", "keywords": ["solicitar información", "me gustaría saber", "en particular"] },
+      { "es": "preguntar por los requisitos y los plazos;", "ko": "자격 요건과 마감일 묻기", "keywords": ["requisitos", "fecha límite", "plazo", "documentos"] },
+      { "es": "agradecer y despedirse.", "ko": "감사 인사와 맺음말", "keywords": ["agradezco", "atentamente"] }
+    ],
+    "structure": [
+      { "title": "메일 머리와 인사", "desc": "Para / Asunto: solicitud de información + Estimada Sra. Gómez:" },
+      { "title": "목적과 자기소개", "desc": "Me dirijo a usted con el propósito de solicitar información acerca de... Soy... (교재 뼈대)" },
+      { "title": "구체적인 질문", "desc": "En particular, me gustaría saber... También quería preguntarle..." },
+      { "title": "추가 요청", "desc": "Asimismo, agradecería si pudiera indicarme..." },
+      { "title": "맺음말", "desc": "Agradezco de antemano su tiempo y consideración. Si necesita ponerse en contacto conmigo, ..." }
+    ],
+    "minWords": 150, "maxWords": 180,
+    "modelAnswer": "Para: cursosdeverano@universidad.edu\nAsunto: solicitud de información sobre las becas de verano\n\nEstimada Sra. Gómez:\n\nMe dirijo a usted con el propósito de solicitar información acerca de las becas para el curso de verano de Lengua y Cultura Hispánicas. Soy Hyun-woo Lee, estudiante de tercer año de Estudios Latinoamericanos en Corea, y tengo un nivel B2 de español.\n\nEn particular, me gustaría saber cuáles son los requisitos para obtener la beca y si esta cubre solo la matrícula o también el alojamiento. También quería preguntarle si es necesario presentar un certificado oficial de español o si basta con una carta de mi profesor.\n\nAsimismo, agradecería si pudiera indicarme la fecha límite para enviar la solicitud y los documentos que debo adjuntar, ya que tendría que pedir algunos de ellos a mi universidad con antelación.\n\nAgradezco de antemano su tiempo y consideración. Si necesita ponerse en contacto conmigo, puede hacerlo a través de este correo electrónico.\n\nAtentamente,\n\nHyun-woo Lee",
+    "modelAnswerKo": "받는 사람: cursosdeverano@universidad.edu\n제목: 여름 장학금 정보 요청\n\n고메스 님께:\n\n스페인어·스페인어권 문화 여름 강좌 장학금에 관한 정보를 요청하고자 글을 씁니다. 저는 한국에서 중남미학을 전공하는 3학년 이현우이며, 스페인어 B2 수준입니다.\n\n구체적으로는 장학금을 받기 위한 자격 요건이 무엇인지, 그리고 장학금이 등록금만 지원하는지 숙박비도 지원하는지 알고 싶습니다. 또한 공인 스페인어 자격증을 내야 하는지, 아니면 교수님 추천서로 충분한지도 여쭙고 싶습니다.\n\n아울러 신청 마감일과 첨부해야 할 서류를 알려 주시면 감사하겠습니다. 일부 서류는 미리 제 대학에 요청해야 하기 때문입니다.\n\n시간을 내어 검토해 주셔서 미리 감사드립니다. 저에게 연락하실 일이 있으면 이 메일 주소로 연락 주시면 됩니다.\n\n정중히,\n\n이현우",
+    "templates": [
+      { "es": "Me dirijo a usted con el propósito de solicitar información acerca de...", "ko": "~에 관한 정보를 요청하고자 글을 씁니다 (교재 뼈대)" },
+      { "es": "En particular, me gustaría saber...", "ko": "구체적으로는 ~을 알고 싶습니다 (교재 뼈대)" },
+      { "es": "También quería preguntarle si...", "ko": "~인지도 여쭙고 싶습니다 (교재 뼈대)" },
+      { "es": "Agradecería si pudiera indicarme...", "ko": "~을 알려 주시면 감사하겠습니다 (교재 뼈대)" },
+      { "es": "Agradezco de antemano su tiempo y consideración.", "ko": "시간을 내어 검토해 주셔서 미리 감사드립니다 (교재 뼈대)" }
+    ]
+  }
+]
